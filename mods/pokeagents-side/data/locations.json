@@ -1,0 +1,4022 @@
+[
+ {
+  "name": "Aether Paradise",
+  "region": "alola"
+ },
+ {
+  "name": "Akala Meadow",
+  "region": "alola"
+ },
+ {
+  "name": "Akala Outskirts",
+  "region": "alola"
+ },
+ {
+  "name": "Alola Berry Fields",
+  "region": "alola"
+ },
+ {
+  "name": "Altar of the Moone",
+  "region": "alola"
+ },
+ {
+  "name": "Altar of the Sunne",
+  "region": "alola"
+ },
+ {
+  "name": "Ancient Poni Path",
+  "region": "alola"
+ },
+ {
+  "name": "Battle Royal Dome",
+  "region": "alola"
+ },
+ {
+  "name": "Battle Tree",
+  "region": "alola"
+ },
+ {
+  "name": "Blush Mountain",
+  "region": "alola"
+ },
+ {
+  "name": "Brooklet Hill",
+  "region": "alola"
+ },
+ {
+  "name": "Brooklet Hill",
+  "region": "alola"
+ },
+ {
+  "name": "Diglett’s Tunnel",
+  "region": "alola"
+ },
+ {
+  "name": "Dividing Peak Tunnel",
+  "region": "alola"
+ },
+ {
+  "name": "Exeggutor Island",
+  "region": "alola"
+ },
+ {
+  "name": "Haina Desert",
+  "region": "alola"
+ },
+ {
+  "name": "Hano Beach",
+  "region": "alola"
+ },
+ {
+  "name": "Hano Grand Resort",
+  "region": "alola"
+ },
+ {
+  "name": "Hau’oli Cemetery",
+  "region": "alola"
+ },
+ {
+  "name": "Hau'oli City",
+  "region": "alola"
+ },
+ {
+  "name": "Hau’oli City",
+  "region": "alola"
+ },
+ {
+  "name": "Hau’oli City",
+  "region": "alola"
+ },
+ {
+  "name": "Hau’oli City",
+  "region": "alola"
+ },
+ {
+  "name": "Heahea Beach",
+  "region": "alola"
+ },
+ {
+  "name": "Heahea City",
+  "region": "alola"
+ },
+ {
+  "name": "Hokulani Observatory",
+  "region": "alola"
+ },
+ {
+  "name": "Iki Town",
+  "region": "alola"
+ },
+ {
+  "name": "Kala’e Bay",
+  "region": "alola"
+ },
+ {
+  "name": "Konikoni City",
+  "region": "alola"
+ },
+ {
+  "name": "Lake of the Moone",
+  "region": "alola"
+ },
+ {
+  "name": "Lake of the Sunne",
+  "region": "alola"
+ },
+ {
+  "name": "Lush Jungle",
+  "region": "alola"
+ },
+ {
+  "name": "Mahalo Trail",
+  "region": "alola"
+ },
+ {
+  "name": "Mahalo Trail",
+  "region": "alola"
+ },
+ {
+  "name": "Malie City",
+  "region": "alola"
+ },
+ {
+  "name": "Malie City",
+  "region": "alola"
+ },
+ {
+  "name": "Malie City",
+  "region": "alola"
+ },
+ {
+  "name": "Malie Garden",
+  "region": "alola"
+ },
+ {
+  "name": "Melemele Meadow",
+  "region": "alola"
+ },
+ {
+  "name": "Melemele Sea",
+  "region": "alola"
+ },
+ {
+  "name": "Memorial Hill",
+  "region": "alola"
+ },
+ {
+  "name": "Mount Hokulani",
+  "region": "alola"
+ },
+ {
+  "name": "Mount Lanakila",
+  "region": "alola"
+ },
+ {
+  "name": "Paniola Ranch",
+  "region": "alola"
+ },
+ {
+  "name": "Paniola Town",
+  "region": "alola"
+ },
+ {
+  "name": "Po Town",
+  "region": "alola"
+ },
+ {
+  "name": "Poké Pelago",
+  "region": "alola"
+ },
+ {
+  "name": "Pokémon League",
+  "region": "alola"
+ },
+ {
+  "name": "Poni Breaker Coast",
+  "region": "alola"
+ },
+ {
+  "name": "Poni Coast",
+  "region": "alola"
+ },
+ {
+  "name": "Poni Gauntlet",
+  "region": "alola"
+ },
+ {
+  "name": "Poni Grove",
+  "region": "alola"
+ },
+ {
+  "name": "Poni Meadow",
+  "region": "alola"
+ },
+ {
+  "name": "Poni Plains",
+  "region": "alola"
+ },
+ {
+  "name": "Poni Wilds",
+  "region": "alola"
+ },
+ {
+  "name": "Resolution Cave",
+  "region": "alola"
+ },
+ {
+  "name": "Route 1",
+  "region": "alola"
+ },
+ {
+  "name": "Route 1",
+  "region": "alola"
+ },
+ {
+  "name": "Route 10",
+  "region": "alola"
+ },
+ {
+  "name": "Route 11",
+  "region": "alola"
+ },
+ {
+  "name": "Route 12",
+  "region": "alola"
+ },
+ {
+  "name": "Route 13",
+  "region": "alola"
+ },
+ {
+  "name": "Route 14",
+  "region": "alola"
+ },
+ {
+  "name": "Route 15",
+  "region": "alola"
+ },
+ {
+  "name": "Route 16",
+  "region": "alola"
+ },
+ {
+  "name": "Route 17",
+  "region": "alola"
+ },
+ {
+  "name": "Route 2",
+  "region": "alola"
+ },
+ {
+  "name": "Route 3",
+  "region": "alola"
+ },
+ {
+  "name": "Route 4",
+  "region": "alola"
+ },
+ {
+  "name": "Route 5",
+  "region": "alola"
+ },
+ {
+  "name": "Route 6",
+  "region": "alola"
+ },
+ {
+  "name": "Route 7",
+  "region": "alola"
+ },
+ {
+  "name": "Route 8",
+  "region": "alola"
+ },
+ {
+  "name": "Route 9",
+  "region": "alola"
+ },
+ {
+  "name": "Royal Avenue",
+  "region": "alola"
+ },
+ {
+  "name": "Royal Avenue",
+  "region": "alola"
+ },
+ {
+  "name": "Ruins of Abundance",
+  "region": "alola"
+ },
+ {
+  "name": "Ruins of Conflict",
+  "region": "alola"
+ },
+ {
+  "name": "Ruins of Hope",
+  "region": "alola"
+ },
+ {
+  "name": "Ruins of Life",
+  "region": "alola"
+ },
+ {
+  "name": "Sandy Cave",
+  "region": "alola"
+ },
+ {
+  "name": "Seafolk Village",
+  "region": "alola"
+ },
+ {
+  "name": "Seaward Cave",
+  "region": "alola"
+ },
+ {
+  "name": "Secluded Shore",
+  "region": "alola"
+ },
+ {
+  "name": "Shady House",
+  "region": "alola"
+ },
+ {
+  "name": "Tapu Village",
+  "region": "alola"
+ },
+ {
+  "name": "Team Rocket's Castle",
+  "region": "alola"
+ },
+ {
+  "name": "Ten Carat Hill",
+  "region": "alola"
+ },
+ {
+  "name": "Ten Carat Hill",
+  "region": "alola"
+ },
+ {
+  "name": "Thrifty Megamart",
+  "region": "alola"
+ },
+ {
+  "name": "Ula'ula Beach",
+  "region": "alola"
+ },
+ {
+  "name": "Ula’ula Meadow",
+  "region": "alola"
+ },
+ {
+  "name": "Ultra Megalopolis",
+  "region": "alola"
+ },
+ {
+  "name": "Ultra Space",
+  "region": "alola"
+ },
+ {
+  "name": "Ultra Space Wilds",
+  "region": "alola"
+ },
+ {
+  "name": "Vast Poni Canyon",
+  "region": "alola"
+ },
+ {
+  "name": "Verdant Cavern",
+  "region": "alola"
+ },
+ {
+  "name": "Verdant Cavern",
+  "region": "alola"
+ },
+ {
+  "name": "Verdant Cavern",
+  "region": "alola"
+ },
+ {
+  "name": "Wela Volcano Park",
+  "region": "alola"
+ },
+ {
+  "name": "Wela Volcano Park",
+  "region": "alola"
+ },
+ {
+  "name": "Axew's Eye",
+  "region": "galar"
+ },
+ {
+  "name": "Ballimere Lake",
+  "region": "galar"
+ },
+ {
+  "name": "Ballonlea",
+  "region": "galar"
+ },
+ {
+  "name": "Battle Tower",
+  "region": "galar"
+ },
+ {
+  "name": "Brawlers' Cave",
+  "region": "galar"
+ },
+ {
+  "name": "Bridge Field",
+  "region": "galar"
+ },
+ {
+  "name": "Challenge Beach",
+  "region": "galar"
+ },
+ {
+  "name": "Challenge Road",
+  "region": "galar"
+ },
+ {
+  "name": "Circhester",
+  "region": "galar"
+ },
+ {
+  "name": "Courageous Cavern",
+  "region": "galar"
+ },
+ {
+  "name": "Crown Shrine",
+  "region": "galar"
+ },
+ {
+  "name": "Dappled Grove",
+  "region": "galar"
+ },
+ {
+  "name": "Dusty Bowl",
+  "region": "galar"
+ },
+ {
+  "name": "Dyna Tree Hill",
+  "region": "galar"
+ },
+ {
+  "name": "East Lake Axewell",
+  "region": "galar"
+ },
+ {
+  "name": "Energy Plant",
+  "region": "galar"
+ },
+ {
+  "name": "Fields of Honor",
+  "region": "galar"
+ },
+ {
+  "name": "Forest of Focus",
+  "region": "galar"
+ },
+ {
+  "name": "Freezington",
+  "region": "galar"
+ },
+ {
+  "name": "Frigid Sea",
+  "region": "galar"
+ },
+ {
+  "name": "Frostpoint Field",
+  "region": "galar"
+ },
+ {
+  "name": "Galar Mine",
+  "region": "galar"
+ },
+ {
+  "name": "Galar Mine No. 2",
+  "region": "galar"
+ },
+ {
+  "name": "Giant's Bed",
+  "region": "galar"
+ },
+ {
+  "name": "Giant's Cap",
+  "region": "galar"
+ },
+ {
+  "name": "Giant's Foot",
+  "region": "galar"
+ },
+ {
+  "name": "Giant's Mirror",
+  "region": "galar"
+ },
+ {
+  "name": "Giant's Seat",
+  "region": "galar"
+ },
+ {
+  "name": "Glimwood Tangle",
+  "region": "galar"
+ },
+ {
+  "name": "Hammerlocke",
+  "region": "galar"
+ },
+ {
+  "name": "Hammerlocke Hills",
+  "region": "galar"
+ },
+ {
+  "name": "Honeycalm Island",
+  "region": "galar"
+ },
+ {
+  "name": "Honeycalm Sea",
+  "region": "galar"
+ },
+ {
+  "name": "Hulbury",
+  "region": "galar"
+ },
+ {
+  "name": "Iceberg Ruins",
+  "region": "galar"
+ },
+ {
+  "name": "Insular Sea",
+  "region": "galar"
+ },
+ {
+  "name": "Iron Ruins",
+  "region": "galar"
+ },
+ {
+  "name": "Lake of Outrage",
+  "region": "galar"
+ },
+ {
+  "name": "Lakeside Cave",
+  "region": "galar"
+ },
+ {
+  "name": "Loop Lagoon",
+  "region": "galar"
+ },
+ {
+  "name": "Master Dojo",
+  "region": "galar"
+ },
+ {
+  "name": "Max Dens in the Galar Wild Area",
+  "region": "galar"
+ },
+ {
+  "name": "Max Lair",
+  "region": "galar"
+ },
+ {
+  "name": "Meetup Spot",
+  "region": "galar"
+ },
+ {
+  "name": "Motostoke",
+  "region": "galar"
+ },
+ {
+  "name": "Motostoke Outskirts",
+  "region": "galar"
+ },
+ {
+  "name": "Motostoke Riverbank",
+  "region": "galar"
+ },
+ {
+  "name": "North Lake Miloch",
+  "region": "galar"
+ },
+ {
+  "name": "Old Cemetery",
+  "region": "galar"
+ },
+ {
+  "name": "Path to the Peak",
+  "region": "galar"
+ },
+ {
+  "name": "Postwick",
+  "region": "galar"
+ },
+ {
+  "name": "Potbottom Desert",
+  "region": "galar"
+ },
+ {
+  "name": "Random caves across the Isle of Armor",
+  "region": "galar"
+ },
+ {
+  "name": "Roaming Galar Wild Areas",
+  "region": "galar"
+ },
+ {
+  "name": "Roaming the Crown Tundra",
+  "region": "galar"
+ },
+ {
+  "name": "Roaming the Isle of Armor",
+  "region": "galar"
+ },
+ {
+  "name": "Roaring-Sea Caves",
+  "region": "galar"
+ },
+ {
+  "name": "Rock Peak Ruins",
+  "region": "galar"
+ },
+ {
+  "name": "Rolling Fields",
+  "region": "galar"
+ },
+ {
+  "name": "Route 1",
+  "region": "galar"
+ },
+ {
+  "name": "Route 10",
+  "region": "galar"
+ },
+ {
+  "name": "Route 2",
+  "region": "galar"
+ },
+ {
+  "name": "Route 3",
+  "region": "galar"
+ },
+ {
+  "name": "Route 4",
+  "region": "galar"
+ },
+ {
+  "name": "Route 5",
+  "region": "galar"
+ },
+ {
+  "name": "Route 6",
+  "region": "galar"
+ },
+ {
+  "name": "Route 7",
+  "region": "galar"
+ },
+ {
+  "name": "Route 8",
+  "region": "galar"
+ },
+ {
+  "name": "Route 8",
+  "region": "galar"
+ },
+ {
+  "name": "Route 9",
+  "region": "galar"
+ },
+ {
+  "name": "Slippery Slope",
+  "region": "galar"
+ },
+ {
+  "name": "Slumbering Weald",
+  "region": "galar"
+ },
+ {
+  "name": "Snowslide Slope",
+  "region": "galar"
+ },
+ {
+  "name": "Soothing Wetlands",
+  "region": "galar"
+ },
+ {
+  "name": "South Lake Miloch",
+  "region": "galar"
+ },
+ {
+  "name": "Spikemuth",
+  "region": "galar"
+ },
+ {
+  "name": "Split-Decision Ruins",
+  "region": "galar"
+ },
+ {
+  "name": "Stepping-Stone Sea",
+  "region": "galar"
+ },
+ {
+  "name": "Stony Wilderness",
+  "region": "galar"
+ },
+ {
+  "name": "Stow-on-Side",
+  "region": "galar"
+ },
+ {
+  "name": "Three-Point Pass",
+  "region": "galar"
+ },
+ {
+  "name": "Tower of Darkness",
+  "region": "galar"
+ },
+ {
+  "name": "Tower of Waters",
+  "region": "galar"
+ },
+ {
+  "name": "Training Lowlands",
+  "region": "galar"
+ },
+ {
+  "name": "Tunnel to the Top",
+  "region": "galar"
+ },
+ {
+  "name": "Turffield",
+  "region": "galar"
+ },
+ {
+  "name": "Warm-Up Tunnel",
+  "region": "galar"
+ },
+ {
+  "name": "Watchtower Ruins",
+  "region": "galar"
+ },
+ {
+  "name": "Wedgehurst",
+  "region": "galar"
+ },
+ {
+  "name": "West Lake Axewell",
+  "region": "galar"
+ },
+ {
+  "name": "Workout Sea",
+  "region": "galar"
+ },
+ {
+  "name": "Wyndon",
+  "region": "galar"
+ },
+ {
+  "name": "Aipom Hill",
+  "region": "hisui"
+ },
+ {
+  "name": "Ancient Quarry",
+  "region": "hisui"
+ },
+ {
+  "name": "Arena's Approach",
+  "region": "hisui"
+ },
+ {
+  "name": "Aspiration Hill",
+  "region": "hisui"
+ },
+ {
+  "name": "Avalanche Slopes",
+  "region": "hisui"
+ },
+ {
+  "name": "Avalugg's Legacy",
+  "region": "hisui"
+ },
+ {
+  "name": "Bathers' Lagoon",
+  "region": "hisui"
+ },
+ {
+  "name": "Bolderoll Ravine",
+  "region": "hisui"
+ },
+ {
+  "name": "Bolderoll Slope",
+  "region": "hisui"
+ },
+ {
+  "name": "Bonechill Wastes",
+  "region": "hisui"
+ },
+ {
+  "name": "Brava Arena",
+  "region": "hisui"
+ },
+ {
+  "name": "Castaway Shore",
+  "region": "hisui"
+ },
+ {
+  "name": "Celestica Ruins",
+  "region": "hisui"
+ },
+ {
+  "name": "Celestica Trail",
+  "region": "hisui"
+ },
+ {
+  "name": "Clamberclaw Cliffs",
+  "region": "hisui"
+ },
+ {
+  "name": "Cloudcap Pass",
+  "region": "hisui"
+ },
+ {
+  "name": "Cloudpool Ridge",
+  "region": "hisui"
+ },
+ {
+  "name": "Coastlands Base Camp",
+  "region": "hisui"
+ },
+ {
+  "name": "Cottonsedge Prairie",
+  "region": "hisui"
+ },
+ {
+  "name": "Crossing Slope",
+  "region": "hisui"
+ },
+ {
+  "name": "Deadwood Haunt",
+  "region": "hisui"
+ },
+ {
+  "name": "Deertrack Heights",
+  "region": "hisui"
+ },
+ {
+  "name": "Deertrack Path",
+  "region": "hisui"
+ },
+ {
+  "name": "Diamond Heath",
+  "region": "hisui"
+ },
+ {
+  "name": "Diamond Settlement",
+  "region": "hisui"
+ },
+ {
+  "name": "Droning Meadow",
+  "region": "hisui"
+ },
+ {
+  "name": "Fabled Spring",
+  "region": "hisui"
+ },
+ {
+  "name": "Firespit Island",
+  "region": "hisui"
+ },
+ {
+  "name": "Floaro Gardens",
+  "region": "hisui"
+ },
+ {
+  "name": "Gapejaw Bog",
+  "region": "hisui"
+ },
+ {
+  "name": "Ginkgo Landing",
+  "region": "hisui"
+ },
+ {
+  "name": "Glacier Terrace",
+  "region": "hisui"
+ },
+ {
+  "name": "Golden Lowlands",
+  "region": "hisui"
+ },
+ {
+  "name": "Grandtree Arena",
+  "region": "hisui"
+ },
+ {
+  "name": "Grueling Grove",
+  "region": "hisui"
+ },
+ {
+  "name": "Heart's Crag",
+  "region": "hisui"
+ },
+ {
+  "name": "Heavenward Lookout",
+  "region": "hisui"
+ },
+ {
+  "name": "Heights Base Camp",
+  "region": "hisui"
+ },
+ {
+  "name": "Hideaway Bay",
+  "region": "hisui"
+ },
+ {
+  "name": "Holm of Trials",
+  "region": "hisui"
+ },
+ {
+  "name": "Horseshoe Plains",
+  "region": "hisui"
+ },
+ {
+  "name": "Ice Column Chamber",
+  "region": "hisui"
+ },
+ {
+  "name": "Icebound Falls",
+  "region": "hisui"
+ },
+ {
+  "name": "Icepeak Arena",
+  "region": "hisui"
+ },
+ {
+  "name": "Icepeak Cavern",
+  "region": "hisui"
+ },
+ {
+  "name": "Islespy Shore",
+  "region": "hisui"
+ },
+ {
+  "name": "Jubilife Village",
+  "region": "hisui"
+ },
+ {
+  "name": "Lake Acuity",
+  "region": "hisui"
+ },
+ {
+  "name": "Lake Valor",
+  "region": "hisui"
+ },
+ {
+  "name": "Lake Verity",
+  "region": "hisui"
+ },
+ {
+  "name": "Lonely Spring",
+  "region": "hisui"
+ },
+ {
+  "name": "Lunker's Lair",
+  "region": "hisui"
+ },
+ {
+  "name": "Molten Arena",
+  "region": "hisui"
+ },
+ {
+  "name": "Moonview Arena",
+  "region": "hisui"
+ },
+ {
+  "name": "Nature's Pantry",
+  "region": "hisui"
+ },
+ {
+  "name": "Obsidian Falls",
+  "region": "hisui"
+ },
+ {
+  "name": "Oreburrow Tunnel",
+  "region": "hisui"
+ },
+ {
+  "name": "Pearl Settlement",
+  "region": "hisui"
+ },
+ {
+  "name": "Primeval Grotto",
+  "region": "hisui"
+ },
+ {
+  "name": "Ramanas Island",
+  "region": "hisui"
+ },
+ {
+  "name": "Sacred Plaza",
+  "region": "hisui"
+ },
+ {
+  "name": "Sand's Reach",
+  "region": "hisui"
+ },
+ {
+  "name": "Sandgem Flats",
+  "region": "hisui"
+ },
+ {
+  "name": "Scarlet Bog",
+  "region": "hisui"
+ },
+ {
+  "name": "Seagrass Haven",
+  "region": "hisui"
+ },
+ {
+  "name": "Seaside Hollow",
+  "region": "hisui"
+ },
+ {
+  "name": "Shrouded Ruins",
+  "region": "hisui"
+ },
+ {
+  "name": "Sludge Mound",
+  "region": "hisui"
+ },
+ {
+  "name": "Snowfall Hot Spring",
+  "region": "hisui"
+ },
+ {
+  "name": "Snowpoint Temple",
+  "region": "hisui"
+ },
+ {
+  "name": "Solaceon Ruins",
+  "region": "hisui"
+ },
+ {
+  "name": "Sonorous Path",
+  "region": "hisui"
+ },
+ {
+  "name": "Space-time distortion",
+  "region": "hisui"
+ },
+ {
+  "name": "Spring Path",
+  "region": "hisui"
+ },
+ {
+  "name": "Stonetooth Rows",
+  "region": "hisui"
+ },
+ {
+  "name": "Temple of Sinnoh",
+  "region": "hisui"
+ },
+ {
+  "name": "The Heartwood",
+  "region": "hisui"
+ },
+ {
+  "name": "Tidewater Dam",
+  "region": "hisui"
+ },
+ {
+  "name": "Tombolo Walk",
+  "region": "hisui"
+ },
+ {
+  "name": "Tranquility Cove",
+  "region": "hisui"
+ },
+ {
+  "name": "Turnback Cave",
+  "region": "hisui"
+ },
+ {
+  "name": "Ursa's Ring",
+  "region": "hisui"
+ },
+ {
+  "name": "Veilstone Cape",
+  "region": "hisui"
+ },
+ {
+  "name": "Wayward Cave",
+  "region": "hisui"
+ },
+ {
+  "name": "Wayward Wood",
+  "region": "hisui"
+ },
+ {
+  "name": "Whiteout Valley",
+  "region": "hisui"
+ },
+ {
+  "name": "Windbreak Stand",
+  "region": "hisui"
+ },
+ {
+  "name": "Windswept Run",
+  "region": "hisui"
+ },
+ {
+  "name": "Worn Bridge",
+  "region": "hisui"
+ },
+ {
+  "name": "???",
+  "region": "hoenn"
+ },
+ {
+  "name": "Abandoned Ship",
+  "region": "hoenn"
+ },
+ {
+  "name": "Altering Cave",
+  "region": "hoenn"
+ },
+ {
+  "name": "Ancient Tomb",
+  "region": "hoenn"
+ },
+ {
+  "name": "Artisan Cave",
+  "region": "hoenn"
+ },
+ {
+  "name": "Battle Resort",
+  "region": "hoenn"
+ },
+ {
+  "name": "Battle Tower",
+  "region": "hoenn"
+ },
+ {
+  "name": "Cave of Origin",
+  "region": "hoenn"
+ },
+ {
+  "name": "Crescent Isle",
+  "region": "hoenn"
+ },
+ {
+  "name": "Desert Ruins",
+  "region": "hoenn"
+ },
+ {
+  "name": "Desert Underpass",
+  "region": "hoenn"
+ },
+ {
+  "name": "Dewford Town",
+  "region": "hoenn"
+ },
+ {
+  "name": "Ever Grande City",
+  "region": "hoenn"
+ },
+ {
+  "name": "Fabled Cave",
+  "region": "hoenn"
+ },
+ {
+  "name": "Fallarbor Town",
+  "region": "hoenn"
+ },
+ {
+  "name": "Faraway Island",
+  "region": "hoenn"
+ },
+ {
+  "name": "Fiery Path",
+  "region": "hoenn"
+ },
+ {
+  "name": "Fortree City",
+  "region": "hoenn"
+ },
+ {
+  "name": "Gnarled Den",
+  "region": "hoenn"
+ },
+ {
+  "name": "Granite Cave",
+  "region": "hoenn"
+ },
+ {
+  "name": "Hoenn Battle Frontier",
+  "region": "hoenn"
+ },
+ {
+  "name": "Island Cave",
+  "region": "hoenn"
+ },
+ {
+  "name": "Jagged Pass",
+  "region": "hoenn"
+ },
+ {
+  "name": "Lavaridge Town",
+  "region": "hoenn"
+ },
+ {
+  "name": "Lilycove City",
+  "region": "hoenn"
+ },
+ {
+  "name": "Littleroot Town",
+  "region": "hoenn"
+ },
+ {
+  "name": "Magma Hideout",
+  "region": "hoenn"
+ },
+ {
+  "name": "Marine Cave",
+  "region": "hoenn"
+ },
+ {
+  "name": "Mauville City",
+  "region": "hoenn"
+ },
+ {
+  "name": "Meteor Falls",
+  "region": "hoenn"
+ },
+ {
+  "name": "Mirage Cave",
+  "region": "hoenn"
+ },
+ {
+  "name": "Mirage Forest",
+  "region": "hoenn"
+ },
+ {
+  "name": "Mirage Island",
+  "region": "hoenn"
+ },
+ {
+  "name": "Mirage Mountain",
+  "region": "hoenn"
+ },
+ {
+  "name": "Mirage Tower",
+  "region": "hoenn"
+ },
+ {
+  "name": "Mossdeep City",
+  "region": "hoenn"
+ },
+ {
+  "name": "Mossdeep Space Center",
+  "region": "hoenn"
+ },
+ {
+  "name": "Mt. Chimney",
+  "region": "hoenn"
+ },
+ {
+  "name": "Mt. Pyre",
+  "region": "hoenn"
+ },
+ {
+  "name": "Nameless Cavern",
+  "region": "hoenn"
+ },
+ {
+  "name": "New Mauville",
+  "region": "hoenn"
+ },
+ {
+  "name": "Oldale Town",
+  "region": "hoenn"
+ },
+ {
+  "name": "Pacifidlog Town",
+  "region": "hoenn"
+ },
+ {
+  "name": "Pathless Plain",
+  "region": "hoenn"
+ },
+ {
+  "name": "Petalburg City",
+  "region": "hoenn"
+ },
+ {
+  "name": "Petalburg Woods",
+  "region": "hoenn"
+ },
+ {
+  "name": "Pokémon League",
+  "region": "hoenn"
+ },
+ {
+  "name": "Roaming Hoenn",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 101",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 102",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 103",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 104",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 105",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 106",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 107",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 108",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 109",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 110",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 111",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 112",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 113",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 114",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 115",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 116",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 117",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 118",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 119",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 120",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 121",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 122",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 123",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 124",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 125",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 126",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 127",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 128",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 129",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 130",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 131",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 132",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 133",
+  "region": "hoenn"
+ },
+ {
+  "name": "Route 134",
+  "region": "hoenn"
+ },
+ {
+  "name": "Rustboro City",
+  "region": "hoenn"
+ },
+ {
+  "name": "Rusturf Tunnel",
+  "region": "hoenn"
+ },
+ {
+  "name": "S.S. Tidal",
+  "region": "hoenn"
+ },
+ {
+  "name": "Safari Zone",
+  "region": "hoenn"
+ },
+ {
+  "name": "Scorched Slab",
+  "region": "hoenn"
+ },
+ {
+  "name": "Sea Mauville",
+  "region": "hoenn"
+ },
+ {
+  "name": "Seafloor Cavern",
+  "region": "hoenn"
+ },
+ {
+  "name": "Sealed Chamber",
+  "region": "hoenn"
+ },
+ {
+  "name": "Secret Base",
+  "region": "hoenn"
+ },
+ {
+  "name": "Secret Islet",
+  "region": "hoenn"
+ },
+ {
+  "name": "Secret Meadow",
+  "region": "hoenn"
+ },
+ {
+  "name": "Secret Shore",
+  "region": "hoenn"
+ },
+ {
+  "name": "Shoal Cave",
+  "region": "hoenn"
+ },
+ {
+  "name": "Sky Pillar",
+  "region": "hoenn"
+ },
+ {
+  "name": "Slateport City",
+  "region": "hoenn"
+ },
+ {
+  "name": "Soaring in the sky",
+  "region": "hoenn"
+ },
+ {
+  "name": "Sootopolis City",
+  "region": "hoenn"
+ },
+ {
+  "name": "Southern Island",
+  "region": "hoenn"
+ },
+ {
+  "name": "Team Aqua Hideout",
+  "region": "hoenn"
+ },
+ {
+  "name": "Team Magma Hideout",
+  "region": "hoenn"
+ },
+ {
+  "name": "Terra Cave",
+  "region": "hoenn"
+ },
+ {
+  "name": "Trackless Forest",
+  "region": "hoenn"
+ },
+ {
+  "name": "Underwater",
+  "region": "hoenn"
+ },
+ {
+  "name": "Verdanturf Town",
+  "region": "hoenn"
+ },
+ {
+  "name": "Victory Road",
+  "region": "hoenn"
+ },
+ {
+  "name": "Azalea Town",
+  "region": "johto"
+ },
+ {
+  "name": "Bell Tower",
+  "region": "johto"
+ },
+ {
+  "name": "Bellchime Trail",
+  "region": "johto"
+ },
+ {
+  "name": "Blackthorn City",
+  "region": "johto"
+ },
+ {
+  "name": "Burned Tower",
+  "region": "johto"
+ },
+ {
+  "name": "Cherrygrove City",
+  "region": "johto"
+ },
+ {
+  "name": "Cianwood City",
+  "region": "johto"
+ },
+ {
+  "name": "Cliff Cave",
+  "region": "johto"
+ },
+ {
+  "name": "Cliff Edge Gate",
+  "region": "johto"
+ },
+ {
+  "name": "Dark Cave",
+  "region": "johto"
+ },
+ {
+  "name": "Dragon's Den",
+  "region": "johto"
+ },
+ {
+  "name": "Ecruteak City",
+  "region": "johto"
+ },
+ {
+  "name": "Embedded Tower",
+  "region": "johto"
+ },
+ {
+  "name": "Frontier Access",
+  "region": "johto"
+ },
+ {
+  "name": "Goldenrod City",
+  "region": "johto"
+ },
+ {
+  "name": "Goldenrod Tunnel",
+  "region": "johto"
+ },
+ {
+  "name": "Ice Path",
+  "region": "johto"
+ },
+ {
+  "name": "Ilex Forest",
+  "region": "johto"
+ },
+ {
+  "name": "Johto Safari Zone",
+  "region": "johto"
+ },
+ {
+  "name": "Lake of Rage",
+  "region": "johto"
+ },
+ {
+  "name": "Lighthouse",
+  "region": "johto"
+ },
+ {
+  "name": "Mahogany Town",
+  "region": "johto"
+ },
+ {
+  "name": "Mt. Mortar",
+  "region": "johto"
+ },
+ {
+  "name": "Mt. Silver",
+  "region": "johto"
+ },
+ {
+  "name": "Mt. Silver Cave",
+  "region": "johto"
+ },
+ {
+  "name": "National Park",
+  "region": "johto"
+ },
+ {
+  "name": "New Bark Town",
+  "region": "johto"
+ },
+ {
+  "name": "Olivine City",
+  "region": "johto"
+ },
+ {
+  "name": "Pokéathlon Dome",
+  "region": "johto"
+ },
+ {
+  "name": "Pokéwalker",
+  "region": "johto"
+ },
+ {
+  "name": "Radio Tower",
+  "region": "johto"
+ },
+ {
+  "name": "Roaming Johto",
+  "region": "johto"
+ },
+ {
+  "name": "Route 29",
+  "region": "johto"
+ },
+ {
+  "name": "Route 30",
+  "region": "johto"
+ },
+ {
+  "name": "Route 31",
+  "region": "johto"
+ },
+ {
+  "name": "Route 32",
+  "region": "johto"
+ },
+ {
+  "name": "Route 33",
+  "region": "johto"
+ },
+ {
+  "name": "Route 34",
+  "region": "johto"
+ },
+ {
+  "name": "Route 35",
+  "region": "johto"
+ },
+ {
+  "name": "Route 36",
+  "region": "johto"
+ },
+ {
+  "name": "Route 37",
+  "region": "johto"
+ },
+ {
+  "name": "Route 38",
+  "region": "johto"
+ },
+ {
+  "name": "Route 39",
+  "region": "johto"
+ },
+ {
+  "name": "Route 42",
+  "region": "johto"
+ },
+ {
+  "name": "Route 43",
+  "region": "johto"
+ },
+ {
+  "name": "Route 44",
+  "region": "johto"
+ },
+ {
+  "name": "Route 45",
+  "region": "johto"
+ },
+ {
+  "name": "Route 46",
+  "region": "johto"
+ },
+ {
+  "name": "Route 47",
+  "region": "johto"
+ },
+ {
+  "name": "Route 48",
+  "region": "johto"
+ },
+ {
+  "name": "Ruins of Alph",
+  "region": "johto"
+ },
+ {
+  "name": "S.S. Aqua",
+  "region": "johto"
+ },
+ {
+  "name": "Safari Zone Gate",
+  "region": "johto"
+ },
+ {
+  "name": "Sea Route 40",
+  "region": "johto"
+ },
+ {
+  "name": "Sea Route 41",
+  "region": "johto"
+ },
+ {
+  "name": "Sinjoh Ruins",
+  "region": "johto"
+ },
+ {
+  "name": "Slowpoke Well",
+  "region": "johto"
+ },
+ {
+  "name": "Sprout Tower",
+  "region": "johto"
+ },
+ {
+  "name": "Team Rocket HQ",
+  "region": "johto"
+ },
+ {
+  "name": "Tohjo Falls",
+  "region": "johto"
+ },
+ {
+  "name": "Union Cave",
+  "region": "johto"
+ },
+ {
+  "name": "Unknown; all bugs",
+  "region": "johto"
+ },
+ {
+  "name": "Unknown; all Poliwag",
+  "region": "johto"
+ },
+ {
+  "name": "Unknown; all Rattata",
+  "region": "johto"
+ },
+ {
+  "name": "Violet City",
+  "region": "johto"
+ },
+ {
+  "name": "Whirl Islands",
+  "region": "johto"
+ },
+ {
+  "name": "Ambrette Aquarium",
+  "region": "kalos"
+ },
+ {
+  "name": "Ambrette Gate",
+  "region": "kalos"
+ },
+ {
+  "name": "Ambrette Town",
+  "region": "kalos"
+ },
+ {
+  "name": "Anistar City",
+  "region": "kalos"
+ },
+ {
+  "name": "Anistar Gate",
+  "region": "kalos"
+ },
+ {
+  "name": "Aquacorde Town",
+  "region": "kalos"
+ },
+ {
+  "name": "Avance Trail",
+  "region": "kalos"
+ },
+ {
+  "name": "Azure Bay",
+  "region": "kalos"
+ },
+ {
+  "name": "Battle Chateau",
+  "region": "kalos"
+ },
+ {
+  "name": "Battle Maison",
+  "region": "kalos"
+ },
+ {
+  "name": "Blazing Chamber",
+  "region": "kalos"
+ },
+ {
+  "name": "Brun Way",
+  "region": "kalos"
+ },
+ {
+  "name": "Camphrier Town",
+  "region": "kalos"
+ },
+ {
+  "name": "Chamber of Emptiness",
+  "region": "kalos"
+ },
+ {
+  "name": "Connecting Cave",
+  "region": "kalos"
+ },
+ {
+  "name": "Coumarine City",
+  "region": "kalos"
+ },
+ {
+  "name": "Coumarine Gate",
+  "region": "kalos"
+ },
+ {
+  "name": "Couriway Gate",
+  "region": "kalos"
+ },
+ {
+  "name": "Couriway Town",
+  "region": "kalos"
+ },
+ {
+  "name": "Cyllage City",
+  "region": "kalos"
+ },
+ {
+  "name": "Dendemille Gate",
+  "region": "kalos"
+ },
+ {
+  "name": "Dendemille Town",
+  "region": "kalos"
+ },
+ {
+  "name": "Dernière Way",
+  "region": "kalos"
+ },
+ {
+  "name": "Détourner Way",
+  "region": "kalos"
+ },
+ {
+  "name": "Dragonmark Chamber",
+  "region": "kalos"
+ },
+ {
+  "name": "Flood Chamber",
+  "region": "kalos"
+ },
+ {
+  "name": "Fourrage Road",
+  "region": "kalos"
+ },
+ {
+  "name": "Friend Safari",
+  "region": "kalos"
+ },
+ {
+  "name": "Frost Cavern",
+  "region": "kalos"
+ },
+ {
+  "name": "Geosenge Town",
+  "region": "kalos"
+ },
+ {
+  "name": "Glittering Cave",
+  "region": "kalos"
+ },
+ {
+  "name": "Grande Vallée Way",
+  "region": "kalos"
+ },
+ {
+  "name": "Ironworks Chamber",
+  "region": "kalos"
+ },
+ {
+  "name": "Kalos (Roaming)",
+  "region": "kalos"
+ },
+ {
+  "name": "Kalos Power Plant",
+  "region": "kalos"
+ },
+ {
+  "name": "Kiloude City",
+  "region": "kalos"
+ },
+ {
+  "name": "Kiloude Station",
+  "region": "kalos"
+ },
+ {
+  "name": "Laverre City",
+  "region": "kalos"
+ },
+ {
+  "name": "Laverre Gate",
+  "region": "kalos"
+ },
+ {
+  "name": "Laverre Nature Trail",
+  "region": "kalos"
+ },
+ {
+  "name": "Lost Hotel",
+  "region": "kalos"
+ },
+ {
+  "name": "Lumiose Badlands",
+  "region": "kalos"
+ },
+ {
+  "name": "Lumiose City",
+  "region": "kalos"
+ },
+ {
+  "name": "Lumiose Gate",
+  "region": "kalos"
+ },
+ {
+  "name": "Lumiose Station",
+  "region": "kalos"
+ },
+ {
+  "name": "Lysandre Labs",
+  "region": "kalos"
+ },
+ {
+  "name": "Mamoswine Road",
+  "region": "kalos"
+ },
+ {
+  "name": "Mélancolie Path",
+  "region": "kalos"
+ },
+ {
+  "name": "Menhir Trail",
+  "region": "kalos"
+ },
+ {
+  "name": "Miroir Way",
+  "region": "kalos"
+ },
+ {
+  "name": "Muraille Coast",
+  "region": "kalos"
+ },
+ {
+  "name": "Ouvert Way",
+  "region": "kalos"
+ },
+ {
+  "name": "Palais Lane",
+  "region": "kalos"
+ },
+ {
+  "name": "Parfum Palace",
+  "region": "kalos"
+ },
+ {
+  "name": "Parterre Way",
+  "region": "kalos"
+ },
+ {
+  "name": "Poké Ball Factory",
+  "region": "kalos"
+ },
+ {
+  "name": "Pokémon League",
+  "region": "kalos"
+ },
+ {
+  "name": "Pokémon League Gate",
+  "region": "kalos"
+ },
+ {
+  "name": "Pokémon Village",
+  "region": "kalos"
+ },
+ {
+  "name": "Prism Tower",
+  "region": "kalos"
+ },
+ {
+  "name": "Radiant Chamber",
+  "region": "kalos"
+ },
+ {
+  "name": "Reflection Cave",
+  "region": "kalos"
+ },
+ {
+  "name": "Rivière Walk",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 1",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 10",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 11",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 12",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 13",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 14",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 15",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 16",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 17",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 18",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 19",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 2",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 20",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 21",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 22",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 3",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 4",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 5",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 6",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 7",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 8",
+  "region": "kalos"
+ },
+ {
+  "name": "Route 9",
+  "region": "kalos"
+ },
+ {
+  "name": "Santalune City",
+  "region": "kalos"
+ },
+ {
+  "name": "Santalune Forest",
+  "region": "kalos"
+ },
+ {
+  "name": "Sea Spirit’s Den",
+  "region": "kalos"
+ },
+ {
+  "name": "Shabboneau Castle",
+  "region": "kalos"
+ },
+ {
+  "name": "Shalour City",
+  "region": "kalos"
+ },
+ {
+  "name": "Shalour Gate",
+  "region": "kalos"
+ },
+ {
+  "name": "Snowbelle City",
+  "region": "kalos"
+ },
+ {
+  "name": "Snowbelle Gate",
+  "region": "kalos"
+ },
+ {
+  "name": "Spikes Passage",
+  "region": "kalos"
+ },
+ {
+  "name": "Team Flare Secret HQ",
+  "region": "kalos"
+ },
+ {
+  "name": "Terminus Cave",
+  "region": "kalos"
+ },
+ {
+  "name": "Tower of Mastery",
+  "region": "kalos"
+ },
+ {
+  "name": "Unknown Dungeon",
+  "region": "kalos"
+ },
+ {
+  "name": "Vallée Étroite Way",
+  "region": "kalos"
+ },
+ {
+  "name": "Vaniville Pathway",
+  "region": "kalos"
+ },
+ {
+  "name": "Vaniville Town",
+  "region": "kalos"
+ },
+ {
+  "name": "Versant Road",
+  "region": "kalos"
+ },
+ {
+  "name": "Victory Road",
+  "region": "kalos"
+ },
+ {
+  "name": "Winding Woods",
+  "region": "kalos"
+ },
+ {
+  "name": "Zubat Roost",
+  "region": "kalos"
+ },
+ {
+  "name": "Altering Cave",
+  "region": "kanto"
+ },
+ {
+  "name": "Berry Forest",
+  "region": "kanto"
+ },
+ {
+  "name": "Birth Island",
+  "region": "kanto"
+ },
+ {
+  "name": "Bond Bridge",
+  "region": "kanto"
+ },
+ {
+  "name": "Canyon Entrance",
+  "region": "kanto"
+ },
+ {
+  "name": "Cape Brink",
+  "region": "kanto"
+ },
+ {
+  "name": "Celadon City",
+  "region": "kanto"
+ },
+ {
+  "name": "Cerulean Cave",
+  "region": "kanto"
+ },
+ {
+  "name": "Cerulean City",
+  "region": "kanto"
+ },
+ {
+  "name": "Cinnabar Island",
+  "region": "kanto"
+ },
+ {
+  "name": "Diglett's Cave",
+  "region": "kanto"
+ },
+ {
+  "name": "Dilford Chamber",
+  "region": "kanto"
+ },
+ {
+  "name": "Five Island",
+  "region": "kanto"
+ },
+ {
+  "name": "Five Isle Meadow",
+  "region": "kanto"
+ },
+ {
+  "name": "Four Island",
+  "region": "kanto"
+ },
+ {
+  "name": "Fuchsia City",
+  "region": "kanto"
+ },
+ {
+  "name": "Green Path",
+  "region": "kanto"
+ },
+ {
+  "name": "Icefall Cave",
+  "region": "kanto"
+ },
+ {
+  "name": "Indigo Plateau",
+  "region": "kanto"
+ },
+ {
+  "name": "Kanto Power Plant",
+  "region": "kanto"
+ },
+ {
+  "name": "Kanto Underground Path",
+  "region": "kanto"
+ },
+ {
+  "name": "Kindle Road",
+  "region": "kanto"
+ },
+ {
+  "name": "Lavender Town",
+  "region": "kanto"
+ },
+ {
+  "name": "Liptoo Chamber",
+  "region": "kanto"
+ },
+ {
+  "name": "Lost Cave",
+  "region": "kanto"
+ },
+ {
+  "name": "Memorial Pillar",
+  "region": "kanto"
+ },
+ {
+  "name": "Monean Chamber",
+  "region": "kanto"
+ },
+ {
+  "name": "Mt. Ember",
+  "region": "kanto"
+ },
+ {
+  "name": "Mt. Moon",
+  "region": "kanto"
+ },
+ {
+  "name": "Navel Rock",
+  "region": "kanto"
+ },
+ {
+  "name": "One Island",
+  "region": "kanto"
+ },
+ {
+  "name": "Outcast Island",
+  "region": "kanto"
+ },
+ {
+  "name": "Pallet Town",
+  "region": "kanto"
+ },
+ {
+  "name": "Pattern Bush",
+  "region": "kanto"
+ },
+ {
+  "name": "Pewter City",
+  "region": "kanto"
+ },
+ {
+  "name": "Pokémon Mansion",
+  "region": "kanto"
+ },
+ {
+  "name": "Pokémon Tower",
+  "region": "kanto"
+ },
+ {
+  "name": "Resort Gorgeous",
+  "region": "kanto"
+ },
+ {
+  "name": "Rixy Chamber",
+  "region": "kanto"
+ },
+ {
+  "name": "Roaming Kanto",
+  "region": "kanto"
+ },
+ {
+  "name": "Rock Tunnel",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 1",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 10",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 11",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 12",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 13",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 14",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 15",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 16",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 17",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 18",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 2",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 22",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 23",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 24",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 25",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 26",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 27",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 28",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 3",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 4",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 5",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 6",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 7",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 8",
+  "region": "kanto"
+ },
+ {
+  "name": "Route 9",
+  "region": "kanto"
+ },
+ {
+  "name": "Ruin Valley",
+  "region": "kanto"
+ },
+ {
+  "name": "S.S. Anne",
+  "region": "kanto"
+ },
+ {
+  "name": "Safari Zone",
+  "region": "kanto"
+ },
+ {
+  "name": "Saffron City",
+  "region": "kanto"
+ },
+ {
+  "name": "Scufib Chamber",
+  "region": "kanto"
+ },
+ {
+  "name": "Sea Route 19",
+  "region": "kanto"
+ },
+ {
+  "name": "Sea Route 20",
+  "region": "kanto"
+ },
+ {
+  "name": "Sea Route 21",
+  "region": "kanto"
+ },
+ {
+  "name": "Seafoam Islands",
+  "region": "kanto"
+ },
+ {
+  "name": "Sevault Canyon",
+  "region": "kanto"
+ },
+ {
+  "name": "Seven Island",
+  "region": "kanto"
+ },
+ {
+  "name": "Six Island",
+  "region": "kanto"
+ },
+ {
+  "name": "Tanoby Ruins",
+  "region": "kanto"
+ },
+ {
+  "name": "Three Island",
+  "region": "kanto"
+ },
+ {
+  "name": "Three Isle Path",
+  "region": "kanto"
+ },
+ {
+  "name": "Three Isle Port",
+  "region": "kanto"
+ },
+ {
+  "name": "Trainer Tower",
+  "region": "kanto"
+ },
+ {
+  "name": "Treasure Beach",
+  "region": "kanto"
+ },
+ {
+  "name": "Two Island",
+  "region": "kanto"
+ },
+ {
+  "name": "Vermilion City",
+  "region": "kanto"
+ },
+ {
+  "name": "Viapos Chamber",
+  "region": "kanto"
+ },
+ {
+  "name": "Victory Road",
+  "region": "kanto"
+ },
+ {
+  "name": "Victory Road",
+  "region": "kanto"
+ },
+ {
+  "name": "Viridian City",
+  "region": "kanto"
+ },
+ {
+  "name": "Viridian Forest",
+  "region": "kanto"
+ },
+ {
+  "name": "Water Labyrinth",
+  "region": "kanto"
+ },
+ {
+  "name": "Water Path",
+  "region": "kanto"
+ },
+ {
+  "name": "Weepth Chamber",
+  "region": "kanto"
+ },
+ {
+  "name": "Agate Village",
+  "region": "orre"
+ },
+ {
+  "name": "Cipher Key Lair",
+  "region": "orre"
+ },
+ {
+  "name": "Cipher Lab",
+  "region": "orre"
+ },
+ {
+  "name": "Citadark Isle",
+  "region": "orre"
+ },
+ {
+  "name": "Gateon Port",
+  "region": "orre"
+ },
+ {
+  "name": "Mt. Battle",
+  "region": "orre"
+ },
+ {
+  "name": "ONBS",
+  "region": "orre"
+ },
+ {
+  "name": "Outskirt Stand",
+  "region": "orre"
+ },
+ {
+  "name": "Phenac City",
+  "region": "orre"
+ },
+ {
+  "name": "Pokemon Hq Lab",
+  "region": "orre"
+ },
+ {
+  "name": "Pokespot",
+  "region": "orre"
+ },
+ {
+  "name": "Pyrite Bldg",
+  "region": "orre"
+ },
+ {
+  "name": "Pyrite Cave",
+  "region": "orre"
+ },
+ {
+  "name": "Pyrite Town",
+  "region": "orre"
+ },
+ {
+  "name": "Realgam Tower",
+  "region": "orre"
+ },
+ {
+  "name": "Shadow Pokémon Lab",
+  "region": "orre"
+ },
+ {
+  "name": "Snagem Hideout",
+  "region": "orre"
+ },
+ {
+  "name": "The Under",
+  "region": "orre"
+ },
+ {
+  "name": "Alfornada",
+  "region": "paldea"
+ },
+ {
+  "name": "Alfornada Cavern",
+  "region": "paldea"
+ },
+ {
+  "name": "Apple Hills",
+  "region": "paldea"
+ },
+ {
+  "name": "Area Zero",
+  "region": "paldea"
+ },
+ {
+  "name": "Artazon",
+  "region": "paldea"
+ },
+ {
+  "name": "Asado Desert",
+  "region": "paldea"
+ },
+ {
+  "name": "Cabo Poco",
+  "region": "paldea"
+ },
+ {
+  "name": "Canyon Biome",
+  "region": "paldea"
+ },
+ {
+  "name": "Canyon Plaza",
+  "region": "paldea"
+ },
+ {
+  "name": "Caph Squad's Base",
+  "region": "paldea"
+ },
+ {
+  "name": "Cascarrafa",
+  "region": "paldea"
+ },
+ {
+  "name": "Casseroya Lake",
+  "region": "paldea"
+ },
+ {
+  "name": "Central Plaza",
+  "region": "paldea"
+ },
+ {
+  "name": "Chargestone Cavern",
+  "region": "paldea"
+ },
+ {
+  "name": "Chilling Waterhead",
+  "region": "paldea"
+ },
+ {
+  "name": "Coastal Biome",
+  "region": "paldea"
+ },
+ {
+  "name": "Coastal Plaza",
+  "region": "paldea"
+ },
+ {
+  "name": "Cortondo",
+  "region": "paldea"
+ },
+ {
+  "name": "Crystal Pool",
+  "region": "paldea"
+ },
+ {
+  "name": "Dalizapa Passage",
+  "region": "paldea"
+ },
+ {
+  "name": "Dreaded Den",
+  "region": "paldea"
+ },
+ {
+  "name": "East Paldean Sea",
+  "region": "paldea"
+ },
+ {
+  "name": "East Province (Area One)",
+  "region": "paldea"
+ },
+ {
+  "name": "East Province (Area Three)",
+  "region": "paldea"
+ },
+ {
+  "name": "East Province (Area Two)",
+  "region": "paldea"
+ },
+ {
+  "name": "Fellhorn Gorge",
+  "region": "paldea"
+ },
+ {
+  "name": "Firescourge Shrine",
+  "region": "paldea"
+ },
+ {
+  "name": "Glaseado Mountain",
+  "region": "paldea"
+ },
+ {
+  "name": "Grasswither Shrine",
+  "region": "paldea"
+ },
+ {
+  "name": "Groundblight Shrine",
+  "region": "paldea"
+ },
+ {
+  "name": "Icerend Shrine",
+  "region": "paldea"
+ },
+ {
+  "name": "Infernal Pass",
+  "region": "paldea"
+ },
+ {
+  "name": "Inlet Grotto",
+  "region": "paldea"
+ },
+ {
+  "name": "Kitakami Hall",
+  "region": "paldea"
+ },
+ {
+  "name": "Kitakami Road",
+  "region": "paldea"
+ },
+ {
+  "name": "Kitakami Wilds",
+  "region": "paldea"
+ },
+ {
+  "name": "League Club Room",
+  "region": "paldea"
+ },
+ {
+  "name": "Levincia",
+  "region": "paldea"
+ },
+ {
+  "name": "Los Platos",
+  "region": "paldea"
+ },
+ {
+  "name": "Loyalty Plaza",
+  "region": "paldea"
+ },
+ {
+  "name": "Medali",
+  "region": "paldea"
+ },
+ {
+  "name": "Mesagoza",
+  "region": "paldea"
+ },
+ {
+  "name": "Montenevera",
+  "region": "paldea"
+ },
+ {
+  "name": "Mossfell Confluence",
+  "region": "paldea"
+ },
+ {
+  "name": "Mossui Town",
+  "region": "paldea"
+ },
+ {
+  "name": "Naranja Academy",
+  "region": "paldea"
+ },
+ {
+  "name": "Navi Squad's Base",
+  "region": "paldea"
+ },
+ {
+  "name": "North Paldean Sea",
+  "region": "paldea"
+ },
+ {
+  "name": "North Province (Area One)",
+  "region": "paldea"
+ },
+ {
+  "name": "North Province (Area Three)",
+  "region": "paldea"
+ },
+ {
+  "name": "North Province (Area Two)",
+  "region": "paldea"
+ },
+ {
+  "name": "Oni Mountain",
+  "region": "paldea"
+ },
+ {
+  "name": "Oni's Maw",
+  "region": "paldea"
+ },
+ {
+  "name": "Paradise Barrens",
+  "region": "paldea"
+ },
+ {
+  "name": "Poco Path",
+  "region": "paldea"
+ },
+ {
+  "name": "Pokémon League",
+  "region": "paldea"
+ },
+ {
+  "name": "Polar Biome",
+  "region": "paldea"
+ },
+ {
+  "name": "Polar Plaza",
+  "region": "paldea"
+ },
+ {
+  "name": "Porto Marinada",
+  "region": "paldea"
+ },
+ {
+  "name": "Reveler's Road",
+  "region": "paldea"
+ },
+ {
+  "name": "Ruchbah Squad's Base",
+  "region": "paldea"
+ },
+ {
+  "name": "Savanna Biome",
+  "region": "paldea"
+ },
+ {
+  "name": "Savanna Plaza",
+  "region": "paldea"
+ },
+ {
+  "name": "Schedar Squad's Base",
+  "region": "paldea"
+ },
+ {
+  "name": "Segin Squad's Base",
+  "region": "paldea"
+ },
+ {
+  "name": "Socarrat Trail",
+  "region": "paldea"
+ },
+ {
+  "name": "South Paldean Sea",
+  "region": "paldea"
+ },
+ {
+  "name": "South Province (Area Five)",
+  "region": "paldea"
+ },
+ {
+  "name": "South Province (Area Four)",
+  "region": "paldea"
+ },
+ {
+  "name": "South Province (Area One)",
+  "region": "paldea"
+ },
+ {
+  "name": "South Province (Area Six)",
+  "region": "paldea"
+ },
+ {
+  "name": "South Province (Area Three)",
+  "region": "paldea"
+ },
+ {
+  "name": "South Province (Area Two)",
+  "region": "paldea"
+ },
+ {
+  "name": "Tagtree Thicket",
+  "region": "paldea"
+ },
+ {
+  "name": "Timeless Woods",
+  "region": "paldea"
+ },
+ {
+  "name": "Torchlit Labyrinth",
+  "region": "paldea"
+ },
+ {
+  "name": "Uva Academy",
+  "region": "paldea"
+ },
+ {
+  "name": "West Paldean Sea",
+  "region": "paldea"
+ },
+ {
+  "name": "West Province (Area One)",
+  "region": "paldea"
+ },
+ {
+  "name": "West Province (Area Three)",
+  "region": "paldea"
+ },
+ {
+  "name": "West Province (Area Two)",
+  "region": "paldea"
+ },
+ {
+  "name": "Wistful Fields",
+  "region": "paldea"
+ },
+ {
+  "name": "Zapapico",
+  "region": "paldea"
+ },
+ {
+  "name": "Zero Lab",
+  "region": "paldea"
+ },
+ {
+  "name": "Acuity Cavern",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Acuity Lakefront",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Amity Square",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Battle Arcade",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Battle Castle",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Battle Factory",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Battle Frontier",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Battle Hall",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Battle Park",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Battle Tower",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Battleground",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Café",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Canalave City",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Canalave Library",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Celestic Town",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Contest Hall",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Cycle Shop",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Distortion World",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Eterna City",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Eterna Forest",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Fight Area",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Floaroma Meadow",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Floaroma Town",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Flower Paradise",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Flower Shop",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Footstep House",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Foreign Building",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Fuego Ironworks",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Fullmoon Island",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Galactic HQ",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Game Corner",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Global Terminal",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Grand Lake",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Great Marsh",
+  "region": "sinnoh"
+ },
+ {
+  "name": "GTS",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Hall of Origin",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Hall of Origin",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Hearthome City",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Iceberg Ruins",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Iron Island",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Iron Ruins",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Jubilife City",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Jubilife TV",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Lake Acuity",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Lake Valor",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Lake Verity",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Lost Tower",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Maniac Tunnel",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Mining Museum",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Mt. Coronet",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Newmoon Island",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Old Chateau",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Oreburgh City",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Oreburgh Gate",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Oreburgh Mine",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Pal Park",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Pastoria City",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Poffin House",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Pokémon Day Care",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Pokémon League",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Pokétch Co.",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Ravaged Path",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Resort Area",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Restaurant",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Roaming Sinnoh",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Rock Peak Ruins",
+  "region": "sinnoh"
+ },
+ {
+  "name": "ROTOM's Room",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 201",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 202",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 203",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 204",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 205",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 206",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 207",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 208",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 209",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 210",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 211",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 212",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 213",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 214",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 215",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 216",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 217",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 218",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 219",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 221",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 222",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 224",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 225",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 227",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 228",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Route 229",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Ruin Maniac Cave",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Sandgem Town",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Sea Route 220",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Sea Route 223",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Sea Route 226",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Sea Route 230",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Seabreak Path",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Sendoff Spring",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Snowpoint City",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Snowpoint Temple",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Solaceon Ruins",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Solaceon Town",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Spear Pillar",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Spring Path",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Stark Mountain",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Sunyshore City",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Sunyshore Market",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Survival Area",
+  "region": "sinnoh"
+ },
+ {
+  "name": "T.G. Eterna Bldg",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Trainers’ School",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Trophy Garden",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Turnback Cave",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Twinleaf Town",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Valley Windworks",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Valor Cavern",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Valor Lakefront",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Veilstone City",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Veilstone Store",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Verity Cavern",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Verity Lakefront",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Victory Road",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Villa",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Vista Lighthouse",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Wayward Cave",
+  "region": "sinnoh"
+ },
+ {
+  "name": "Abundant Shrine",
+  "region": "unova"
+ },
+ {
+  "name": "Abyssal Ruins",
+  "region": "unova"
+ },
+ {
+  "name": "Accumula Gate",
+  "region": "unova"
+ },
+ {
+  "name": "Accumula Town",
+  "region": "unova"
+ },
+ {
+  "name": "Anville Town",
+  "region": "unova"
+ },
+ {
+  "name": "Aspertia City",
+  "region": "unova"
+ },
+ {
+  "name": "Aspertia Gate",
+  "region": "unova"
+ },
+ {
+  "name": "Battle Subway",
+  "region": "unova"
+ },
+ {
+  "name": "Black City",
+  "region": "unova"
+ },
+ {
+  "name": "Black Gate",
+  "region": "unova"
+ },
+ {
+  "name": "Black Tower",
+  "region": "unova"
+ },
+ {
+  "name": "Bridge Gate",
+  "region": "unova"
+ },
+ {
+  "name": "Castelia City",
+  "region": "unova"
+ },
+ {
+  "name": "Castelia Gate",
+  "region": "unova"
+ },
+ {
+  "name": "Castelia Sewers",
+  "region": "unova"
+ },
+ {
+  "name": "Cave of Being",
+  "region": "unova"
+ },
+ {
+  "name": "Celestial Tower",
+  "region": "unova"
+ },
+ {
+  "name": "Challenger's Cave",
+  "region": "unova"
+ },
+ {
+  "name": "Chargestone Cave",
+  "region": "unova"
+ },
+ {
+  "name": "Clay Tunnel",
+  "region": "unova"
+ },
+ {
+  "name": "Cold Storage",
+  "region": "unova"
+ },
+ {
+  "name": "Desert Resort",
+  "region": "unova"
+ },
+ {
+  "name": "Dragonspiral Tower",
+  "region": "unova"
+ },
+ {
+  "name": "Dreamyard",
+  "region": "unova"
+ },
+ {
+  "name": "Driftveil City",
+  "region": "unova"
+ },
+ {
+  "name": "Driftveil Drawbridge",
+  "region": "unova"
+ },
+ {
+  "name": "Entralink",
+  "region": "unova"
+ },
+ {
+  "name": "Entree Forest",
+  "region": "unova"
+ },
+ {
+  "name": "Faraway place",
+  "region": "unova"
+ },
+ {
+  "name": "Floccesy Ranch",
+  "region": "unova"
+ },
+ {
+  "name": "Floccesy Town",
+  "region": "unova"
+ },
+ {
+  "name": "Gear Station",
+  "region": "unova"
+ },
+ {
+  "name": "Giant Chasm",
+  "region": "unova"
+ },
+ {
+  "name": "Glacier Room",
+  "region": "unova"
+ },
+ {
+  "name": "Guidance Chamber",
+  "region": "unova"
+ },
+ {
+  "name": "Hidden Grotto",
+  "region": "unova"
+ },
+ {
+  "name": "Humilau City",
+  "region": "unova"
+ },
+ {
+  "name": "Icirrus City",
+  "region": "unova"
+ },
+ {
+  "name": "Iron Room",
+  "region": "unova"
+ },
+ {
+  "name": "Join Avenue",
+  "region": "unova"
+ },
+ {
+  "name": "Lacunosa Town",
+  "region": "unova"
+ },
+ {
+  "name": "Lentimas Town",
+  "region": "unova"
+ },
+ {
+  "name": "Liberty Garden",
+  "region": "unova"
+ },
+ {
+  "name": "Lostlorn Forest",
+  "region": "unova"
+ },
+ {
+  "name": "Marine Tube",
+  "region": "unova"
+ },
+ {
+  "name": "Marvelous Bridge",
+  "region": "unova"
+ },
+ {
+  "name": "Medal Secretariat",
+  "region": "unova"
+ },
+ {
+  "name": "Mistralton Cave",
+  "region": "unova"
+ },
+ {
+  "name": "Mistralton City",
+  "region": "unova"
+ },
+ {
+  "name": "Moor of Icirrus",
+  "region": "unova"
+ },
+ {
+  "name": "Musical Theater",
+  "region": "unova"
+ },
+ {
+  "name": "Mystery Zone",
+  "region": "unova"
+ },
+ {
+  "name": "N's Castle",
+  "region": "unova"
+ },
+ {
+  "name": "Nacrene City",
+  "region": "unova"
+ },
+ {
+  "name": "Nacrene Gate",
+  "region": "unova"
+ },
+ {
+  "name": "Nature Sanctuary",
+  "region": "unova"
+ },
+ {
+  "name": "Nimbasa City",
+  "region": "unova"
+ },
+ {
+  "name": "Nimbasa Gate",
+  "region": "unova"
+ },
+ {
+  "name": "Nuvema Town",
+  "region": "unova"
+ },
+ {
+  "name": "Opelucid City",
+  "region": "unova"
+ },
+ {
+  "name": "Opelucid Gate",
+  "region": "unova"
+ },
+ {
+  "name": "P2 Laboratory",
+  "region": "unova"
+ },
+ {
+  "name": "Pinwheel Forest",
+  "region": "unova"
+ },
+ {
+  "name": "Plasma Frigate",
+  "region": "unova"
+ },
+ {
+  "name": "Pledge Grove",
+  "region": "unova"
+ },
+ {
+  "name": "Poké Transfer Lab",
+  "region": "unova"
+ },
+ {
+  "name": "Pokémon League",
+  "region": "unova"
+ },
+ {
+  "name": "PokéStar Studios",
+  "region": "unova"
+ },
+ {
+  "name": "Relic Castle",
+  "region": "unova"
+ },
+ {
+  "name": "Relic Passage",
+  "region": "unova"
+ },
+ {
+  "name": "Reversal Mountain",
+  "region": "unova"
+ },
+ {
+  "name": "Rocky Mountain Room",
+  "region": "unova"
+ },
+ {
+  "name": "Route 1",
+  "region": "unova"
+ },
+ {
+  "name": "Route 10",
+  "region": "unova"
+ },
+ {
+  "name": "Route 11",
+  "region": "unova"
+ },
+ {
+  "name": "Route 12",
+  "region": "unova"
+ },
+ {
+  "name": "Route 13",
+  "region": "unova"
+ },
+ {
+  "name": "Route 14",
+  "region": "unova"
+ },
+ {
+  "name": "Route 15",
+  "region": "unova"
+ },
+ {
+  "name": "Route 16",
+  "region": "unova"
+ },
+ {
+  "name": "Route 17",
+  "region": "unova"
+ },
+ {
+  "name": "Route 18",
+  "region": "unova"
+ },
+ {
+  "name": "Route 19",
+  "region": "unova"
+ },
+ {
+  "name": "Route 2",
+  "region": "unova"
+ },
+ {
+  "name": "Route 20",
+  "region": "unova"
+ },
+ {
+  "name": "Route 21",
+  "region": "unova"
+ },
+ {
+  "name": "Route 22",
+  "region": "unova"
+ },
+ {
+  "name": "Route 23",
+  "region": "unova"
+ },
+ {
+  "name": "Route 3",
+  "region": "unova"
+ },
+ {
+  "name": "Route 4",
+  "region": "unova"
+ },
+ {
+  "name": "Route 5",
+  "region": "unova"
+ },
+ {
+  "name": "Route 6",
+  "region": "unova"
+ },
+ {
+  "name": "Route 7",
+  "region": "unova"
+ },
+ {
+  "name": "Route 8",
+  "region": "unova"
+ },
+ {
+  "name": "Route 9",
+  "region": "unova"
+ },
+ {
+  "name": "Route Gate",
+  "region": "unova"
+ },
+ {
+  "name": "Royal Unova",
+  "region": "unova"
+ },
+ {
+  "name": "Rumination Field",
+  "region": "unova"
+ },
+ {
+  "name": "Seaside Cave",
+  "region": "unova"
+ },
+ {
+  "name": "Shopping Mall",
+  "region": "unova"
+ },
+ {
+  "name": "Skyarrow Bridge",
+  "region": "unova"
+ },
+ {
+  "name": "Strange House",
+  "region": "unova"
+ },
+ {
+  "name": "Striaton City",
+  "region": "unova"
+ },
+ {
+  "name": "Trial Chamber",
+  "region": "unova"
+ },
+ {
+  "name": "Tubeline Bridge",
+  "region": "unova"
+ },
+ {
+  "name": "Twist Mountain",
+  "region": "unova"
+ },
+ {
+  "name": "Undella Bay",
+  "region": "unova"
+ },
+ {
+  "name": "Undella Gate",
+  "region": "unova"
+ },
+ {
+  "name": "Undella Town",
+  "region": "unova"
+ },
+ {
+  "name": "Underground Ruins",
+  "region": "unova"
+ },
+ {
+  "name": "Unity Tower",
+  "region": "unova"
+ },
+ {
+  "name": "Unova (Roaming)",
+  "region": "unova"
+ },
+ {
+  "name": "Victory Road",
+  "region": "unova"
+ },
+ {
+  "name": "Victory Road",
+  "region": "unova"
+ },
+ {
+  "name": "Village Bridge",
+  "region": "unova"
+ },
+ {
+  "name": "Virbank City",
+  "region": "unova"
+ },
+ {
+  "name": "Virbank Complex",
+  "region": "unova"
+ },
+ {
+  "name": "Virbank Gate",
+  "region": "unova"
+ },
+ {
+  "name": "Wellspring Cave",
+  "region": "unova"
+ },
+ {
+  "name": "White Forest",
+  "region": "unova"
+ },
+ {
+  "name": "White Gate",
+  "region": "unova"
+ },
+ {
+  "name": "White Treehollow",
+  "region": "unova"
+ }
+]
