@@ -1,8 +1,8 @@
 {
   "place": "none",
-  "title": "Pokéagents",
-  "overlay": { "kind": "dialog", "width": 640, "height": 0.75 },
+  "title": "Pokédex",
+  "overlay": { "kind": "dialog", "width": 640, "height": 0.8 },
   "palette": [
-    { "title": "Pokéagents: Collection", "command": "mod.open", "args": { "name": "pokeagents-dex" }, "words": "pokemon pokedex collection" }
+    { "title": "Pokéagents: Pokédex", "command": "mod.open", "args": { "name": "pokeagents-dex" }, "words": "pokemon pokedex collection" }
   ]
 }

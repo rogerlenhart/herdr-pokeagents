@@ -1,8 +1,9 @@
-import { agents, appHome, checking, playSound, readTextFile, setShared, shared, terminals } from "herdr";
+import { agents, appHome, checking, notify, playSound, readTextFile, setShared, shared, terminals } from "herdr";
 import { reconcile } from "./lib/session.js";
 import { observedFrom } from "./lib/observe.js";
 import { cryAllowed } from "./lib/cry.js";
 import { expressionFor } from "./lib/expression.js";
+import { evolutionPhase, evolutionProgress } from "./lib/evolution.js";
 import { locationFor } from "./lib/location.js";
 import { assets, ensureCry, portraitPath, prefetch } from "./assets.js";
 
@@ -19,7 +20,7 @@ class Engine {
     this.steppedAt = 0;
     this.lastCry = null;
     this.seenVersion = -1;
-    this.evolvedAt = new Map();
+    this.evolutions = new Map();
   }
 
   start(cx) {
@@ -52,20 +53,24 @@ class Engine {
     if (signature !== this.signature || now - this.steppedAt >= 30000) {
       this.signature = signature;
       this.steppedAt = now;
-      this.step(list, now);
+      this.step(list, now, cx);
     }
-    const fading = [...this.evolvedAt.values()].some(at => now - at < 5000);
+    const fading = [...this.evolutions.values()].some(e => now - e.at < 5000);
     if (assets.version !== this.seenVersion || fading) {
       this.seenVersion = assets.version;
       cx.notify();
     }
   }
 
-  step(list, now) {
+  step(list, now, cx) {
     const { state, events } = reconcile(this.stored(), observedFrom(list, terminals()), now, { ...this.data, rnd: Math.random });
     this.current = state;
     setShared(SESSIONS, state);
-    for (const event of events) this.handle(event, now);
+    for (const event of events) this.handle(event, now, cx);
+    for (const s of Object.values(state.sessions)) {
+      const next = s.dex === null ? [] : this.data.byDex.get(s.dex)?.evolvesTo ?? [];
+      if ((evolutionProgress(s.workedMs, next.length > 0)?.fraction ?? 0) >= 0.8) next.forEach(dex => this.prefetch(dex));
+    }
   }
 
   prefetch(dex) {
@@ -73,11 +78,19 @@ class Engine {
     prefetch(dex, FACES.filter(e => emotions.includes(e)));
   }
 
-  handle(event, now) {
+  handle(event, now, cx) {
     if (event.type === "captured" || event.type === "evolved") this.prefetch(event.dex);
-    if (event.type === "evolved") this.evolvedAt.set(event.key, now);
+    if (event.type === "evolved") this.evolve(event, now, cx);
     if (event.type === "blocked") this.cry(event.dex, now);
     if (event.type === "collected") this.collect(event.session, now);
+  }
+
+  evolve(event, now, cx) {
+    this.evolutions.set(event.key, { at: now, from: event.from });
+    const name = dex => this.data.byDex.get(dex)?.name ?? `#${dex}`;
+    notify({ title: "What? It's evolving!", body: `${name(event.from)} evolved into ${name(event.dex)}.`, level: "success" });
+    cx.timer.after(1250, cx => cx.notify());
+    cx.timer.after(4050, cx => cx.notify());
   }
 
   cry(dex, now) {
@@ -116,12 +129,16 @@ class Engine {
   face(address, status = null) {
     const s = this.sessionFor(address);
     if (!s || s.dex === null || !this.data) return null;
-    const species = this.data.byDex.get(s.dex);
     const now = Date.now();
-    const { emotion, dim } = expressionFor(status ?? s.status, s.statusSince, now, species?.emotions ?? ["Normal"]);
-    const path = portraitPath(s.dex, emotion) ?? portraitPath(s.dex, "Normal");
+    const evolution = this.evolutions.get(s.key);
+    const phase = evolutionPhase(evolution?.at ?? null, now);
+    const shown = phase === "out" ? evolution.from : s.dex;
+    const species = this.data.byDex.get(s.dex);
+    const { emotion, dim } = expressionFor(status ?? s.status, s.statusSince, now, this.data.byDex.get(shown)?.emotions ?? ["Normal"]);
+    const path = portraitPath(shown, emotion) ?? portraitPath(shown, "Normal") ?? (evolution ? portraitPath(evolution.from, "Normal") : null);
     if (!path) return null;
-    return { path, dim, fresh: now - (this.evolvedAt.get(s.key) ?? 0) < 2500, name: species?.name ?? "" };
+    const progress = evolutionProgress(s.workedMs, (species?.evolvesTo.length ?? 0) > 0);
+    return { path, dim, phase, name: species?.name ?? "", progress };
   }
 
   locationName(spaceId) {

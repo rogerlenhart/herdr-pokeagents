@@ -50,6 +50,8 @@ test("working 40 min across observations gives about 40 min worked and one evolu
   assert.equal(s.baseDex, 4);
   assert.equal(s.dex, 5);
   assert.deepEqual(events.map(e => e.type), ["captured", "evolved"]);
+  assert.equal(events[1].from, 4);
+  assert.equal(events[1].dex, 5);
 });
 
 test("reload counts only the time since the last observation", () => {

@@ -33,8 +33,8 @@ function observe(prev, o, now, ctx, events) {
     for (let stage = before; stage < stageForWorked(next.workedMs); stage++) {
       const evolved = evolveTo(next.dex, ctx.byDex, ctx.rnd);
       if (evolved === null) break;
+      events.push({ type: "evolved", key: next.key, dex: evolved, from: next.dex });
       next.dex = evolved;
-      events.push({ type: "evolved", key: next.key, dex: evolved });
     }
   }
   if (prev && o.status === "blocked" && s.status !== "blocked") events.push({ type: "blocked", key: next.key, dex: next.dex });

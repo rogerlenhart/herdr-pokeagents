@@ -1,5 +1,5 @@
 import { div, image, svg } from "gpui-kit";
-import { h_flex } from "gpui-base";
+import { h_flex, v_flex } from "gpui-base";
 import { engine } from "./engine.js";
 import { agents, terminals, panes, focused, spaces, hc, run, shared, setAgentOrder, window, layoutOptions } from "herdr";
 
@@ -58,10 +58,22 @@ function appIcon(program, size, t) {
     : image(program.icon).size(size).flex_none();
 }
 
-function portrait(face, size, id) {
+function portrait(t, face, size, id) {
   if (!face) return null;
-  return div().id(id).size(size).flex_none().opacity(face.fresh ? 0.15 : face.dim ? 0.45 : 1).transition("opacity", 700)
-    .child(image(face.path).size(size));
+  const ring = size >= 32 ? 2 : 1.5;
+  return h_flex().id(id).size(size).flex_none().items_center().justify_center().rounded_full()
+    .border(ring).border_color(face.phase ? "#ffffff" : t.input)
+    .opacity(face.phase === "out" ? 0 : face.dim ? 0.45 : 1).transition("opacity", { duration: 1100, easing: "ease-in-out" })
+    .child(image(face.path).size(size - ring * 2).rounded_full());
+}
+
+function evolutionBar(t, progress, address) {
+  const minutes = Math.max(1, Math.ceil(progress.remainingMs / 60000));
+  const percent = Math.floor(progress.fraction * 100);
+  return h_flex().id(`evolution-${address}`).gap(6).items_center().tooltip(`Evolves in ${minutes} min of work`)
+    .child(div().h(3).flex_1().max_w(140).rounded_full().bg(t.hover)
+      .child(div().h_full().w(`${percent}%`).rounded_full().bg(t.working)))
+    .child(div().text_size(10).text_color(t.dim).child(`${percent}%`));
 }
 
 function mark(t, status, compact = false) {
@@ -200,11 +212,11 @@ export class AgentList {
     const duration = age(now - this.changed[a.address].at);
     const machine = a.address.includes("/") ? a.address.split("/")[0] : null;
     const face = engine.face(a.address);
-    const pic = portrait(face, 26, `agent-face-${a.address}`) ?? appIcon(a.program, 15, t);
+    const pic = portrait(t, face, 44, `agent-face-${a.address}`) ?? appIcon(a.program, 15, t);
     const full = byPriority || a.pinned;
     const title = full ? a.space_name || label : detail ?? (/^\d+$/.test(label) ? a.program?.name || label : label);
     const helperStatus = members.reduce((top, kid) => urgency(kid.status) > urgency(top) ? kid.status : top, null);
-    return h_flex().id(`agent-${a.address}`).h(34).px(8).gap(7).rounded(7).flex_none().items_center()
+    return h_flex().id(`agent-${a.address}`).h(face ? 50 : 34).px(8).gap(7).rounded(7).flex_none().items_center()
       .when(a.focused, el => el.bg(t.selected))
       .hover(s => s.bg(t.hover)).cursor_pointer()
       .tooltip([face?.name, a.space_name, detail, machine].filter(Boolean).join(" · "))
@@ -216,9 +228,11 @@ export class AgentList {
       .on_click(() => run("pane.focus", { pane: a.pane }))
       .when(Boolean(pic), el => el.child(div().id(`agent-icon-${a.address}`).flex_none().child(pic)
         .when(members.length > 0 && !forced, icon => icon.on_click(toggle))))
-      .child(h_flex().flex_1().min_w(0).items_center().gap(5)
-        .child(div().min_w(0).max_w(full && detail ? 112 : 200).truncate().text_color(a.status === "idle" && !a.focused ? t.muted : t.foreground).child(title))
-        .when(full && Boolean(detail), el => el.child(div().flex_1().min_w(0).truncate().text_color(t.dim).child(`· ${detail}`))))
+      .child(v_flex().flex_1().min_w(0).gap(5)
+        .child(h_flex().min_w(0).items_center().gap(5)
+          .child(div().min_w(0).max_w(full && detail ? 112 : 200).truncate().text_color(a.status === "idle" && !a.focused ? t.muted : t.foreground).child(title))
+          .when(full && Boolean(detail), el => el.child(div().flex_1().min_w(0).truncate().text_color(t.dim).child(`· ${detail}`))))
+        .when(Boolean(face?.progress), el => el.child(evolutionBar(t, face.progress, a.address))))
       .when(Boolean(machine), el => el.child(div().text_size(10).text_color(t.dim).child(machine)))
       .when(members.length > 0, el => el.child(h_flex().id(`helper-fold-${a.address}`).gap(2).flex_none().items_center()
         .text_size(11.5).text_color(folded ? t[helperStatus] ?? t.dim : t.dim)
@@ -241,8 +255,8 @@ export class AgentList {
   }
 
   subRow(t, parent, { terminal: k, status, lines }, shown, listed, byPriority) {
-    const pic = portrait(engine.face(parent, status), 16, `helper-face-${k.address}`) ?? appIcon(k.program, 14, t);
-    return h_flex().id(`helper-${parent}-${k.address}`).h(26).pl(28).pr(8).rounded(7).flex_none().items_center()
+    const pic = portrait(t, engine.face(parent, status), 24, `helper-face-${k.address}`) ?? appIcon(k.program, 14, t);
+    return h_flex().id(`helper-${parent}-${k.address}`).h(30).pl(28).pr(8).rounded(7).flex_none().items_center()
       .when(k.address === shown, el => el.bg(t.selected)).hover(s => s.bg(t.hover)).cursor_pointer()
       .on_click(() => run(listed.has(k.address) ? "pane.focus" : "terminal.peek", { terminal: k.address }))
       .children(lines.map(line => div().self_start().mt(-4).w(9).h(17).mr(4).flex_none()
@@ -300,7 +314,7 @@ export class AgentList {
     if (rail) return ordered.map(({ agent: a }, i) => h_flex().flex_none().justify_center().child(h_flex().id(`agent-${a.address}`).w(36).h(26).px(1).gap(3)
       .rounded(6).flex_none().items_center().when(a.focused, el => el.bg(t.selected)).hover(s => s.bg(t.hover))
       .tooltip(`${a.space_name} · ${a.tab_name}`).on_click(() => run("pane.focus", { pane: a.pane }))
-      .child(h_flex().flex_1().min_w(0).justify_end().child(portrait(engine.face(a.address), 20, `rail-face-${a.address}`) ?? appIcon(a.program, 15, t) ?? div().text_color(a.focused ? t.foreground : t.muted).child(String(i + 1))))
+      .child(h_flex().flex_1().min_w(0).justify_end().child(portrait(t, engine.face(a.address), 20, `rail-face-${a.address}`) ?? appIcon(a.program, 15, t) ?? div().text_color(a.focused ? t.foreground : t.muted).child(String(i + 1))))
       .child(mark(t, a.status, true))));
 
     const titles = labelsFor(ordered.map(({ agent }) => agent));

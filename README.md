@@ -1,6 +1,6 @@
 # pokeagents
 
-A personal mod for Herdr's desktop app. Each agent session in the sidebar catches a Pokémon when it first starts working. Its portrait changes expression with the agent's status, its cry is the "needs you" sound, it evolves with time spent working, and it goes to a collection when the session ends.
+A personal mod for Herdr's desktop app. Each agent session in the sidebar catches a Pokémon when it first starts working. Its portrait changes expression with the agent's status, its cry is the "needs you" sound, it evolves with time spent working, and it is registered in a Pokédex when the session ends.
 
 Design: `docs/superpowers/specs/2026-12-08-pokeagents-design.md`.
 
@@ -16,7 +16,7 @@ bash scripts/install.sh
 bash scripts/uninstall.sh
 ```
 
-The installer copies `mods/pokeagents-side` and `mods/pokeagents-dex` into `~/.config/herdr-app/mods`, clones the `main` layout as `pokeagents` with the Agents list pointed at `pokeagents-side`, and switches to it. It also sets `sounds.blocked` in `settings.json` to a silent file, so Herdr's own "needs you" sound does not play over the cry. That setting applies to every layout. `alt-shift-d` (only in the `pokeagents` layout) and the palette entry "Pokéagents: Collection" open the collection.
+The installer copies `mods/pokeagents-side` and `mods/pokeagents-dex` into `~/.config/herdr-app/mods`, clones the `main` layout as `pokeagents` with the Agents list pointed at `pokeagents-side`, and switches to it. It also sets `sounds.blocked` in `settings.json` to a silent file, so Herdr's own "needs you" sound does not play over the cry. That setting applies to every layout. `alt-shift-d` (only in the `pokeagents` layout) and the palette entry "Pokéagents: Pokédex" open the Pokédex.
 
 The uninstaller switches back to `main`, restores `sounds.blocked` and `keys.json`, and removes the mods, the layout and the downloaded cache. The collection stays in `shared.json` under `pokeagents.sessions` and `pokeagents.collection`.
 
@@ -32,7 +32,7 @@ The uninstaller switches back to `main`, restores `sounds.blocked` and `keys.jso
 - Capture: on the first `working`, weighted by each species' capture rate, among first-stage species.
 - Evolution: stage 2 at 30 min of working, stage 3 at 90 min; branches are picked at random.
 - Helpers (subagents) show their parent's Pokémon and feed its expression and cry.
-- A session ends 10 min after its terminal disappears. Sessions with at least 5 min of work go to the collection.
+- A session ends 10 min after its terminal disappears. Sessions with at least 5 min of work go to the Pokédex.
 - Each space gets a location name from the games, shown when the list is grouped by space.
 
 ## Development
@@ -41,6 +41,8 @@ The uninstaller switches back to `main`, restores `sounds.blocked` and `keys.jso
 npm test
 npm run build-data
 ```
+
+`pokeagents-dex` uses `assets.js` and `lib/` from `pokeagents-side`; mods cannot import across folders, so `install.sh` copies them in.
 
 `build-data` regenerates `mods/pokeagents-side/data/*.json` from PokeAPI and PMDCollab's `tracker.json`, caching responses under `.cache/`.
 

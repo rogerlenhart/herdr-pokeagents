@@ -9,7 +9,12 @@ step() { printf '==> %s\n' "$*"; }
 for mod in pokeagents-side pokeagents-dex; do
   step "copy mod $mod"
   mkdir -p "$APP/mods/$mod"
-  rsync -a --delete --exclude jsconfig.json --exclude '*.d.ts' "$REPO/mods/$mod/" "$APP/mods/$mod/"
+  rsync -a --delete --exclude jsconfig.json --exclude '*.d.ts' --exclude assets.js --exclude lib "$REPO/mods/$mod/" "$APP/mods/$mod/"
+  if [ "$mod" = pokeagents-dex ]; then
+    rsync -a --delete "$REPO/mods/pokeagents-side/assets.js" "$REPO/mods/pokeagents-side/lib" "$APP/mods/$mod/"
+  else
+    rsync -a --delete "$REPO/mods/$mod/assets.js" "$REPO/mods/$mod/lib" "$APP/mods/$mod/"
+  fi
   herdr-app check "$APP/mods/$mod"
 done
 

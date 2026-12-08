@@ -53,3 +53,21 @@ test("locationFor is deterministic and spreads spaces", () => {
   assert.deepEqual(locationFor("sp1", locs), locationFor("sp1", locs));
   assert.notDeepEqual(locationFor("sp1", locs), locationFor("sp2", locs));
 });
+
+test("evolutionProgress measures the way to the next stage", async () => {
+  const { evolutionProgress } = await import("../mods/pokeagents-side/lib/evolution.js");
+  assert.deepEqual(evolutionProgress(15 * MIN, true), { fraction: 0.5, remainingMs: 15 * MIN });
+  assert.deepEqual(evolutionProgress(60 * MIN, true), { fraction: 0.5, remainingMs: 30 * MIN });
+  assert.equal(evolutionProgress(90 * MIN, true), null);
+  assert.equal(evolutionProgress(10 * MIN, false), null);
+});
+
+test("evolutionPhase fades the old form out, then the new one in with a glow", async () => {
+  const { evolutionPhase } = await import("../mods/pokeagents-side/lib/evolution.js");
+  assert.equal(evolutionPhase(null, 0), null);
+  assert.equal(evolutionPhase(0, 0), "out");
+  assert.equal(evolutionPhase(0, 1199), "out");
+  assert.equal(evolutionPhase(0, 1200), "in");
+  assert.equal(evolutionPhase(0, 3999), "in");
+  assert.equal(evolutionPhase(0, 4000), null);
+});
