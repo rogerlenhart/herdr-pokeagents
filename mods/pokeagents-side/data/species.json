@@ -9,6 +9,13 @@
   "evolvesTo": [
    2
   ],
+  "evolutions": [
+   {
+    "to": 2,
+    "mode": "level",
+    "level": 16
+   }
+  ],
   "emotions": [
    "Angry",
    "Crying",
@@ -39,6 +46,13 @@
   "evolvesTo": [
    3
   ],
+  "evolutions": [
+   {
+    "to": 3,
+    "mode": "level",
+    "level": 32
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -66,6 +80,7 @@
   "mythical": false,
   "evolvesFrom": 2,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -94,6 +109,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    5
+  ],
+  "evolutions": [
+   {
+    "to": 5,
+    "mode": "level",
+    "level": 16
+   }
   ],
   "emotions": [
    "Angry",
@@ -128,6 +150,13 @@
   "evolvesTo": [
    6
   ],
+  "evolutions": [
+   {
+    "to": 6,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -155,6 +184,7 @@
   "mythical": false,
   "evolvesFrom": 5,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Happy",
    "Normal",
@@ -184,6 +214,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    8
+  ],
+  "evolutions": [
+   {
+    "to": 8,
+    "mode": "level",
+    "level": 16
+   }
   ],
   "emotions": [
    "Angry",
@@ -215,6 +252,13 @@
   "evolvesTo": [
    9
   ],
+  "evolutions": [
+   {
+    "to": 9,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -242,6 +286,7 @@
   "mythical": false,
   "evolvesFrom": 8,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Pain",
    "Normal",
@@ -270,6 +315,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    11
+  ],
+  "evolutions": [
+   {
+    "to": 11,
+    "mode": "level",
+    "level": 7
+   }
   ],
   "emotions": [
    "Inspired",
@@ -300,6 +352,13 @@
   "evolvesTo": [
    12
   ],
+  "evolutions": [
+   {
+    "to": 12,
+    "mode": "level",
+    "level": 10
+   }
+  ],
   "emotions": [
    "Normal",
    "Pain",
@@ -327,6 +386,7 @@
   "mythical": false,
   "evolvesFrom": 11,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -355,6 +415,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    14
+  ],
+  "evolutions": [
+   {
+    "to": 14,
+    "mode": "level",
+    "level": 7
+   }
   ],
   "emotions": [
    "Normal",
@@ -385,6 +452,13 @@
   "evolvesTo": [
    15
   ],
+  "evolutions": [
+   {
+    "to": 15,
+    "mode": "level",
+    "level": 10
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -412,6 +486,7 @@
   "mythical": false,
   "evolvesFrom": 14,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -440,6 +515,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    17
+  ],
+  "evolutions": [
+   {
+    "to": 17,
+    "mode": "level",
+    "level": 18
+   }
   ],
   "emotions": [
    "Normal",
@@ -470,6 +552,13 @@
   "evolvesTo": [
    18
   ],
+  "evolutions": [
+   {
+    "to": 18,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal",
    "Worried"
@@ -483,6 +572,7 @@
   "mythical": false,
   "evolvesFrom": 17,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -512,6 +602,13 @@
   "evolvesTo": [
    20
   ],
+  "evolutions": [
+   {
+    "to": 20,
+    "mode": "level",
+    "level": 20
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -539,6 +636,7 @@
   "mythical": false,
   "evolvesFrom": 19,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Pain",
@@ -554,6 +652,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    22
+  ],
+  "evolutions": [
+   {
+    "to": 22,
+    "mode": "level",
+    "level": 20
+   }
   ],
   "emotions": [
    "Normal",
@@ -583,6 +688,7 @@
   "mythical": false,
   "evolvesFrom": 21,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Joyous",
@@ -601,6 +707,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    24
+  ],
+  "evolutions": [
+   {
+    "to": 24,
+    "mode": "level",
+    "level": 22
+   }
   ],
   "emotions": [
    "Normal",
@@ -630,6 +743,7 @@
   "mythical": false,
   "evolvesFrom": 23,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Normal",
@@ -658,6 +772,13 @@
   "evolvesFrom": 172,
   "evolvesTo": [
    26
+  ],
+  "evolutions": [
+   {
+    "to": 26,
+    "mode": "item",
+    "item": "thunder-stone"
+   }
   ],
   "emotions": [
    "Angry",
@@ -688,6 +809,7 @@
   "mythical": false,
   "evolvesFrom": 25,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -717,6 +839,13 @@
   "evolvesTo": [
    28
   ],
+  "evolutions": [
+   {
+    "to": 28,
+    "mode": "level",
+    "level": 22
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -744,6 +873,7 @@
   "mythical": false,
   "evolvesFrom": 27,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -772,6 +902,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    30
+  ],
+  "evolutions": [
+   {
+    "to": 30,
+    "mode": "level",
+    "level": 16
+   }
   ],
   "emotions": [
    "Normal",
@@ -805,6 +942,13 @@
   "evolvesTo": [
    31
   ],
+  "evolutions": [
+   {
+    "to": 31,
+    "mode": "item",
+    "item": "moon-stone"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -832,6 +976,7 @@
   "mythical": false,
   "evolvesFrom": 30,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -863,6 +1008,13 @@
   "evolvesTo": [
    33
   ],
+  "evolutions": [
+   {
+    "to": 33,
+    "mode": "level",
+    "level": 16
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -892,6 +1044,13 @@
   "evolvesTo": [
    34
   ],
+  "evolutions": [
+   {
+    "to": 34,
+    "mode": "item",
+    "item": "moon-stone"
+   }
+  ],
   "emotions": [
    "Normal",
    "Pain",
@@ -907,6 +1066,7 @@
   "mythical": false,
   "evolvesFrom": 33,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Surprised",
@@ -937,6 +1097,13 @@
   "evolvesFrom": 173,
   "evolvesTo": [
    36
+  ],
+  "evolutions": [
+   {
+    "to": 36,
+    "mode": "item",
+    "item": "moon-stone"
+   }
   ],
   "emotions": [
    "Normal",
@@ -981,6 +1148,7 @@
   "mythical": false,
   "evolvesFrom": 35,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -1026,6 +1194,13 @@
   "evolvesTo": [
    38
   ],
+  "evolutions": [
+   {
+    "to": 38,
+    "mode": "item",
+    "item": "fire-stone"
+   }
+  ],
   "emotions": [
    "Angry",
    "Crying",
@@ -1053,6 +1228,7 @@
   "mythical": false,
   "evolvesFrom": 37,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -1085,6 +1261,13 @@
   "evolvesTo": [
    40
   ],
+  "evolutions": [
+   {
+    "to": 40,
+    "mode": "item",
+    "item": "moon-stone"
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -1113,6 +1296,7 @@
   "mythical": false,
   "evolvesFrom": 39,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sad",
    "Crying",
@@ -1141,6 +1325,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    42
+  ],
+  "evolutions": [
+   {
+    "to": 42,
+    "mode": "level",
+    "level": 22
+   }
   ],
   "emotions": [
    "Normal",
@@ -1175,6 +1366,12 @@
   "evolvesTo": [
    169
   ],
+  "evolutions": [
+   {
+    "to": 169,
+    "mode": "friendship"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -1203,6 +1400,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    44
+  ],
+  "evolutions": [
+   {
+    "to": 44,
+    "mode": "level",
+    "level": 21
+   }
   ],
   "emotions": [
    "Normal",
@@ -1233,6 +1437,18 @@
   "evolvesTo": [
    45,
    182
+  ],
+  "evolutions": [
+   {
+    "to": 45,
+    "mode": "item",
+    "item": "leaf-stone"
+   },
+   {
+    "to": 182,
+    "mode": "item",
+    "item": "sun-stone"
+   }
   ],
   "emotions": [
    "Normal",
@@ -1277,6 +1493,7 @@
   "mythical": false,
   "evolvesFrom": 44,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -1290,6 +1507,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    47
+  ],
+  "evolutions": [
+   {
+    "to": 47,
+    "mode": "level",
+    "level": 24
+   }
   ],
   "emotions": [
    "Normal",
@@ -1318,6 +1542,7 @@
   "mythical": false,
   "evolvesFrom": 46,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -1331,6 +1556,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    49
+  ],
+  "evolutions": [
+   {
+    "to": 49,
+    "mode": "level",
+    "level": 31
+   }
   ],
   "emotions": [
    "Normal",
@@ -1359,6 +1591,7 @@
   "mythical": false,
   "evolvesFrom": 48,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -1388,6 +1621,13 @@
   "evolvesTo": [
    51
   ],
+  "evolutions": [
+   {
+    "to": 51,
+    "mode": "level",
+    "level": 26
+   }
+  ],
   "emotions": [
    "Normal",
    "Stunned",
@@ -1415,6 +1655,7 @@
   "mythical": false,
   "evolvesFrom": 50,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -1444,6 +1685,18 @@
   "evolvesTo": [
    53,
    863
+  ],
+  "evolutions": [
+   {
+    "to": 53,
+    "mode": "level",
+    "level": 28
+   },
+   {
+    "to": 863,
+    "mode": "level",
+    "level": 28
+   }
   ],
   "emotions": [
    "Angry",
@@ -1475,6 +1728,7 @@
   "mythical": false,
   "evolvesFrom": 52,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -1504,6 +1758,13 @@
   "evolvesTo": [
    55
   ],
+  "evolutions": [
+   {
+    "to": 55,
+    "mode": "level",
+    "level": 33
+   }
+  ],
   "emotions": [
    "Sad",
    "Shouting",
@@ -1531,6 +1792,7 @@
   "mythical": false,
   "evolvesFrom": 54,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -1560,6 +1822,13 @@
   "evolvesTo": [
    57
   ],
+  "evolutions": [
+   {
+    "to": 57,
+    "mode": "level",
+    "level": 28
+   }
+  ],
   "emotions": [
    "Happy",
    "Normal",
@@ -1577,6 +1846,12 @@
   "evolvesTo": [
    979
   ],
+  "evolutions": [
+   {
+    "to": 979,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Normal^"
@@ -1591,6 +1866,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    59
+  ],
+  "evolutions": [
+   {
+    "to": 59,
+    "mode": "item",
+    "item": "fire-stone"
+   }
   ],
   "emotions": [
    "Normal",
@@ -1619,6 +1901,7 @@
   "mythical": false,
   "evolvesFrom": 58,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -1649,6 +1932,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    61
+  ],
+  "evolutions": [
+   {
+    "to": 61,
+    "mode": "level",
+    "level": 25
+   }
   ],
   "emotions": [
    "Normal",
@@ -1698,6 +1988,17 @@
    62,
    186
   ],
+  "evolutions": [
+   {
+    "to": 62,
+    "mode": "item",
+    "item": "water-stone"
+   },
+   {
+    "to": 186,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Normal^",
@@ -1741,6 +2042,7 @@
   "mythical": false,
   "evolvesFrom": 61,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -1786,6 +2088,13 @@
   "evolvesTo": [
    64
   ],
+  "evolutions": [
+   {
+    "to": 64,
+    "mode": "level",
+    "level": 16
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -1815,6 +2124,12 @@
   "evolvesTo": [
    65
   ],
+  "evolutions": [
+   {
+    "to": 65,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Surprised",
@@ -1842,6 +2157,7 @@
   "mythical": false,
   "evolvesFrom": 64,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Happy",
    "Normal",
@@ -1870,6 +2186,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    67
+  ],
+  "evolutions": [
+   {
+    "to": 67,
+    "mode": "level",
+    "level": 28
+   }
   ],
   "emotions": [
    "Sad",
@@ -1900,6 +2223,12 @@
   "evolvesTo": [
    68
   ],
+  "evolutions": [
+   {
+    "to": 68,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -1927,6 +2256,7 @@
   "mythical": false,
   "evolvesFrom": 67,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -1940,6 +2270,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    70
+  ],
+  "evolutions": [
+   {
+    "to": 70,
+    "mode": "level",
+    "level": 21
+   }
   ],
   "emotions": [
    "Normal",
@@ -1970,6 +2307,13 @@
   "evolvesTo": [
    71
   ],
+  "evolutions": [
+   {
+    "to": 71,
+    "mode": "item",
+    "item": "leaf-stone"
+   }
+  ],
   "emotions": [
    "Normal",
    "Normal^",
@@ -1985,6 +2329,7 @@
   "mythical": false,
   "evolvesFrom": 70,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -1999,6 +2344,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    73
+  ],
+  "evolutions": [
+   {
+    "to": 73,
+    "mode": "level",
+    "level": 30
+   }
   ],
   "emotions": [
    "Normal",
@@ -2027,6 +2379,7 @@
   "mythical": false,
   "evolvesFrom": 72,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -2040,6 +2393,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    75
+  ],
+  "evolutions": [
+   {
+    "to": 75,
+    "mode": "level",
+    "level": 25
+   }
   ],
   "emotions": [
    "Normal",
@@ -2058,6 +2418,12 @@
   "evolvesTo": [
    76
   ],
+  "evolutions": [
+   {
+    "to": 76,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Angry",
    "Joyous",
@@ -2075,6 +2441,7 @@
   "mythical": false,
   "evolvesFrom": 75,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Surprised"
@@ -2089,6 +2456,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    78
+  ],
+  "evolutions": [
+   {
+    "to": 78,
+    "mode": "level",
+    "level": 40
+   }
   ],
   "emotions": [
    "Normal",
@@ -2117,6 +2491,7 @@
   "mythical": false,
   "evolvesFrom": 77,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -2147,6 +2522,18 @@
    80,
    199
   ],
+  "evolutions": [
+   {
+    "to": 80,
+    "mode": "level",
+    "level": 37
+   },
+   {
+    "to": 199,
+    "mode": "item",
+    "item": "galarica-wreath"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -2174,6 +2561,7 @@
   "mythical": false,
   "evolvesFrom": 79,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sad",
@@ -2195,6 +2583,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    82
+  ],
+  "evolutions": [
+   {
+    "to": 82,
+    "mode": "level",
+    "level": 30
+   }
   ],
   "emotions": [
    "Joyous",
@@ -2243,6 +2638,13 @@
   "evolvesTo": [
    462
   ],
+  "evolutions": [
+   {
+    "to": 462,
+    "mode": "item",
+    "item": "thunder-stone"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sad",
@@ -2262,6 +2664,12 @@
   "evolvesFrom": null,
   "evolvesTo": [
    865
+  ],
+  "evolutions": [
+   {
+    "to": 865,
+    "mode": "fallback"
+   }
   ],
   "emotions": [
    "Normal",
@@ -2308,6 +2716,13 @@
   "evolvesTo": [
    85
   ],
+  "evolutions": [
+   {
+    "to": 85,
+    "mode": "level",
+    "level": 31
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -2335,6 +2750,7 @@
   "mythical": false,
   "evolvesFrom": 84,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -2365,6 +2781,13 @@
   "evolvesTo": [
    87
   ],
+  "evolutions": [
+   {
+    "to": 87,
+    "mode": "level",
+    "level": 34
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -2392,6 +2815,7 @@
   "mythical": false,
   "evolvesFrom": 86,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -2421,6 +2845,13 @@
   "evolvesTo": [
    89
   ],
+  "evolutions": [
+   {
+    "to": 89,
+    "mode": "level",
+    "level": 38
+   }
+  ],
   "emotions": [
    "Normal",
    "Pain",
@@ -2435,6 +2866,7 @@
   "mythical": false,
   "evolvesFrom": 88,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -2448,6 +2880,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    91
+  ],
+  "evolutions": [
+   {
+    "to": 91,
+    "mode": "item",
+    "item": "water-stone"
+   }
   ],
   "emotions": [
    "Normal",
@@ -2478,6 +2917,7 @@
   "mythical": false,
   "evolvesFrom": 90,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -2491,6 +2931,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    93
+  ],
+  "evolutions": [
+   {
+    "to": 93,
+    "mode": "level",
+    "level": 25
+   }
   ],
   "emotions": [
    "Normal",
@@ -2520,6 +2967,12 @@
   "evolvesFrom": 92,
   "evolvesTo": [
    94
+  ],
+  "evolutions": [
+   {
+    "to": 94,
+    "mode": "fallback"
+   }
   ],
   "emotions": [
    "Angry",
@@ -2551,6 +3004,7 @@
   "mythical": false,
   "evolvesFrom": 93,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sad",
    "Pain",
@@ -2584,6 +3038,13 @@
   "evolvesTo": [
    208
   ],
+  "evolutions": [
+   {
+    "to": 208,
+    "mode": "item",
+    "item": "metal-coat"
+   }
+  ],
   "emotions": [
    "Normal",
    "Surprised",
@@ -2599,6 +3060,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    97
+  ],
+  "evolutions": [
+   {
+    "to": 97,
+    "mode": "level",
+    "level": 26
+   }
   ],
   "emotions": [
    "Happy",
@@ -2623,6 +3091,7 @@
   "mythical": false,
   "evolvesFrom": 96,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -2652,6 +3121,13 @@
   "evolvesTo": [
    99
   ],
+  "evolutions": [
+   {
+    "to": 99,
+    "mode": "level",
+    "level": 28
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -2680,6 +3156,7 @@
   "mythical": false,
   "evolvesFrom": 98,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -2725,6 +3202,13 @@
   "evolvesTo": [
    101
   ],
+  "evolutions": [
+   {
+    "to": 101,
+    "mode": "level",
+    "level": 30
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -2752,6 +3236,7 @@
   "mythical": false,
   "evolvesFrom": 100,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -2784,6 +3269,13 @@
   "evolvesTo": [
    103
   ],
+  "evolutions": [
+   {
+    "to": 103,
+    "mode": "item",
+    "item": "leaf-stone"
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -2796,6 +3288,7 @@
   "mythical": false,
   "evolvesFrom": 102,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -2833,6 +3326,13 @@
   "evolvesTo": [
    105
   ],
+  "evolutions": [
+   {
+    "to": 105,
+    "mode": "level",
+    "level": 28
+   }
+  ],
   "emotions": [
    "Sad",
    "Shouting",
@@ -2860,6 +3360,7 @@
   "mythical": false,
   "evolvesFrom": 104,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Joyous",
@@ -2887,6 +3388,7 @@
   "mythical": false,
   "evolvesFrom": 236,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Special0",
@@ -2915,6 +3417,7 @@
   "mythical": false,
   "evolvesFrom": 236,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -2928,6 +3431,12 @@
   "evolvesFrom": null,
   "evolvesTo": [
    463
+  ],
+  "evolutions": [
+   {
+    "to": 463,
+    "mode": "fallback"
+   }
   ],
   "emotions": [
    "Normal",
@@ -2943,6 +3452,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    110
+  ],
+  "evolutions": [
+   {
+    "to": 110,
+    "mode": "level",
+    "level": 35
+   }
   ],
   "emotions": [
    "Normal",
@@ -2972,6 +3488,7 @@
   "mythical": false,
   "evolvesFrom": 109,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -2986,6 +3503,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    112
+  ],
+  "evolutions": [
+   {
+    "to": 112,
+    "mode": "level",
+    "level": 42
+   }
   ],
   "emotions": [
    "Normal",
@@ -3015,6 +3539,13 @@
   "evolvesFrom": 111,
   "evolvesTo": [
    464
+  ],
+  "evolutions": [
+   {
+    "to": 464,
+    "mode": "item",
+    "item": "protector"
+   }
   ],
   "emotions": [
    "Normal",
@@ -3046,6 +3577,12 @@
   "evolvesTo": [
    242
   ],
+  "evolutions": [
+   {
+    "to": 242,
+    "mode": "friendship"
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -3075,6 +3612,12 @@
   "evolvesTo": [
    465
   ],
+  "evolutions": [
+   {
+    "to": 465,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -3102,6 +3645,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Happy",
    "Normal",
@@ -3132,6 +3676,13 @@
   "evolvesTo": [
    117
   ],
+  "evolutions": [
+   {
+    "to": 117,
+    "mode": "level",
+    "level": 32
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -3161,6 +3712,12 @@
   "evolvesTo": [
    230
   ],
+  "evolutions": [
+   {
+    "to": 230,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -3174,6 +3731,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    119
+  ],
+  "evolutions": [
+   {
+    "to": 119,
+    "mode": "level",
+    "level": 33
+   }
   ],
   "emotions": [
    "Normal",
@@ -3191,6 +3755,7 @@
   "mythical": false,
   "evolvesFrom": 118,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -3204,6 +3769,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    121
+  ],
+  "evolutions": [
+   {
+    "to": 121,
+    "mode": "item",
+    "item": "water-stone"
+   }
   ],
   "emotions": [
    "Normal",
@@ -3224,6 +3796,7 @@
   "mythical": false,
   "evolvesFrom": 120,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -3237,6 +3810,13 @@
   "evolvesFrom": 439,
   "evolvesTo": [
    866
+  ],
+  "evolutions": [
+   {
+    "to": 866,
+    "mode": "level",
+    "level": 42
+   }
   ],
   "emotions": [
    "Normal"
@@ -3252,6 +3832,18 @@
   "evolvesTo": [
    212,
    900
+  ],
+  "evolutions": [
+   {
+    "to": 212,
+    "mode": "item",
+    "item": "metal-coat"
+   },
+   {
+    "to": 900,
+    "mode": "item",
+    "item": "black-augurite"
+   }
   ],
   "emotions": [
    "Normal",
@@ -3280,6 +3872,7 @@
   "mythical": false,
   "evolvesFrom": 238,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -3293,6 +3886,13 @@
   "evolvesFrom": 239,
   "evolvesTo": [
    466
+  ],
+  "evolutions": [
+   {
+    "to": 466,
+    "mode": "item",
+    "item": "electirizer"
+   }
   ],
   "emotions": [
    "Normal",
@@ -3339,6 +3939,13 @@
   "evolvesTo": [
    467
   ],
+  "evolutions": [
+   {
+    "to": 467,
+    "mode": "item",
+    "item": "magmarizer"
+   }
+  ],
   "emotions": [
    "Normal",
    "Inspired",
@@ -3353,6 +3960,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -3365,6 +3973,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -3394,6 +4003,13 @@
   "evolvesTo": [
    130
   ],
+  "evolutions": [
+   {
+    "to": 130,
+    "mode": "level",
+    "level": 20
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -3421,6 +4037,7 @@
   "mythical": false,
   "evolvesFrom": 129,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Stunned",
@@ -3448,6 +4065,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -3475,6 +4093,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sad",
@@ -3512,6 +4131,47 @@
    471,
    700
   ],
+  "evolutions": [
+   {
+    "to": 134,
+    "mode": "item",
+    "item": "water-stone"
+   },
+   {
+    "to": 135,
+    "mode": "item",
+    "item": "thunder-stone"
+   },
+   {
+    "to": 136,
+    "mode": "item",
+    "item": "fire-stone"
+   },
+   {
+    "to": 196,
+    "mode": "friendship",
+    "time": "day"
+   },
+   {
+    "to": 197,
+    "mode": "friendship",
+    "time": "night"
+   },
+   {
+    "to": 470,
+    "mode": "item",
+    "item": "leaf-stone"
+   },
+   {
+    "to": 471,
+    "mode": "item",
+    "item": "ice-stone"
+   },
+   {
+    "to": 700,
+    "mode": "friendship"
+   }
+  ],
   "emotions": [
    "Angry",
    "Crying",
@@ -3539,6 +4199,7 @@
   "mythical": false,
   "evolvesFrom": 133,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -3566,6 +4227,7 @@
   "mythical": false,
   "evolvesFrom": 133,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -3593,6 +4255,7 @@
   "mythical": false,
   "evolvesFrom": 133,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -3621,6 +4284,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    233
+  ],
+  "evolutions": [
+   {
+    "to": 233,
+    "mode": "item",
+    "item": "up-grade"
+   }
   ],
   "emotions": [
    "Normal",
@@ -3651,6 +4321,13 @@
   "evolvesTo": [
    139
   ],
+  "evolutions": [
+   {
+    "to": 139,
+    "mode": "level",
+    "level": 40
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -3678,6 +4355,7 @@
   "mythical": false,
   "evolvesFrom": 138,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -3691,6 +4369,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    141
+  ],
+  "evolutions": [
+   {
+    "to": 141,
+    "mode": "level",
+    "level": 40
+   }
   ],
   "emotions": [
    "Normal",
@@ -3719,6 +4404,7 @@
   "mythical": false,
   "evolvesFrom": 140,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -3746,6 +4432,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Determined",
@@ -3761,6 +4448,7 @@
   "mythical": false,
   "evolvesFrom": 446,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -3788,6 +4476,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -3800,6 +4489,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -3812,6 +4502,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -3825,6 +4516,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    148
+  ],
+  "evolutions": [
+   {
+    "to": 148,
+    "mode": "level",
+    "level": 30
+   }
   ],
   "emotions": [
    "Normal",
@@ -3856,6 +4554,13 @@
   "evolvesTo": [
    149
   ],
+  "evolutions": [
+   {
+    "to": 149,
+    "mode": "level",
+    "level": 55
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -3883,6 +4588,7 @@
   "mythical": false,
   "evolvesFrom": 148,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -3911,6 +4617,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -3939,6 +4646,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -3967,6 +4675,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    153
+  ],
+  "evolutions": [
+   {
+    "to": 153,
+    "mode": "level",
+    "level": 16
+   }
   ],
   "emotions": [
    "Angry",
@@ -3999,6 +4714,13 @@
   "evolvesTo": [
    154
   ],
+  "evolutions": [
+   {
+    "to": 154,
+    "mode": "level",
+    "level": 32
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -4026,6 +4748,7 @@
   "mythical": false,
   "evolvesFrom": 153,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -4054,6 +4777,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    156
+  ],
+  "evolutions": [
+   {
+    "to": 156,
+    "mode": "level",
+    "level": 14
+   }
   ],
   "emotions": [
    "Angry",
@@ -4086,6 +4816,13 @@
   "evolvesTo": [
    157
   ],
+  "evolutions": [
+   {
+    "to": 157,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -4113,6 +4850,7 @@
   "mythical": false,
   "evolvesFrom": 156,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -4141,6 +4879,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    159
+  ],
+  "evolutions": [
+   {
+    "to": 159,
+    "mode": "level",
+    "level": 18
+   }
   ],
   "emotions": [
    "Angry",
@@ -4171,6 +4916,13 @@
   "evolvesFrom": 158,
   "evolvesTo": [
    160
+  ],
+  "evolutions": [
+   {
+    "to": 160,
+    "mode": "level",
+    "level": 30
+   }
   ],
   "emotions": [
    "Normal",
@@ -4215,6 +4967,7 @@
   "mythical": false,
   "evolvesFrom": 159,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -4243,6 +4996,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    162
+  ],
+  "evolutions": [
+   {
+    "to": 162,
+    "mode": "level",
+    "level": 15
+   }
   ],
   "emotions": [
    "Normal",
@@ -4274,6 +5034,7 @@
   "mythical": false,
   "evolvesFrom": 161,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -4305,6 +5066,13 @@
   "evolvesTo": [
    164
   ],
+  "evolutions": [
+   {
+    "to": 164,
+    "mode": "level",
+    "level": 20
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -4332,6 +5100,7 @@
   "mythical": false,
   "evolvesFrom": 163,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Determined",
@@ -4361,6 +5130,13 @@
   "evolvesTo": [
    166
   ],
+  "evolutions": [
+   {
+    "to": 166,
+    "mode": "level",
+    "level": 18
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -4388,6 +5164,7 @@
   "mythical": false,
   "evolvesFrom": 165,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -4417,6 +5194,13 @@
   "evolvesTo": [
    168
   ],
+  "evolutions": [
+   {
+    "to": 168,
+    "mode": "level",
+    "level": 22
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -4444,6 +5228,7 @@
   "mythical": false,
   "evolvesFrom": 167,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -4458,6 +5243,7 @@
   "mythical": false,
   "evolvesFrom": 42,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -4487,6 +5273,13 @@
   "evolvesTo": [
    171
   ],
+  "evolutions": [
+   {
+    "to": 171,
+    "mode": "level",
+    "level": 27
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -4514,6 +5307,7 @@
   "mythical": false,
   "evolvesFrom": 170,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -4542,6 +5336,12 @@
   "evolvesFrom": null,
   "evolvesTo": [
    25
+  ],
+  "evolutions": [
+   {
+    "to": 25,
+    "mode": "friendship"
+   }
   ],
   "emotions": [
    "Normal",
@@ -4572,6 +5372,12 @@
   "evolvesTo": [
    35
   ],
+  "evolutions": [
+   {
+    "to": 35,
+    "mode": "friendship"
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -4601,6 +5407,12 @@
   "evolvesFrom": null,
   "evolvesTo": [
    39
+  ],
+  "evolutions": [
+   {
+    "to": 39,
+    "mode": "friendship"
+   }
   ],
   "emotions": [
    "Sad",
@@ -4647,6 +5459,12 @@
   "evolvesTo": [
    176
   ],
+  "evolutions": [
+   {
+    "to": 176,
+    "mode": "friendship"
+   }
+  ],
   "emotions": [
    "Normal",
    "Normal^",
@@ -4692,6 +5510,13 @@
   "evolvesTo": [
    468
   ],
+  "evolutions": [
+   {
+    "to": 468,
+    "mode": "item",
+    "item": "shiny-stone"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -4721,6 +5546,13 @@
   "evolvesTo": [
    178
   ],
+  "evolutions": [
+   {
+    "to": 178,
+    "mode": "level",
+    "level": 25
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -4748,6 +5580,7 @@
   "mythical": false,
   "evolvesFrom": 177,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -4776,6 +5609,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    180
+  ],
+  "evolutions": [
+   {
+    "to": 180,
+    "mode": "level",
+    "level": 15
+   }
   ],
   "emotions": [
    "Normal",
@@ -4806,6 +5646,13 @@
   "evolvesTo": [
    181
   ],
+  "evolutions": [
+   {
+    "to": 181,
+    "mode": "level",
+    "level": 30
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -4834,6 +5681,7 @@
   "mythical": false,
   "evolvesFrom": 180,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Happy",
    "Normal",
@@ -4861,6 +5709,7 @@
   "mythical": false,
   "evolvesFrom": 44,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -4891,6 +5740,13 @@
   "evolvesTo": [
    184
   ],
+  "evolutions": [
+   {
+    "to": 184,
+    "mode": "level",
+    "level": 18
+   }
+  ],
   "emotions": [
    "Joyous",
    "Sad",
@@ -4918,6 +5774,7 @@
   "mythical": false,
   "evolvesFrom": 183,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -4961,6 +5818,7 @@
   "mythical": false,
   "evolvesFrom": 438,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -4988,6 +5846,7 @@
   "mythical": false,
   "evolvesFrom": 61,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Shouting",
@@ -5004,6 +5863,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    188
+  ],
+  "evolutions": [
+   {
+    "to": 188,
+    "mode": "level",
+    "level": 18
+   }
   ],
   "emotions": [
    "Normal",
@@ -5035,6 +5901,13 @@
   "evolvesTo": [
    189
   ],
+  "evolutions": [
+   {
+    "to": 189,
+    "mode": "level",
+    "level": 27
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -5062,6 +5935,7 @@
   "mythical": false,
   "evolvesFrom": 188,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sad",
    "Normal",
@@ -5090,6 +5964,12 @@
   "evolvesFrom": null,
   "evolvesTo": [
    424
+  ],
+  "evolutions": [
+   {
+    "to": 424,
+    "mode": "fallback"
+   }
   ],
   "emotions": [
    "Normal",
@@ -5120,6 +6000,13 @@
   "evolvesTo": [
    192
   ],
+  "evolutions": [
+   {
+    "to": 192,
+    "mode": "item",
+    "item": "sun-stone"
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -5148,6 +6035,7 @@
   "mythical": false,
   "evolvesFrom": 191,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Joyous",
    "Determined",
@@ -5176,6 +6064,12 @@
   "evolvesFrom": null,
   "evolvesTo": [
    469
+  ],
+  "evolutions": [
+   {
+    "to": 469,
+    "mode": "fallback"
+   }
   ],
   "emotions": [
    "Normal",
@@ -5207,6 +6101,18 @@
    195,
    980
   ],
+  "evolutions": [
+   {
+    "to": 195,
+    "mode": "level",
+    "level": 20
+   },
+   {
+    "to": 980,
+    "mode": "level",
+    "level": 20
+   }
+  ],
   "emotions": [
    "Happy",
    "Normal",
@@ -5235,6 +6141,7 @@
   "mythical": false,
   "evolvesFrom": 194,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -5262,6 +6169,7 @@
   "mythical": false,
   "evolvesFrom": 133,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -5290,6 +6198,7 @@
   "mythical": false,
   "evolvesFrom": 133,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -5319,6 +6228,13 @@
   "evolvesTo": [
    430
   ],
+  "evolutions": [
+   {
+    "to": 430,
+    "mode": "item",
+    "item": "dusk-stone"
+   }
+  ],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -5346,6 +6262,7 @@
   "mythical": false,
   "evolvesFrom": 79,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -5375,6 +6292,13 @@
   "evolvesTo": [
    429
   ],
+  "evolutions": [
+   {
+    "to": 429,
+    "mode": "item",
+    "item": "dusk-stone"
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -5402,6 +6326,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -5429,6 +6354,7 @@
   "mythical": false,
   "evolvesFrom": 360,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Happy",
    "Normal",
@@ -5457,6 +6383,12 @@
   "evolvesFrom": null,
   "evolvesTo": [
    981
+  ],
+  "evolutions": [
+   {
+    "to": 981,
+    "mode": "fallback"
+   }
   ],
   "emotions": [
    "Normal",
@@ -5489,6 +6421,13 @@
   "evolvesTo": [
    205
   ],
+  "evolutions": [
+   {
+    "to": 205,
+    "mode": "level",
+    "level": 31
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -5516,6 +6455,7 @@
   "mythical": false,
   "evolvesFrom": 204,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -5529,6 +6469,12 @@
   "evolvesFrom": null,
   "evolvesTo": [
    982
+  ],
+  "evolutions": [
+   {
+    "to": 982,
+    "mode": "fallback"
+   }
   ],
   "emotions": [
    "Normal",
@@ -5559,6 +6505,14 @@
   "evolvesTo": [
    472
   ],
+  "evolutions": [
+   {
+    "to": 472,
+    "mode": "item",
+    "item": "razor-fang",
+    "time": "night"
+   }
+  ],
   "emotions": [
    "Angry",
    "Normal",
@@ -5586,6 +6540,7 @@
   "mythical": false,
   "evolvesFrom": 95,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -5599,6 +6554,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    210
+  ],
+  "evolutions": [
+   {
+    "to": 210,
+    "mode": "level",
+    "level": 23
+   }
   ],
   "emotions": [
    "Normal",
@@ -5627,6 +6589,7 @@
   "mythical": false,
   "evolvesFrom": 209,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -5656,6 +6619,12 @@
   "evolvesTo": [
    904
   ],
+  "evolutions": [
+   {
+    "to": 904,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -5683,6 +6652,7 @@
   "mythical": false,
   "evolvesFrom": 123,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -5710,6 +6680,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -5737,6 +6708,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -5768,6 +6740,20 @@
   "evolvesTo": [
    461,
    903
+  ],
+  "evolutions": [
+   {
+    "to": 461,
+    "mode": "item",
+    "item": "razor-claw",
+    "time": "night"
+   },
+   {
+    "to": 903,
+    "mode": "item",
+    "item": "razor-claw",
+    "time": "day"
+   }
   ],
   "emotions": [
    "Normal",
@@ -5813,6 +6799,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    217
+  ],
+  "evolutions": [
+   {
+    "to": 217,
+    "mode": "level",
+    "level": 30
+   }
   ],
   "emotions": [
    "Normal",
@@ -5863,6 +6856,13 @@
   "evolvesTo": [
    901
   ],
+  "evolutions": [
+   {
+    "to": 901,
+    "mode": "item",
+    "item": "peat-block"
+   }
+  ],
   "emotions": [
    "Normal",
    "Determined",
@@ -5893,6 +6893,13 @@
   "evolvesTo": [
    219
   ],
+  "evolutions": [
+   {
+    "to": 219,
+    "mode": "level",
+    "level": 38
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -5920,6 +6927,7 @@
   "mythical": false,
   "evolvesFrom": 218,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -5965,6 +6973,13 @@
   "evolvesTo": [
    221
   ],
+  "evolutions": [
+   {
+    "to": 221,
+    "mode": "level",
+    "level": 33
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -5994,6 +7009,12 @@
   "evolvesTo": [
    473
   ],
+  "evolutions": [
+   {
+    "to": 473,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Surprised"
@@ -6008,6 +7029,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    864
+  ],
+  "evolutions": [
+   {
+    "to": 864,
+    "mode": "level",
+    "level": 38
+   }
   ],
   "emotions": [
    "Normal",
@@ -6040,6 +7068,13 @@
   "evolvesTo": [
    224
   ],
+  "evolutions": [
+   {
+    "to": 224,
+    "mode": "level",
+    "level": 25
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -6067,6 +7102,7 @@
   "mythical": false,
   "evolvesFrom": 223,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -6094,6 +7130,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -6132,6 +7169,7 @@
   "mythical": false,
   "evolvesFrom": 458,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -6175,6 +7213,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -6204,6 +7243,13 @@
   "evolvesTo": [
    229
   ],
+  "evolutions": [
+   {
+    "to": 229,
+    "mode": "level",
+    "level": 24
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -6231,6 +7277,7 @@
   "mythical": false,
   "evolvesFrom": 228,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Surprised",
@@ -6260,6 +7307,7 @@
   "mythical": false,
   "evolvesFrom": 117,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -6289,6 +7337,13 @@
   "evolvesTo": [
    232
   ],
+  "evolutions": [
+   {
+    "to": 232,
+    "mode": "level",
+    "level": 25
+   }
+  ],
   "emotions": [
    "Angry",
    "Crying",
@@ -6316,6 +7371,7 @@
   "mythical": false,
   "evolvesFrom": 231,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -6348,6 +7404,13 @@
   "evolvesTo": [
    474
   ],
+  "evolutions": [
+   {
+    "to": 474,
+    "mode": "item",
+    "item": "dubious-disc"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -6377,6 +7440,12 @@
   "evolvesTo": [
    899
   ],
+  "evolutions": [
+   {
+    "to": 899,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Happy"
@@ -6390,6 +7459,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -6423,6 +7493,23 @@
    107,
    237
   ],
+  "evolutions": [
+   {
+    "to": 106,
+    "mode": "level",
+    "level": 20
+   },
+   {
+    "to": 107,
+    "mode": "level",
+    "level": 20
+   },
+   {
+    "to": 237,
+    "mode": "level",
+    "level": 20
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -6451,6 +7538,7 @@
   "mythical": false,
   "evolvesFrom": 236,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Inspired",
@@ -6466,6 +7554,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    124
+  ],
+  "evolutions": [
+   {
+    "to": 124,
+    "mode": "level",
+    "level": 30
+   }
   ],
   "emotions": [
    "Angry",
@@ -6495,6 +7590,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    125
+  ],
+  "evolutions": [
+   {
+    "to": 125,
+    "mode": "level",
+    "level": 30
+   }
   ],
   "emotions": [
    "Normal",
@@ -6541,6 +7643,13 @@
   "evolvesTo": [
    126
   ],
+  "evolutions": [
+   {
+    "to": 126,
+    "mode": "level",
+    "level": 30
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -6568,6 +7677,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -6596,6 +7706,7 @@
   "mythical": false,
   "evolvesFrom": 113,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -6623,6 +7734,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -6650,6 +7762,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -6677,6 +7790,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -6705,6 +7819,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    247
+  ],
+  "evolutions": [
+   {
+    "to": 247,
+    "mode": "level",
+    "level": 30
+   }
   ],
   "emotions": [
    "Normal",
@@ -6736,6 +7857,13 @@
   "evolvesTo": [
    248
   ],
+  "evolutions": [
+   {
+    "to": 248,
+    "mode": "level",
+    "level": 55
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -6748,6 +7876,7 @@
   "mythical": false,
   "evolvesFrom": 247,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Surprised",
@@ -6775,6 +7904,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -6803,6 +7933,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -6831,6 +7962,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Crying",
@@ -6862,6 +7994,13 @@
   "evolvesTo": [
    253
   ],
+  "evolutions": [
+   {
+    "to": 253,
+    "mode": "level",
+    "level": 16
+   }
+  ],
   "emotions": [
    "Angry",
    "Crying",
@@ -6892,6 +8031,13 @@
   "evolvesTo": [
    254
   ],
+  "evolutions": [
+   {
+    "to": 254,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Pain",
    "Normal",
@@ -6919,6 +8065,7 @@
   "mythical": false,
   "evolvesFrom": 253,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -6947,6 +8094,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    256
+  ],
+  "evolutions": [
+   {
+    "to": 256,
+    "mode": "level",
+    "level": 16
+   }
   ],
   "emotions": [
    "Angry",
@@ -6978,6 +8132,13 @@
   "evolvesTo": [
    257
   ],
+  "evolutions": [
+   {
+    "to": 257,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -7005,6 +8166,7 @@
   "mythical": false,
   "evolvesFrom": 256,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -7033,6 +8195,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    259
+  ],
+  "evolutions": [
+   {
+    "to": 259,
+    "mode": "level",
+    "level": 16
+   }
   ],
   "emotions": [
    "Angry",
@@ -7064,6 +8233,13 @@
   "evolvesTo": [
    260
   ],
+  "evolutions": [
+   {
+    "to": 260,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -7091,6 +8267,7 @@
   "mythical": false,
   "evolvesFrom": 259,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -7120,6 +8297,13 @@
   "evolvesTo": [
    262
   ],
+  "evolutions": [
+   {
+    "to": 262,
+    "mode": "level",
+    "level": 18
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -7148,6 +8332,7 @@
   "mythical": false,
   "evolvesFrom": 261,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -7179,6 +8364,13 @@
   "evolvesTo": [
    264
   ],
+  "evolutions": [
+   {
+    "to": 264,
+    "mode": "level",
+    "level": 20
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -7208,6 +8400,14 @@
   "evolvesTo": [
    862
   ],
+  "evolutions": [
+   {
+    "to": 862,
+    "mode": "level",
+    "level": 35,
+    "time": "night"
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -7222,6 +8422,18 @@
   "evolvesTo": [
    266,
    268
+  ],
+  "evolutions": [
+   {
+    "to": 266,
+    "mode": "level",
+    "level": 7
+   },
+   {
+    "to": 268,
+    "mode": "level",
+    "level": 7
+   }
   ],
   "emotions": [
    "Normal",
@@ -7252,6 +8464,13 @@
   "evolvesTo": [
    267
   ],
+  "evolutions": [
+   {
+    "to": 267,
+    "mode": "level",
+    "level": 10
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -7280,6 +8499,7 @@
   "mythical": false,
   "evolvesFrom": 266,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -7310,6 +8530,13 @@
   "evolvesTo": [
    269
   ],
+  "evolutions": [
+   {
+    "to": 269,
+    "mode": "level",
+    "level": 10
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -7322,6 +8549,7 @@
   "mythical": false,
   "evolvesFrom": 268,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Inspired",
@@ -7338,6 +8566,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    271
+  ],
+  "evolutions": [
+   {
+    "to": 271,
+    "mode": "level",
+    "level": 14
+   }
   ],
   "emotions": [
    "Normal",
@@ -7367,6 +8602,13 @@
   "evolvesFrom": 270,
   "evolvesTo": [
    272
+  ],
+  "evolutions": [
+   {
+    "to": 272,
+    "mode": "item",
+    "item": "water-stone"
+   }
   ],
   "emotions": [
    "Angry",
@@ -7413,6 +8655,7 @@
   "mythical": false,
   "evolvesFrom": 271,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -7426,6 +8669,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    274
+  ],
+  "evolutions": [
+   {
+    "to": 274,
+    "mode": "level",
+    "level": 14
+   }
   ],
   "emotions": [
    "Normal",
@@ -7457,6 +8707,13 @@
   "evolvesTo": [
    275
   ],
+  "evolutions": [
+   {
+    "to": 275,
+    "mode": "item",
+    "item": "leaf-stone"
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -7484,6 +8741,7 @@
   "mythical": false,
   "evolvesFrom": 274,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Happy",
    "Normal",
@@ -7514,6 +8772,13 @@
   "evolvesTo": [
    277
   ],
+  "evolutions": [
+   {
+    "to": 277,
+    "mode": "level",
+    "level": 22
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -7541,6 +8806,7 @@
   "mythical": false,
   "evolvesFrom": 276,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -7570,6 +8836,13 @@
   "evolvesTo": [
    279
   ],
+  "evolutions": [
+   {
+    "to": 279,
+    "mode": "level",
+    "level": 25
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -7597,6 +8870,7 @@
   "mythical": false,
   "evolvesFrom": 278,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Surprised",
@@ -7612,6 +8886,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    281
+  ],
+  "evolutions": [
+   {
+    "to": 281,
+    "mode": "level",
+    "level": 20
+   }
   ],
   "emotions": [
    "Normal",
@@ -7643,6 +8924,18 @@
    282,
    475
   ],
+  "evolutions": [
+   {
+    "to": 282,
+    "mode": "level",
+    "level": 30
+   },
+   {
+    "to": 475,
+    "mode": "item",
+    "item": "dawn-stone"
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -7673,6 +8966,7 @@
   "mythical": false,
   "evolvesFrom": 281,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sad",
@@ -7702,6 +8996,13 @@
   "evolvesTo": [
    284
   ],
+  "evolutions": [
+   {
+    "to": 284,
+    "mode": "level",
+    "level": 22
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -7729,6 +9030,7 @@
   "mythical": false,
   "evolvesFrom": 283,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -7757,6 +9059,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    286
+  ],
+  "evolutions": [
+   {
+    "to": 286,
+    "mode": "level",
+    "level": 23
+   }
   ],
   "emotions": [
    "Normal",
@@ -7801,6 +9110,7 @@
   "mythical": false,
   "evolvesFrom": 285,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Happy",
    "Inspired",
@@ -7833,6 +9143,13 @@
   "evolvesTo": [
    288
   ],
+  "evolutions": [
+   {
+    "to": 288,
+    "mode": "level",
+    "level": 18
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -7852,6 +9169,13 @@
   "evolvesTo": [
    289
   ],
+  "evolutions": [
+   {
+    "to": 289,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -7864,6 +9188,7 @@
   "mythical": false,
   "evolvesFrom": 288,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Joyous",
@@ -7881,6 +9206,17 @@
   "evolvesTo": [
    291,
    292
+  ],
+  "evolutions": [
+   {
+    "to": 291,
+    "mode": "level",
+    "level": 20
+   },
+   {
+    "to": 292,
+    "mode": "fallback"
+   }
   ],
   "emotions": [
    "Normal",
@@ -7909,6 +9245,7 @@
   "mythical": false,
   "evolvesFrom": 290,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -7936,6 +9273,7 @@
   "mythical": false,
   "evolvesFrom": 290,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -7964,6 +9302,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    294
+  ],
+  "evolutions": [
+   {
+    "to": 294,
+    "mode": "level",
+    "level": 20
+   }
   ],
   "emotions": [
    "Normal",
@@ -7994,6 +9339,13 @@
   "evolvesTo": [
    295
   ],
+  "evolutions": [
+   {
+    "to": 295,
+    "mode": "level",
+    "level": 40
+   }
+  ],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -8021,6 +9373,7 @@
   "mythical": false,
   "evolvesFrom": 294,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -8034,6 +9387,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    297
+  ],
+  "evolutions": [
+   {
+    "to": 297,
+    "mode": "level",
+    "level": 24
+   }
   ],
   "emotions": [
    "Normal",
@@ -8051,6 +9411,7 @@
   "mythical": false,
   "evolvesFrom": 296,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -8064,6 +9425,12 @@
   "evolvesFrom": null,
   "evolvesTo": [
    183
+  ],
+  "evolutions": [
+   {
+    "to": 183,
+    "mode": "friendship"
+   }
   ],
   "emotions": [
    "Joyous",
@@ -8094,6 +9461,13 @@
   "evolvesTo": [
    476
   ],
+  "evolutions": [
+   {
+    "to": 476,
+    "mode": "item",
+    "item": "thunder-stone"
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -8123,6 +9497,13 @@
   "evolvesTo": [
    301
   ],
+  "evolutions": [
+   {
+    "to": 301,
+    "mode": "item",
+    "item": "moon-stone"
+   }
+  ],
   "emotions": [
    "Angry",
    "Crying",
@@ -8151,6 +9532,7 @@
   "mythical": false,
   "evolvesFrom": 300,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -8178,6 +9560,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Pain",
    "Normal",
@@ -8205,6 +9588,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Inspired",
@@ -8233,6 +9617,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    305
+  ],
+  "evolutions": [
+   {
+    "to": 305,
+    "mode": "level",
+    "level": 32
+   }
   ],
   "emotions": [
    "Normal",
@@ -8263,6 +9654,13 @@
   "evolvesTo": [
    306
   ],
+  "evolutions": [
+   {
+    "to": 306,
+    "mode": "level",
+    "level": 42
+   }
+  ],
   "emotions": [
    "Normal",
    "Determined",
@@ -8290,6 +9688,7 @@
   "mythical": false,
   "evolvesFrom": 305,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -8320,6 +9719,13 @@
   "evolvesTo": [
    308
   ],
+  "evolutions": [
+   {
+    "to": 308,
+    "mode": "level",
+    "level": 37
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -8332,6 +9738,7 @@
   "mythical": false,
   "evolvesFrom": 307,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sad",
    "Pain",
@@ -8361,6 +9768,13 @@
   "evolvesTo": [
    310
   ],
+  "evolutions": [
+   {
+    "to": 310,
+    "mode": "level",
+    "level": 26
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -8388,6 +9802,7 @@
   "mythical": false,
   "evolvesFrom": 309,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -8415,6 +9830,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -8442,6 +9858,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -8469,6 +9886,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -8488,6 +9906,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Joyous",
@@ -8504,6 +9923,13 @@
   "evolvesFrom": 406,
   "evolvesTo": [
    407
+  ],
+  "evolutions": [
+   {
+    "to": 407,
+    "mode": "item",
+    "item": "shiny-stone"
+   }
   ],
   "emotions": [
    "Normal",
@@ -8545,6 +9971,13 @@
   "evolvesTo": [
    317
   ],
+  "evolutions": [
+   {
+    "to": 317,
+    "mode": "level",
+    "level": 26
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -8572,6 +10005,7 @@
   "mythical": false,
   "evolvesFrom": 316,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Inspired",
@@ -8588,6 +10022,13 @@
   "evolvesTo": [
    319
   ],
+  "evolutions": [
+   {
+    "to": 319,
+    "mode": "level",
+    "level": 30
+   }
+  ],
   "emotions": [
    "Normal",
    "Happy"
@@ -8601,6 +10042,7 @@
   "mythical": false,
   "evolvesFrom": 318,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -8630,6 +10072,13 @@
   "evolvesTo": [
    321
   ],
+  "evolutions": [
+   {
+    "to": 321,
+    "mode": "level",
+    "level": 40
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -8658,6 +10107,7 @@
   "mythical": false,
   "evolvesFrom": 320,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Teary-Eyed",
@@ -8687,6 +10137,13 @@
   "evolvesTo": [
    323
   ],
+  "evolutions": [
+   {
+    "to": 323,
+    "mode": "level",
+    "level": 33
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -8714,6 +10171,7 @@
   "mythical": false,
   "evolvesFrom": 322,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -8741,6 +10199,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Surprised",
@@ -8770,6 +10229,13 @@
   "evolvesTo": [
    326
   ],
+  "evolutions": [
+   {
+    "to": 326,
+    "mode": "level",
+    "level": 32
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -8797,6 +10263,7 @@
   "mythical": false,
   "evolvesFrom": 325,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -8824,6 +10291,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Joyous",
    "Sad",
@@ -8869,6 +10337,13 @@
   "evolvesTo": [
    329
   ],
+  "evolutions": [
+   {
+    "to": 329,
+    "mode": "level",
+    "level": 35
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -8898,6 +10373,13 @@
   "evolvesTo": [
    330
   ],
+  "evolutions": [
+   {
+    "to": 330,
+    "mode": "level",
+    "level": 45
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -8925,6 +10407,7 @@
   "mythical": false,
   "evolvesFrom": 329,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -8954,6 +10437,13 @@
   "evolvesTo": [
    332
   ],
+  "evolutions": [
+   {
+    "to": 332,
+    "mode": "level",
+    "level": 32
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -8981,6 +10471,7 @@
   "mythical": false,
   "evolvesFrom": 331,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Pain",
@@ -9010,6 +10501,13 @@
   "evolvesTo": [
    334
   ],
+  "evolutions": [
+   {
+    "to": 334,
+    "mode": "level",
+    "level": 35
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -9037,6 +10535,7 @@
   "mythical": false,
   "evolvesFrom": 333,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -9065,6 +10564,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -9108,6 +10608,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -9151,6 +10652,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -9178,6 +10680,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -9191,6 +10694,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    340
+  ],
+  "evolutions": [
+   {
+    "to": 340,
+    "mode": "level",
+    "level": 30
+   }
   ],
   "emotions": [
    "Normal",
@@ -9219,6 +10729,7 @@
   "mythical": false,
   "evolvesFrom": 339,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Happy",
    "Normal",
@@ -9250,6 +10761,13 @@
   "evolvesTo": [
    342
   ],
+  "evolutions": [
+   {
+    "to": 342,
+    "mode": "level",
+    "level": 30
+   }
+  ],
   "emotions": [
    "Normal",
    "Sad",
@@ -9277,6 +10795,7 @@
   "mythical": false,
   "evolvesFrom": 341,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Joyous",
@@ -9307,6 +10826,13 @@
   "evolvesTo": [
    344
   ],
+  "evolutions": [
+   {
+    "to": 344,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal",
    "Happy",
@@ -9334,6 +10860,7 @@
   "mythical": false,
   "evolvesFrom": 343,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -9363,6 +10890,13 @@
   "evolvesTo": [
    346
   ],
+  "evolutions": [
+   {
+    "to": 346,
+    "mode": "level",
+    "level": 40
+   }
+  ],
   "emotions": [
    "Normal",
    "Happy",
@@ -9390,6 +10924,7 @@
   "mythical": false,
   "evolvesFrom": 345,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -9419,6 +10954,13 @@
   "evolvesTo": [
    348
   ],
+  "evolutions": [
+   {
+    "to": 348,
+    "mode": "level",
+    "level": 40
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -9446,6 +10988,7 @@
   "mythical": false,
   "evolvesFrom": 347,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sad",
    "Shouting",
@@ -9475,6 +11018,12 @@
   "evolvesTo": [
    350
   ],
+  "evolutions": [
+   {
+    "to": 350,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -9502,6 +11051,7 @@
   "mythical": false,
   "evolvesFrom": 349,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -9529,6 +11079,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -9556,6 +11107,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Normal",
@@ -9586,6 +11138,13 @@
   "evolvesTo": [
    354
   ],
+  "evolutions": [
+   {
+    "to": 354,
+    "mode": "level",
+    "level": 37
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -9614,6 +11173,7 @@
   "mythical": false,
   "evolvesFrom": 353,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -9659,6 +11219,13 @@
   "evolvesTo": [
    356
   ],
+  "evolutions": [
+   {
+    "to": 356,
+    "mode": "level",
+    "level": 37
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -9688,6 +11255,13 @@
   "evolvesTo": [
    477
   ],
+  "evolutions": [
+   {
+    "to": 477,
+    "mode": "item",
+    "item": "reaper-cloth"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -9716,6 +11290,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -9743,6 +11318,7 @@
   "mythical": false,
   "evolvesFrom": 433,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Happy",
    "Normal",
@@ -9774,6 +11350,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -9819,6 +11396,13 @@
   "evolvesTo": [
    202
   ],
+  "evolutions": [
+   {
+    "to": 202,
+    "mode": "level",
+    "level": 15
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -9849,6 +11433,18 @@
    362,
    478
   ],
+  "evolutions": [
+   {
+    "to": 362,
+    "mode": "level",
+    "level": 42
+   },
+   {
+    "to": 478,
+    "mode": "item",
+    "item": "dawn-stone"
+   }
+  ],
   "emotions": [
    "Angry",
    "Happy",
@@ -9877,6 +11473,7 @@
   "mythical": false,
   "evolvesFrom": 361,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -9905,6 +11502,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    364
+  ],
+  "evolutions": [
+   {
+    "to": 364,
+    "mode": "level",
+    "level": 32
+   }
   ],
   "emotions": [
    "Normal",
@@ -9936,6 +11540,13 @@
   "evolvesTo": [
    365
   ],
+  "evolutions": [
+   {
+    "to": 365,
+    "mode": "level",
+    "level": 44
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -9963,6 +11574,7 @@
   "mythical": false,
   "evolvesFrom": 364,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -9977,6 +11589,16 @@
   "evolvesTo": [
    367,
    368
+  ],
+  "evolutions": [
+   {
+    "to": 367,
+    "mode": "fallback"
+   },
+   {
+    "to": 368,
+    "mode": "fallback"
+   }
   ],
   "emotions": [
    "Normal",
@@ -10005,6 +11627,7 @@
   "mythical": false,
   "evolvesFrom": 366,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -10032,6 +11655,7 @@
   "mythical": false,
   "evolvesFrom": 366,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -10059,6 +11683,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -10086,6 +11711,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -10114,6 +11740,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    372
+  ],
+  "evolutions": [
+   {
+    "to": 372,
+    "mode": "level",
+    "level": 30
+   }
   ],
   "emotions": [
    "Normal",
@@ -10144,6 +11777,13 @@
   "evolvesTo": [
    373
   ],
+  "evolutions": [
+   {
+    "to": 373,
+    "mode": "level",
+    "level": 50
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -10156,6 +11796,7 @@
   "mythical": false,
   "evolvesFrom": 372,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -10184,6 +11825,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    375
+  ],
+  "evolutions": [
+   {
+    "to": 375,
+    "mode": "level",
+    "level": 20
+   }
   ],
   "emotions": [
    "Normal",
@@ -10230,6 +11878,13 @@
   "evolvesTo": [
    376
   ],
+  "evolutions": [
+   {
+    "to": 376,
+    "mode": "level",
+    "level": 45
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -10258,6 +11913,7 @@
   "mythical": false,
   "evolvesFrom": 375,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -10285,6 +11941,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -10332,6 +11989,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -10361,6 +12019,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -10389,6 +12048,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Happy",
    "Normal",
@@ -10416,6 +12076,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Happy",
    "Normal",
@@ -10443,6 +12104,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -10470,6 +12132,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Special1",
@@ -10498,6 +12161,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -10525,6 +12189,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Special0",
@@ -10554,6 +12219,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -10585,6 +12251,13 @@
   "evolvesTo": [
    388
   ],
+  "evolutions": [
+   {
+    "to": 388,
+    "mode": "level",
+    "level": 18
+   }
+  ],
   "emotions": [
    "Angry",
    "Crying",
@@ -10614,6 +12287,13 @@
   "evolvesTo": [
    389
   ],
+  "evolutions": [
+   {
+    "to": 389,
+    "mode": "level",
+    "level": 32
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -10641,6 +12321,7 @@
   "mythical": false,
   "evolvesFrom": 388,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -10685,6 +12366,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    391
+  ],
+  "evolutions": [
+   {
+    "to": 391,
+    "mode": "level",
+    "level": 14
+   }
   ],
   "emotions": [
    "Angry",
@@ -10731,6 +12419,13 @@
   "evolvesTo": [
    392
   ],
+  "evolutions": [
+   {
+    "to": 392,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal",
    "Normal^",
@@ -10776,6 +12471,7 @@
   "mythical": false,
   "evolvesFrom": 391,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -10821,6 +12517,13 @@
   "evolvesTo": [
    394
   ],
+  "evolutions": [
+   {
+    "to": 394,
+    "mode": "level",
+    "level": 16
+   }
+  ],
   "emotions": [
    "Angry",
    "Crying",
@@ -10850,6 +12553,13 @@
   "evolvesTo": [
    395
   ],
+  "evolutions": [
+   {
+    "to": 395,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -10877,6 +12587,7 @@
   "mythical": false,
   "evolvesFrom": 394,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -10905,6 +12616,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    397
+  ],
+  "evolutions": [
+   {
+    "to": 397,
+    "mode": "level",
+    "level": 14
+   }
   ],
   "emotions": [
    "Normal",
@@ -10936,6 +12654,13 @@
   "evolvesTo": [
    398
   ],
+  "evolutions": [
+   {
+    "to": 398,
+    "mode": "level",
+    "level": 34
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -10964,6 +12689,7 @@
   "mythical": false,
   "evolvesFrom": 397,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -10995,6 +12721,13 @@
   "evolvesTo": [
    400
   ],
+  "evolutions": [
+   {
+    "to": 400,
+    "mode": "level",
+    "level": 15
+   }
+  ],
   "emotions": [
    "Sad",
    "Determined",
@@ -11022,6 +12755,7 @@
   "mythical": false,
   "evolvesFrom": 399,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -11036,6 +12770,13 @@
   "evolvesTo": [
    402
   ],
+  "evolutions": [
+   {
+    "to": 402,
+    "mode": "level",
+    "level": 10
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -11048,6 +12789,7 @@
   "mythical": false,
   "evolvesFrom": 401,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -11076,6 +12818,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    404
+  ],
+  "evolutions": [
+   {
+    "to": 404,
+    "mode": "level",
+    "level": 15
+   }
   ],
   "emotions": [
    "Angry",
@@ -11106,6 +12855,13 @@
   "evolvesTo": [
    405
   ],
+  "evolutions": [
+   {
+    "to": 405,
+    "mode": "level",
+    "level": 30
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -11133,6 +12889,7 @@
   "mythical": false,
   "evolvesFrom": 404,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -11163,6 +12920,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    315
+  ],
+  "evolutions": [
+   {
+    "to": 315,
+    "mode": "friendship",
+    "time": "day"
+   }
   ],
   "emotions": [
    "Happy",
@@ -11209,6 +12973,7 @@
   "mythical": false,
   "evolvesFrom": 315,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -11260,6 +13025,13 @@
   "evolvesTo": [
    409
   ],
+  "evolutions": [
+   {
+    "to": 409,
+    "mode": "level",
+    "level": 30
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -11287,6 +13059,7 @@
   "mythical": false,
   "evolvesFrom": 408,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -11316,6 +13089,13 @@
   "evolvesTo": [
    411
   ],
+  "evolutions": [
+   {
+    "to": 411,
+    "mode": "level",
+    "level": 30
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -11343,6 +13123,7 @@
   "mythical": false,
   "evolvesFrom": 410,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -11373,6 +13154,18 @@
    413,
    414
   ],
+  "evolutions": [
+   {
+    "to": 413,
+    "mode": "level",
+    "level": 20
+   },
+   {
+    "to": 414,
+    "mode": "level",
+    "level": 20
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -11400,6 +13193,7 @@
   "mythical": false,
   "evolvesFrom": 412,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -11427,6 +13221,7 @@
   "mythical": false,
   "evolvesFrom": 412,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -11456,6 +13251,13 @@
   "evolvesTo": [
    416
   ],
+  "evolutions": [
+   {
+    "to": 416,
+    "mode": "level",
+    "level": 21
+   }
+  ],
   "emotions": [
    "Normal",
    "Pain",
@@ -11470,6 +13272,7 @@
   "mythical": false,
   "evolvesFrom": 415,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -11501,6 +13304,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -11530,6 +13334,13 @@
   "evolvesTo": [
    419
   ],
+  "evolutions": [
+   {
+    "to": 419,
+    "mode": "level",
+    "level": 26
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -11557,6 +13368,7 @@
   "mythical": false,
   "evolvesFrom": 418,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Happy",
@@ -11586,6 +13398,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    421
+  ],
+  "evolutions": [
+   {
+    "to": 421,
+    "mode": "level",
+    "level": 25
+   }
   ],
   "emotions": [
    "Normal",
@@ -11630,6 +13449,7 @@
   "mythical": false,
   "evolvesFrom": 420,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -11675,6 +13495,13 @@
   "evolvesTo": [
    423
   ],
+  "evolutions": [
+   {
+    "to": 423,
+    "mode": "level",
+    "level": 30
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -11702,6 +13529,7 @@
   "mythical": false,
   "evolvesFrom": 422,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -11729,6 +13557,7 @@
   "mythical": false,
   "evolvesFrom": 190,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Surprised",
@@ -11744,6 +13573,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    426
+  ],
+  "evolutions": [
+   {
+    "to": 426,
+    "mode": "level",
+    "level": 28
+   }
   ],
   "emotions": [
    "Normal",
@@ -11794,6 +13630,7 @@
   "mythical": false,
   "evolvesFrom": 425,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -11820,6 +13657,12 @@
   "evolvesFrom": null,
   "evolvesTo": [
    428
+  ],
+  "evolutions": [
+   {
+    "to": 428,
+    "mode": "friendship"
+   }
   ],
   "emotions": [
    "Normal",
@@ -11864,6 +13707,7 @@
   "mythical": false,
   "evolvesFrom": 427,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sad",
    "Pain",
@@ -11891,6 +13735,7 @@
   "mythical": false,
   "evolvesFrom": 200,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -11918,6 +13763,7 @@
   "mythical": false,
   "evolvesFrom": 198,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -11951,6 +13797,13 @@
   "evolvesTo": [
    432
   ],
+  "evolutions": [
+   {
+    "to": 432,
+    "mode": "level",
+    "level": 38
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -11979,6 +13832,7 @@
   "mythical": false,
   "evolvesFrom": 431,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -12008,6 +13862,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    358
+  ],
+  "evolutions": [
+   {
+    "to": 358,
+    "mode": "friendship",
+    "time": "night"
+   }
   ],
   "emotions": [
    "Normal",
@@ -12039,6 +13900,13 @@
   "evolvesTo": [
    435
   ],
+  "evolutions": [
+   {
+    "to": 435,
+    "mode": "level",
+    "level": 34
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -12066,6 +13934,7 @@
   "mythical": false,
   "evolvesFrom": 434,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Surprised",
@@ -12096,6 +13965,13 @@
   "evolvesTo": [
    437
   ],
+  "evolutions": [
+   {
+    "to": 437,
+    "mode": "level",
+    "level": 33
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -12125,6 +14001,7 @@
   "mythical": false,
   "evolvesFrom": 436,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -12138,6 +14015,12 @@
   "evolvesFrom": null,
   "evolvesTo": [
    185
+  ],
+  "evolutions": [
+   {
+    "to": 185,
+    "mode": "fallback"
+   }
   ],
   "emotions": [
    "Normal",
@@ -12153,6 +14036,12 @@
   "evolvesFrom": null,
   "evolvesTo": [
    122
+  ],
+  "evolutions": [
+   {
+    "to": 122,
+    "mode": "fallback"
+   }
   ],
   "emotions": [
    "Normal",
@@ -12183,6 +14072,14 @@
   "evolvesTo": [
    113
   ],
+  "evolutions": [
+   {
+    "to": 113,
+    "mode": "item",
+    "item": "oval-stone",
+    "time": "day"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -12210,6 +14107,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Joyous",
    "Sad",
@@ -12237,6 +14135,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Stunned^",
    "Normal",
@@ -12282,6 +14181,13 @@
   "evolvesTo": [
    444
   ],
+  "evolutions": [
+   {
+    "to": 444,
+    "mode": "level",
+    "level": 24
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -12313,6 +14219,13 @@
   "evolvesTo": [
    445
   ],
+  "evolutions": [
+   {
+    "to": 445,
+    "mode": "level",
+    "level": 48
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -12340,6 +14253,7 @@
   "mythical": false,
   "evolvesFrom": 444,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -12369,6 +14283,12 @@
   "evolvesFrom": null,
   "evolvesTo": [
    143
+  ],
+  "evolutions": [
+   {
+    "to": 143,
+    "mode": "friendship"
+   }
   ],
   "emotions": [
    "Angry",
@@ -12400,6 +14320,13 @@
   "evolvesTo": [
    448
   ],
+  "evolutions": [
+   {
+    "to": 448,
+    "mode": "friendship",
+    "time": "day"
+   }
+  ],
   "emotions": [
    "Angry",
    "Crying",
@@ -12428,6 +14355,7 @@
   "mythical": false,
   "evolvesFrom": 447,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -12459,6 +14387,13 @@
   "evolvesTo": [
    450
   ],
+  "evolutions": [
+   {
+    "to": 450,
+    "mode": "level",
+    "level": 34
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -12486,6 +14421,7 @@
   "mythical": false,
   "evolvesFrom": 449,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -12517,6 +14453,13 @@
   "evolvesTo": [
    452
   ],
+  "evolutions": [
+   {
+    "to": 452,
+    "mode": "level",
+    "level": 40
+   }
+  ],
   "emotions": [
    "Normal",
    "Pain",
@@ -12544,6 +14487,7 @@
   "mythical": false,
   "evolvesFrom": 451,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Normal",
@@ -12560,6 +14504,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    454
+  ],
+  "evolutions": [
+   {
+    "to": 454,
+    "mode": "level",
+    "level": 37
+   }
   ],
   "emotions": [
    "Normal",
@@ -12588,6 +14539,7 @@
   "mythical": false,
   "evolvesFrom": 453,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -12615,6 +14567,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -12644,6 +14597,13 @@
   "evolvesTo": [
    457
   ],
+  "evolutions": [
+   {
+    "to": 457,
+    "mode": "level",
+    "level": 31
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -12671,6 +14631,7 @@
   "mythical": false,
   "evolvesFrom": 456,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -12700,6 +14661,12 @@
   "evolvesTo": [
    226
   ],
+  "evolutions": [
+   {
+    "to": 226,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Joyous",
@@ -12719,6 +14686,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    460
+  ],
+  "evolutions": [
+   {
+    "to": 460,
+    "mode": "level",
+    "level": 40
+   }
   ],
   "emotions": [
    "Inspired",
@@ -12747,6 +14721,7 @@
   "mythical": false,
   "evolvesFrom": 459,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -12774,6 +14749,7 @@
   "mythical": false,
   "evolvesFrom": 215,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Normal",
@@ -12804,6 +14780,7 @@
   "mythical": false,
   "evolvesFrom": 82,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Surprised",
@@ -12831,6 +14808,7 @@
   "mythical": false,
   "evolvesFrom": 108,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -12859,6 +14837,7 @@
   "mythical": false,
   "evolvesFrom": 112,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Shouting"
@@ -12872,6 +14851,7 @@
   "mythical": false,
   "evolvesFrom": 114,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -12884,6 +14864,7 @@
   "mythical": false,
   "evolvesFrom": 125,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Determined",
@@ -12900,6 +14881,7 @@
   "mythical": false,
   "evolvesFrom": 126,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Surprised"
@@ -12913,6 +14895,7 @@
   "mythical": false,
   "evolvesFrom": 176,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -12958,6 +14941,7 @@
   "mythical": false,
   "evolvesFrom": 193,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -12985,6 +14969,7 @@
   "mythical": false,
   "evolvesFrom": 133,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -13012,6 +14997,7 @@
   "mythical": false,
   "evolvesFrom": 133,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -13041,6 +15027,7 @@
   "mythical": false,
   "evolvesFrom": 207,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -13068,6 +15055,7 @@
   "mythical": false,
   "evolvesFrom": 221,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Pain",
@@ -13082,6 +15070,7 @@
   "mythical": false,
   "evolvesFrom": 233,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -13110,6 +15099,7 @@
   "mythical": false,
   "evolvesFrom": 281,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -13137,6 +15127,7 @@
   "mythical": false,
   "evolvesFrom": 299,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Pain"
@@ -13150,6 +15141,7 @@
   "mythical": false,
   "evolvesFrom": 356,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Pain",
    "Normal",
@@ -13177,6 +15169,7 @@
   "mythical": false,
   "evolvesFrom": 361,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -13204,6 +15197,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -13231,6 +15225,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -13258,6 +15253,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Pain",
@@ -13285,6 +15281,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -13312,6 +15309,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -13341,6 +15339,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -13368,6 +15367,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Pain"
@@ -13381,6 +15381,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -13408,6 +15409,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -13439,6 +15441,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -13469,6 +15472,12 @@
   "evolvesTo": [
    490
   ],
+  "evolutions": [
+   {
+    "to": 490,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Angry",
@@ -13496,6 +15505,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Joyous",
    "Crying",
@@ -13523,6 +15533,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -13574,6 +15585,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Determined",
@@ -13602,6 +15614,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -13629,6 +15642,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Crying",
@@ -13659,6 +15673,13 @@
   "evolvesTo": [
    496
   ],
+  "evolutions": [
+   {
+    "to": 496,
+    "mode": "level",
+    "level": 17
+   }
+  ],
   "emotions": [
    "Angry",
    "Crying",
@@ -13688,6 +15709,13 @@
   "evolvesTo": [
    497
   ],
+  "evolutions": [
+   {
+    "to": 497,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -13716,6 +15744,7 @@
   "mythical": false,
   "evolvesFrom": 496,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -13746,6 +15775,13 @@
   "evolvesTo": [
    499
   ],
+  "evolutions": [
+   {
+    "to": 499,
+    "mode": "level",
+    "level": 17
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -13775,6 +15811,13 @@
   "evolvesTo": [
    500
   ],
+  "evolutions": [
+   {
+    "to": 500,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -13802,6 +15845,7 @@
   "mythical": false,
   "evolvesFrom": 499,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sad",
@@ -13830,6 +15874,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    502
+  ],
+  "evolutions": [
+   {
+    "to": 502,
+    "mode": "level",
+    "level": 17
+   }
   ],
   "emotions": [
    "Normal",
@@ -13860,6 +15911,13 @@
   "evolvesTo": [
    503
   ],
+  "evolutions": [
+   {
+    "to": 503,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -13887,6 +15945,7 @@
   "mythical": false,
   "evolvesFrom": 502,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -13916,6 +15975,13 @@
   "evolvesTo": [
    505
   ],
+  "evolutions": [
+   {
+    "to": 505,
+    "mode": "level",
+    "level": 20
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -13928,6 +15994,7 @@
   "mythical": false,
   "evolvesFrom": 504,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -13960,6 +16027,13 @@
   "evolvesTo": [
    507
   ],
+  "evolutions": [
+   {
+    "to": 507,
+    "mode": "level",
+    "level": 16
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -13989,6 +16063,13 @@
   "evolvesTo": [
    508
   ],
+  "evolutions": [
+   {
+    "to": 508,
+    "mode": "level",
+    "level": 32
+   }
+  ],
   "emotions": [
    "Normal",
    "Determined"
@@ -14002,6 +16083,7 @@
   "mythical": false,
   "evolvesFrom": 507,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sad",
@@ -14033,6 +16115,13 @@
   "evolvesTo": [
    510
   ],
+  "evolutions": [
+   {
+    "to": 510,
+    "mode": "level",
+    "level": 20
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -14060,6 +16149,7 @@
   "mythical": false,
   "evolvesFrom": 509,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -14089,6 +16179,13 @@
   "evolvesTo": [
    512
   ],
+  "evolutions": [
+   {
+    "to": 512,
+    "mode": "item",
+    "item": "leaf-stone"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -14116,6 +16213,7 @@
   "mythical": false,
   "evolvesFrom": 511,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -14129,6 +16227,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    514
+  ],
+  "evolutions": [
+   {
+    "to": 514,
+    "mode": "item",
+    "item": "fire-stone"
+   }
   ],
   "emotions": [
    "Normal",
@@ -14175,6 +16280,7 @@
   "mythical": false,
   "evolvesFrom": 513,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -14189,6 +16295,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    516
+  ],
+  "evolutions": [
+   {
+    "to": 516,
+    "mode": "item",
+    "item": "water-stone"
+   }
   ],
   "emotions": [
    "Normal",
@@ -14217,6 +16330,7 @@
   "mythical": false,
   "evolvesFrom": 515,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -14247,6 +16361,13 @@
   "evolvesTo": [
    518
   ],
+  "evolutions": [
+   {
+    "to": 518,
+    "mode": "item",
+    "item": "moon-stone"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -14275,6 +16396,7 @@
   "mythical": false,
   "evolvesFrom": 517,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Special0",
@@ -14305,6 +16427,13 @@
   "evolvesTo": [
    520
   ],
+  "evolutions": [
+   {
+    "to": 520,
+    "mode": "level",
+    "level": 21
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -14334,6 +16463,13 @@
   "evolvesTo": [
    521
   ],
+  "evolutions": [
+   {
+    "to": 521,
+    "mode": "level",
+    "level": 32
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -14346,6 +16482,7 @@
   "mythical": false,
   "evolvesFrom": 520,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -14359,6 +16496,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    523
+  ],
+  "evolutions": [
+   {
+    "to": 523,
+    "mode": "level",
+    "level": 27
+   }
   ],
   "emotions": [
    "Normal",
@@ -14387,6 +16531,7 @@
   "mythical": false,
   "evolvesFrom": 522,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -14400,6 +16545,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    525
+  ],
+  "evolutions": [
+   {
+    "to": 525,
+    "mode": "level",
+    "level": 25
+   }
   ],
   "emotions": [
    "Normal",
@@ -14416,6 +16568,12 @@
   "evolvesTo": [
    526
   ],
+  "evolutions": [
+   {
+    "to": 526,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Normal^"
@@ -14429,6 +16587,7 @@
   "mythical": false,
   "evolvesFrom": 525,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -14443,6 +16602,12 @@
   "evolvesTo": [
    528
   ],
+  "evolutions": [
+   {
+    "to": 528,
+    "mode": "friendship"
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -14455,6 +16620,7 @@
   "mythical": false,
   "evolvesFrom": 527,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -14484,6 +16650,13 @@
   "evolvesTo": [
    530
   ],
+  "evolutions": [
+   {
+    "to": 530,
+    "mode": "level",
+    "level": 31
+   }
+  ],
   "emotions": [
    "Normal",
    "Worried",
@@ -14499,6 +16672,7 @@
   "mythical": false,
   "evolvesFrom": 529,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -14527,6 +16701,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -14555,6 +16730,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    533
+  ],
+  "evolutions": [
+   {
+    "to": 533,
+    "mode": "level",
+    "level": 25
+   }
   ],
   "emotions": [
    "Normal",
@@ -14585,6 +16767,12 @@
   "evolvesTo": [
    534
   ],
+  "evolutions": [
+   {
+    "to": 534,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Determined",
@@ -14599,6 +16787,7 @@
   "mythical": false,
   "evolvesFrom": 533,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -14612,6 +16801,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    536
+  ],
+  "evolutions": [
+   {
+    "to": 536,
+    "mode": "level",
+    "level": 25
+   }
   ],
   "emotions": [
    "Normal",
@@ -14642,6 +16838,13 @@
   "evolvesTo": [
    537
   ],
+  "evolutions": [
+   {
+    "to": 537,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -14669,6 +16872,7 @@
   "mythical": false,
   "evolvesFrom": 536,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -14696,6 +16900,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -14708,6 +16913,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -14722,6 +16928,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    541
+  ],
+  "evolutions": [
+   {
+    "to": 541,
+    "mode": "level",
+    "level": 20
+   }
   ],
   "emotions": [
    "Normal",
@@ -14742,6 +16955,12 @@
   "evolvesTo": [
    542
   ],
+  "evolutions": [
+   {
+    "to": 542,
+    "mode": "friendship"
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -14754,6 +16973,7 @@
   "mythical": false,
   "evolvesFrom": 541,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -14782,6 +17002,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    544
+  ],
+  "evolutions": [
+   {
+    "to": 544,
+    "mode": "level",
+    "level": 22
+   }
   ],
   "emotions": [
    "Normal",
@@ -14812,6 +17039,13 @@
   "evolvesTo": [
    545
   ],
+  "evolutions": [
+   {
+    "to": 545,
+    "mode": "level",
+    "level": 30
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -14824,6 +17058,7 @@
   "mythical": false,
   "evolvesFrom": 544,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -14853,6 +17088,13 @@
   "evolvesTo": [
    547
   ],
+  "evolutions": [
+   {
+    "to": 547,
+    "mode": "item",
+    "item": "sun-stone"
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -14865,6 +17107,7 @@
   "mythical": false,
   "evolvesFrom": 546,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -14894,6 +17137,13 @@
   "evolvesTo": [
    549
   ],
+  "evolutions": [
+   {
+    "to": 549,
+    "mode": "item",
+    "item": "sun-stone"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -14921,6 +17171,7 @@
   "mythical": false,
   "evolvesFrom": 548,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -14966,6 +17217,12 @@
   "evolvesTo": [
    902
   ],
+  "evolutions": [
+   {
+    "to": 902,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -14979,6 +17236,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    552
+  ],
+  "evolutions": [
+   {
+    "to": 552,
+    "mode": "level",
+    "level": 29
+   }
   ],
   "emotions": [
    "Normal",
@@ -15011,6 +17275,13 @@
   "evolvesTo": [
    553
   ],
+  "evolutions": [
+   {
+    "to": 553,
+    "mode": "level",
+    "level": 40
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -15038,6 +17309,7 @@
   "mythical": false,
   "evolvesFrom": 552,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Special0",
@@ -15068,6 +17340,13 @@
   "evolvesTo": [
    555
   ],
+  "evolutions": [
+   {
+    "to": 555,
+    "mode": "level",
+    "level": 35
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -15080,6 +17359,7 @@
   "mythical": false,
   "evolvesFrom": 554,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -15092,6 +17372,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -15120,6 +17401,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    558
+  ],
+  "evolutions": [
+   {
+    "to": 558,
+    "mode": "level",
+    "level": 34
+   }
   ],
   "emotions": [
    "Normal",
@@ -15150,6 +17438,7 @@
   "mythical": false,
   "evolvesFrom": 557,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -15164,6 +17453,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    560
+  ],
+  "evolutions": [
+   {
+    "to": 560,
+    "mode": "level",
+    "level": 39
+   }
   ],
   "emotions": [
    "Normal",
@@ -15192,6 +17488,7 @@
   "mythical": false,
   "evolvesFrom": 559,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -15221,6 +17518,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -15235,6 +17533,17 @@
   "evolvesTo": [
    563,
    867
+  ],
+  "evolutions": [
+   {
+    "to": 563,
+    "mode": "level",
+    "level": 34
+   },
+   {
+    "to": 867,
+    "mode": "fallback"
+   }
   ],
   "emotions": [
    "Normal",
@@ -15263,6 +17572,7 @@
   "mythical": false,
   "evolvesFrom": 562,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -15296,6 +17606,13 @@
   "evolvesTo": [
    565
   ],
+  "evolutions": [
+   {
+    "to": 565,
+    "mode": "level",
+    "level": 37
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -15308,6 +17625,7 @@
   "mythical": false,
   "evolvesFrom": 564,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -15321,6 +17639,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    567
+  ],
+  "evolutions": [
+   {
+    "to": 567,
+    "mode": "level",
+    "level": 37
+   }
   ],
   "emotions": [
    "Normal",
@@ -15349,6 +17674,7 @@
   "mythical": false,
   "evolvesFrom": 566,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -15377,6 +17703,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    569
+  ],
+  "evolutions": [
+   {
+    "to": 569,
+    "mode": "level",
+    "level": 36
+   }
   ],
   "emotions": [
    "Angry",
@@ -15408,6 +17741,7 @@
   "mythical": false,
   "evolvesFrom": 568,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -15422,6 +17756,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    571
+  ],
+  "evolutions": [
+   {
+    "to": 571,
+    "mode": "level",
+    "level": 30
+   }
   ],
   "emotions": [
    "Sigh",
@@ -15468,6 +17809,7 @@
   "mythical": false,
   "evolvesFrom": 570,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -15497,6 +17839,13 @@
   "evolvesTo": [
    573
   ],
+  "evolutions": [
+   {
+    "to": 573,
+    "mode": "item",
+    "item": "shiny-stone"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -15524,6 +17873,7 @@
   "mythical": false,
   "evolvesFrom": 572,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sad",
@@ -15547,6 +17897,13 @@
   "evolvesTo": [
    575
   ],
+  "evolutions": [
+   {
+    "to": 575,
+    "mode": "level",
+    "level": 32
+   }
+  ],
   "emotions": [
    "Normal",
    "Joyous",
@@ -15564,6 +17921,13 @@
   "evolvesFrom": 574,
   "evolvesTo": [
    576
+  ],
+  "evolutions": [
+   {
+    "to": 576,
+    "mode": "level",
+    "level": 41
+   }
   ],
   "emotions": [
    "Normal",
@@ -15592,6 +17956,7 @@
   "mythical": false,
   "evolvesFrom": 575,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Joyous",
@@ -15612,6 +17977,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    578
+  ],
+  "evolutions": [
+   {
+    "to": 578,
+    "mode": "level",
+    "level": 32
+   }
   ],
   "emotions": [
    "Normal",
@@ -15658,6 +18030,13 @@
   "evolvesTo": [
    579
   ],
+  "evolutions": [
+   {
+    "to": 579,
+    "mode": "level",
+    "level": 41
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -15687,6 +18066,7 @@
   "mythical": false,
   "evolvesFrom": 578,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Happy",
@@ -15716,6 +18096,13 @@
   "evolvesTo": [
    581
   ],
+  "evolutions": [
+   {
+    "to": 581,
+    "mode": "level",
+    "level": 35
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -15744,6 +18131,7 @@
   "mythical": false,
   "evolvesFrom": 580,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -15772,6 +18160,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    583
+  ],
+  "evolutions": [
+   {
+    "to": 583,
+    "mode": "level",
+    "level": 35
+   }
   ],
   "emotions": [
    "Angry",
@@ -15802,6 +18197,13 @@
   "evolvesFrom": 582,
   "evolvesTo": [
    584
+  ],
+  "evolutions": [
+   {
+    "to": 584,
+    "mode": "level",
+    "level": 47
+   }
   ],
   "emotions": [
    "Normal",
@@ -15848,6 +18250,7 @@
   "mythical": false,
   "evolvesFrom": 583,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -15862,6 +18265,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    586
+  ],
+  "evolutions": [
+   {
+    "to": 586,
+    "mode": "level",
+    "level": 34
+   }
   ],
   "emotions": [
    "Normal",
@@ -15890,6 +18300,7 @@
   "mythical": false,
   "evolvesFrom": 585,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -15933,6 +18344,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -15962,6 +18374,12 @@
   "evolvesTo": [
    589
   ],
+  "evolutions": [
+   {
+    "to": 589,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -15974,6 +18392,7 @@
   "mythical": false,
   "evolvesFrom": 588,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Surprised",
@@ -16004,6 +18423,13 @@
   "evolvesTo": [
    591
   ],
+  "evolutions": [
+   {
+    "to": 591,
+    "mode": "level",
+    "level": 39
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -16016,6 +18442,7 @@
   "mythical": false,
   "evolvesFrom": 590,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -16061,6 +18488,13 @@
   "evolvesTo": [
    593
   ],
+  "evolutions": [
+   {
+    "to": 593,
+    "mode": "level",
+    "level": 40
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -16073,6 +18507,7 @@
   "mythical": false,
   "evolvesFrom": 592,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -16101,6 +18536,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -16130,6 +18566,13 @@
   "evolvesTo": [
    596
   ],
+  "evolutions": [
+   {
+    "to": 596,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Angry",
    "Crying",
@@ -16157,6 +18600,7 @@
   "mythical": false,
   "evolvesFrom": 595,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -16170,6 +18614,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    598
+  ],
+  "evolutions": [
+   {
+    "to": 598,
+    "mode": "level",
+    "level": 40
+   }
   ],
   "emotions": [
    "Normal",
@@ -16216,6 +18667,7 @@
   "mythical": false,
   "evolvesFrom": 597,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -16269,6 +18721,13 @@
   "evolvesTo": [
    600
   ],
+  "evolutions": [
+   {
+    "to": 600,
+    "mode": "level",
+    "level": 38
+   }
+  ],
   "emotions": [
    "Normal",
    "Normal^"
@@ -16284,6 +18743,13 @@
   "evolvesTo": [
    601
   ],
+  "evolutions": [
+   {
+    "to": 601,
+    "mode": "level",
+    "level": 49
+   }
+  ],
   "emotions": [
    "Normal",
    "Normal^"
@@ -16297,6 +18763,7 @@
   "mythical": false,
   "evolvesFrom": 600,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -16312,6 +18779,13 @@
   "evolvesTo": [
    603
   ],
+  "evolutions": [
+   {
+    "to": 603,
+    "mode": "level",
+    "level": 39
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -16326,6 +18800,13 @@
   "evolvesTo": [
    604
   ],
+  "evolutions": [
+   {
+    "to": 604,
+    "mode": "item",
+    "item": "thunder-stone"
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -16338,6 +18819,7 @@
   "mythical": false,
   "evolvesFrom": 603,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Joyous",
@@ -16354,6 +18836,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    606
+  ],
+  "evolutions": [
+   {
+    "to": 606,
+    "mode": "level",
+    "level": 42
+   }
   ],
   "emotions": [
    "Normal",
@@ -16383,6 +18872,7 @@
   "mythical": false,
   "evolvesFrom": 605,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -16413,6 +18903,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    608
+  ],
+  "evolutions": [
+   {
+    "to": 608,
+    "mode": "level",
+    "level": 41
+   }
   ],
   "emotions": [
    "Angry",
@@ -16463,6 +18960,13 @@
   "evolvesTo": [
    609
   ],
+  "evolutions": [
+   {
+    "to": 609,
+    "mode": "item",
+    "item": "dusk-stone"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -16490,6 +18994,7 @@
   "mythical": false,
   "evolvesFrom": 608,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -16523,6 +19028,13 @@
   "evolvesTo": [
    611
   ],
+  "evolutions": [
+   {
+    "to": 611,
+    "mode": "level",
+    "level": 38
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -16553,6 +19065,13 @@
   "evolvesTo": [
    612
   ],
+  "evolutions": [
+   {
+    "to": 612,
+    "mode": "level",
+    "level": 48
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -16565,6 +19084,7 @@
   "mythical": false,
   "evolvesFrom": 611,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -16589,6 +19109,13 @@
   "evolvesTo": [
    614
   ],
+  "evolutions": [
+   {
+    "to": 614,
+    "mode": "level",
+    "level": 37
+   }
+  ],
   "emotions": [
    "Happy",
    "Normal"
@@ -16602,6 +19129,7 @@
   "mythical": false,
   "evolvesFrom": 613,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -16614,6 +19142,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -16628,6 +19157,12 @@
   "evolvesTo": [
    617
   ],
+  "evolutions": [
+   {
+    "to": 617,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -16640,6 +19175,7 @@
   "mythical": false,
   "evolvesFrom": 616,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -16668,6 +19204,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -16681,6 +19218,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    620
+  ],
+  "evolutions": [
+   {
+    "to": 620,
+    "mode": "level",
+    "level": 50
+   }
   ],
   "emotions": [
    "Sigh",
@@ -16709,6 +19253,7 @@
   "mythical": false,
   "evolvesFrom": 619,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -16736,6 +19281,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -16764,6 +19310,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    623
+  ],
+  "evolutions": [
+   {
+    "to": 623,
+    "mode": "level",
+    "level": 43
+   }
   ],
   "emotions": [
    "Normal",
@@ -16808,6 +19361,7 @@
   "mythical": false,
   "evolvesFrom": 622,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -16853,6 +19407,13 @@
   "evolvesTo": [
    625
   ],
+  "evolutions": [
+   {
+    "to": 625,
+    "mode": "level",
+    "level": 52
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -16882,6 +19443,12 @@
   "evolvesTo": [
    983
   ],
+  "evolutions": [
+   {
+    "to": 983,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -16909,6 +19476,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -16922,6 +19490,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    628
+  ],
+  "evolutions": [
+   {
+    "to": 628,
+    "mode": "level",
+    "level": 54
+   }
   ],
   "emotions": [
    "Normal",
@@ -16950,6 +19525,7 @@
   "mythical": false,
   "evolvesFrom": 627,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -16979,6 +19555,13 @@
   "evolvesTo": [
    630
   ],
+  "evolutions": [
+   {
+    "to": 630,
+    "mode": "level",
+    "level": 54
+   }
+  ],
   "emotions": [
    "Normal",
    "Happy",
@@ -17006,6 +19589,7 @@
   "mythical": false,
   "evolvesFrom": 629,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -17033,6 +19617,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -17061,6 +19646,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -17106,6 +19692,13 @@
   "evolvesTo": [
    634
   ],
+  "evolutions": [
+   {
+    "to": 634,
+    "mode": "level",
+    "level": 50
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -17136,6 +19729,13 @@
   "evolvesTo": [
    635
   ],
+  "evolutions": [
+   {
+    "to": 635,
+    "mode": "level",
+    "level": 64
+   }
+  ],
   "emotions": [
    "Normal",
    "Happy"
@@ -17149,6 +19749,7 @@
   "mythical": false,
   "evolvesFrom": 634,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Happy",
@@ -17166,6 +19767,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    637
+  ],
+  "evolutions": [
+   {
+    "to": 637,
+    "mode": "level",
+    "level": 59
+   }
   ],
   "emotions": [
    "Normal",
@@ -17194,6 +19802,7 @@
   "mythical": false,
   "evolvesFrom": 636,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -17221,6 +19830,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Crying",
@@ -17249,6 +19859,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Crying",
@@ -17276,6 +19887,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Crying",
@@ -17303,6 +19915,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -17315,6 +19928,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -17327,6 +19941,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -17354,6 +19969,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Crying",
@@ -17382,6 +19998,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -17394,6 +20011,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Angry^",
@@ -17437,6 +20055,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Crying",
@@ -17464,6 +20083,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -17509,6 +20129,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -17522,6 +20143,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    651
+  ],
+  "evolutions": [
+   {
+    "to": 651,
+    "mode": "level",
+    "level": 16
+   }
   ],
   "emotions": [
    "Normal",
@@ -17552,6 +20180,13 @@
   "evolvesTo": [
    652
   ],
+  "evolutions": [
+   {
+    "to": 652,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal",
    "Pain",
@@ -17567,6 +20202,7 @@
   "mythical": false,
   "evolvesFrom": 651,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -17595,6 +20231,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    654
+  ],
+  "evolutions": [
+   {
+    "to": 654,
+    "mode": "level",
+    "level": 16
+   }
   ],
   "emotions": [
    "Sigh",
@@ -17627,6 +20270,13 @@
   "evolvesTo": [
    655
   ],
+  "evolutions": [
+   {
+    "to": 655,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -17657,6 +20307,7 @@
   "mythical": false,
   "evolvesFrom": 654,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -17686,6 +20337,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    657
+  ],
+  "evolutions": [
+   {
+    "to": 657,
+    "mode": "level",
+    "level": 16
+   }
   ],
   "emotions": [
    "Normal",
@@ -17717,6 +20375,13 @@
   "evolvesTo": [
    658
   ],
+  "evolutions": [
+   {
+    "to": 658,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal",
    "Sad",
@@ -17733,6 +20398,7 @@
   "mythical": false,
   "evolvesFrom": 657,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Determined",
@@ -17780,6 +20446,13 @@
   "evolvesTo": [
    660
   ],
+  "evolutions": [
+   {
+    "to": 660,
+    "mode": "level",
+    "level": 20
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -17807,6 +20480,7 @@
   "mythical": false,
   "evolvesFrom": 659,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -17820,6 +20494,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    662
+  ],
+  "evolutions": [
+   {
+    "to": 662,
+    "mode": "level",
+    "level": 17
+   }
   ],
   "emotions": [
    "Normal",
@@ -17850,6 +20531,13 @@
   "evolvesTo": [
    663
   ],
+  "evolutions": [
+   {
+    "to": 663,
+    "mode": "level",
+    "level": 35
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -17877,6 +20565,7 @@
   "mythical": false,
   "evolvesFrom": 662,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -17892,6 +20581,13 @@
   "evolvesTo": [
    665
   ],
+  "evolutions": [
+   {
+    "to": 665,
+    "mode": "level",
+    "level": 9
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -17906,6 +20602,13 @@
   "evolvesTo": [
    666
   ],
+  "evolutions": [
+   {
+    "to": 666,
+    "mode": "level",
+    "level": 12
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -17918,6 +20621,7 @@
   "mythical": false,
   "evolvesFrom": 665,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -17947,6 +20651,13 @@
   "evolvesTo": [
    668
   ],
+  "evolutions": [
+   {
+    "to": 668,
+    "mode": "level",
+    "level": 35
+   }
+  ],
   "emotions": [
    "Normal",
    "Determined",
@@ -17963,6 +20674,7 @@
   "mythical": false,
   "evolvesFrom": 667,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -17976,6 +20688,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    670
+  ],
+  "evolutions": [
+   {
+    "to": 670,
+    "mode": "level",
+    "level": 19
+   }
   ],
   "emotions": [
    "Normal",
@@ -18006,6 +20725,13 @@
   "evolvesTo": [
    671
   ],
+  "evolutions": [
+   {
+    "to": 671,
+    "mode": "item",
+    "item": "shiny-stone"
+   }
+  ],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -18033,6 +20759,7 @@
   "mythical": false,
   "evolvesFrom": 670,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -18078,6 +20805,13 @@
   "evolvesTo": [
    673
   ],
+  "evolutions": [
+   {
+    "to": 673,
+    "mode": "level",
+    "level": 32
+   }
+  ],
   "emotions": [
    "Angry",
    "Crying",
@@ -18105,6 +20839,7 @@
   "mythical": false,
   "evolvesFrom": 672,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Determined",
    "Pain",
@@ -18121,6 +20856,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    675
+  ],
+  "evolutions": [
+   {
+    "to": 675,
+    "mode": "level",
+    "level": 32
+   }
   ],
   "emotions": [
    "Sigh",
@@ -18165,6 +20907,7 @@
   "mythical": false,
   "evolvesFrom": 674,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -18210,6 +20953,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -18240,6 +20984,13 @@
   "evolvesTo": [
    678
   ],
+  "evolutions": [
+   {
+    "to": 678,
+    "mode": "level",
+    "level": 25
+   }
+  ],
   "emotions": [
    "Angry",
    "Crying",
@@ -18267,6 +21018,7 @@
   "mythical": false,
   "evolvesFrom": 677,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -18311,6 +21063,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    680
+  ],
+  "evolutions": [
+   {
+    "to": 680,
+    "mode": "level",
+    "level": 35
+   }
   ],
   "emotions": [
    "Angry",
@@ -18361,6 +21120,13 @@
   "evolvesTo": [
    681
   ],
+  "evolutions": [
+   {
+    "to": 681,
+    "mode": "item",
+    "item": "dusk-stone"
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -18373,6 +21139,7 @@
   "mythical": false,
   "evolvesFrom": 680,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -18388,6 +21155,12 @@
   "evolvesTo": [
    683
   ],
+  "evolutions": [
+   {
+    "to": 683,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Pain"
@@ -18401,6 +21174,7 @@
   "mythical": false,
   "evolvesFrom": 682,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -18430,6 +21204,12 @@
   "evolvesFrom": null,
   "evolvesTo": [
    685
+  ],
+  "evolutions": [
+   {
+    "to": 685,
+    "mode": "fallback"
+   }
   ],
   "emotions": [
    "Normal",
@@ -18476,6 +21256,7 @@
   "mythical": false,
   "evolvesFrom": 684,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -18521,6 +21302,13 @@
   "evolvesTo": [
    687
   ],
+  "evolutions": [
+   {
+    "to": 687,
+    "mode": "level",
+    "level": 30
+   }
+  ],
   "emotions": [
    "Normal",
    "Pain"
@@ -18534,6 +21322,7 @@
   "mythical": false,
   "evolvesFrom": 686,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -18563,6 +21352,13 @@
   "evolvesTo": [
    689
   ],
+  "evolutions": [
+   {
+    "to": 689,
+    "mode": "level",
+    "level": 39
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -18575,6 +21371,7 @@
   "mythical": false,
   "evolvesFrom": 688,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -18607,6 +21404,13 @@
   "evolvesTo": [
    691
   ],
+  "evolutions": [
+   {
+    "to": 691,
+    "mode": "level",
+    "level": 48
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -18634,6 +21438,7 @@
   "mythical": false,
   "evolvesFrom": 690,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -18663,6 +21468,13 @@
   "evolvesTo": [
    693
   ],
+  "evolutions": [
+   {
+    "to": 693,
+    "mode": "level",
+    "level": 37
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -18675,6 +21487,7 @@
   "mythical": false,
   "evolvesFrom": 692,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -18689,6 +21502,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    695
+  ],
+  "evolutions": [
+   {
+    "to": 695,
+    "mode": "item",
+    "item": "sun-stone"
+   }
   ],
   "emotions": [
    "Angry",
@@ -18717,6 +21537,7 @@
   "mythical": false,
   "evolvesFrom": 694,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Crying",
@@ -18747,6 +21568,14 @@
   "evolvesTo": [
    697
   ],
+  "evolutions": [
+   {
+    "to": 697,
+    "mode": "level",
+    "level": 39,
+    "time": "day"
+   }
+  ],
   "emotions": [
    "Angry",
    "Crying",
@@ -18774,6 +21603,7 @@
   "mythical": false,
   "evolvesFrom": 696,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -18804,6 +21634,14 @@
   "evolvesTo": [
    699
   ],
+  "evolutions": [
+   {
+    "to": 699,
+    "mode": "level",
+    "level": 39,
+    "time": "night"
+   }
+  ],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -18831,6 +21669,7 @@
   "mythical": false,
   "evolvesFrom": 698,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -18858,6 +21697,7 @@
   "mythical": false,
   "evolvesFrom": 133,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -18907,6 +21747,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -18937,6 +21778,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Crying",
@@ -18964,6 +21806,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sad",
@@ -18984,6 +21827,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    705
+  ],
+  "evolutions": [
+   {
+    "to": 705,
+    "mode": "level",
+    "level": 40
+   }
   ],
   "emotions": [
    "Angry",
@@ -19014,6 +21864,13 @@
   "evolvesTo": [
    706
   ],
+  "evolutions": [
+   {
+    "to": 706,
+    "mode": "level",
+    "level": 50
+   }
+  ],
   "emotions": [
    "Normal",
    "Joyous",
@@ -19043,6 +21900,7 @@
   "mythical": false,
   "evolvesFrom": 705,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -19070,6 +21928,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Joyous",
@@ -19089,6 +21948,12 @@
   "evolvesFrom": null,
   "evolvesTo": [
    709
+  ],
+  "evolutions": [
+   {
+    "to": 709,
+    "mode": "fallback"
+   }
   ],
   "emotions": [
    "Normal",
@@ -19117,6 +21982,7 @@
   "mythical": false,
   "evolvesFrom": 708,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -19145,6 +22011,12 @@
   "evolvesFrom": null,
   "evolvesTo": [
    711
+  ],
+  "evolutions": [
+   {
+    "to": 711,
+    "mode": "fallback"
+   }
   ],
   "emotions": [
    "Normal",
@@ -19189,6 +22061,7 @@
   "mythical": false,
   "evolvesFrom": 710,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -19234,6 +22107,13 @@
   "evolvesTo": [
    713
   ],
+  "evolutions": [
+   {
+    "to": 713,
+    "mode": "level",
+    "level": 37
+   }
+  ],
   "emotions": [
    "Normal",
    "Happy"
@@ -19247,6 +22127,7 @@
   "mythical": false,
   "evolvesFrom": 712,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -19260,6 +22141,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    715
+  ],
+  "evolutions": [
+   {
+    "to": 715,
+    "mode": "level",
+    "level": 48
+   }
   ],
   "emotions": [
    "Happy",
@@ -19288,6 +22176,7 @@
   "mythical": false,
   "evolvesFrom": 714,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Happy",
    "Normal",
@@ -19316,6 +22205,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -19343,6 +22233,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Crying",
@@ -19374,6 +22265,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -19405,6 +22297,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -19432,6 +22325,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sad",
@@ -19459,6 +22353,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -19487,6 +22382,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    723
+  ],
+  "evolutions": [
+   {
+    "to": 723,
+    "mode": "level",
+    "level": 17
+   }
   ],
   "emotions": [
    "Angry",
@@ -19518,6 +22420,13 @@
   "evolvesTo": [
    724
   ],
+  "evolutions": [
+   {
+    "to": 724,
+    "mode": "level",
+    "level": 34
+   }
+  ],
   "emotions": [
    "Normal",
    "Normal^",
@@ -19541,6 +22450,7 @@
   "mythical": false,
   "evolvesFrom": 723,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -19573,6 +22483,13 @@
   "evolvesTo": [
    726
   ],
+  "evolutions": [
+   {
+    "to": 726,
+    "mode": "level",
+    "level": 17
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -19603,6 +22520,13 @@
   "evolvesTo": [
    727
   ],
+  "evolutions": [
+   {
+    "to": 727,
+    "mode": "level",
+    "level": 34
+   }
+  ],
   "emotions": [
    "Normal",
    "Pain",
@@ -19618,6 +22542,7 @@
   "mythical": false,
   "evolvesFrom": 726,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -19647,6 +22572,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    729
+  ],
+  "evolutions": [
+   {
+    "to": 729,
+    "mode": "level",
+    "level": 17
+   }
   ],
   "emotions": [
    "Normal",
@@ -19678,6 +22610,13 @@
   "evolvesTo": [
    730
   ],
+  "evolutions": [
+   {
+    "to": 730,
+    "mode": "level",
+    "level": 34
+   }
+  ],
   "emotions": [
    "Joyous",
    "Normal",
@@ -19706,6 +22645,7 @@
   "mythical": false,
   "evolvesFrom": 729,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Special1",
@@ -19736,6 +22676,13 @@
   "evolvesTo": [
    732
   ],
+  "evolutions": [
+   {
+    "to": 732,
+    "mode": "level",
+    "level": 14
+   }
+  ],
   "emotions": [
    "Angry",
    "Crying",
@@ -19765,6 +22712,13 @@
   "evolvesTo": [
    733
   ],
+  "evolutions": [
+   {
+    "to": 733,
+    "mode": "level",
+    "level": 28
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -19777,6 +22731,7 @@
   "mythical": false,
   "evolvesFrom": 732,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Determined"
@@ -19791,6 +22746,14 @@
   "evolvesFrom": null,
   "evolvesTo": [
    735
+  ],
+  "evolutions": [
+   {
+    "to": 735,
+    "mode": "level",
+    "level": 20,
+    "time": "day"
+   }
   ],
   "emotions": [
    "Normal",
@@ -19807,6 +22770,7 @@
   "mythical": false,
   "evolvesFrom": 734,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -19837,6 +22801,13 @@
   "evolvesTo": [
    737
   ],
+  "evolutions": [
+   {
+    "to": 737,
+    "mode": "level",
+    "level": 20
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -19850,6 +22821,13 @@
   "evolvesFrom": 736,
   "evolvesTo": [
    738
+  ],
+  "evolutions": [
+   {
+    "to": 738,
+    "mode": "item",
+    "item": "thunder-stone"
+   }
   ],
   "emotions": [
    "Angry",
@@ -19894,6 +22872,7 @@
   "mythical": false,
   "evolvesFrom": 737,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -19908,6 +22887,13 @@
   "evolvesTo": [
    740
   ],
+  "evolutions": [
+   {
+    "to": 740,
+    "mode": "item",
+    "item": "ice-stone"
+   }
+  ],
   "emotions": [
    "Normal",
    "Normal^"
@@ -19921,6 +22907,7 @@
   "mythical": false,
   "evolvesFrom": 739,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -19948,6 +22935,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -19977,6 +22965,13 @@
   "evolvesTo": [
    743
   ],
+  "evolutions": [
+   {
+    "to": 743,
+    "mode": "level",
+    "level": 25
+   }
+  ],
   "emotions": [
    "Normal",
    "Joyous",
@@ -20004,6 +22999,7 @@
   "mythical": false,
   "evolvesFrom": 742,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Inspired",
@@ -20032,6 +23028,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    745
+  ],
+  "evolutions": [
+   {
+    "to": 745,
+    "mode": "level",
+    "level": 25
+   }
   ],
   "emotions": [
    "Angry",
@@ -20062,6 +23065,7 @@
   "mythical": false,
   "evolvesFrom": 744,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -20089,6 +23093,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -20119,6 +23124,13 @@
   "evolvesTo": [
    748
   ],
+  "evolutions": [
+   {
+    "to": 748,
+    "mode": "level",
+    "level": 38
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -20147,6 +23159,7 @@
   "mythical": false,
   "evolvesFrom": 747,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Pain",
    "Normal",
@@ -20163,6 +23176,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    750
+  ],
+  "evolutions": [
+   {
+    "to": 750,
+    "mode": "level",
+    "level": 30
+   }
   ],
   "emotions": [
    "Normal",
@@ -20207,6 +23227,7 @@
   "mythical": false,
   "evolvesFrom": 749,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -20236,6 +23257,13 @@
   "evolvesTo": [
    752
   ],
+  "evolutions": [
+   {
+    "to": 752,
+    "mode": "level",
+    "level": 22
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -20248,6 +23276,7 @@
   "mythical": false,
   "evolvesFrom": 751,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -20261,6 +23290,14 @@
   "evolvesFrom": null,
   "evolvesTo": [
    754
+  ],
+  "evolutions": [
+   {
+    "to": 754,
+    "mode": "level",
+    "level": 34,
+    "time": "day"
+   }
   ],
   "emotions": [
    "Normal",
@@ -20289,6 +23326,7 @@
   "mythical": false,
   "evolvesFrom": 753,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -20317,6 +23355,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    756
+  ],
+  "evolutions": [
+   {
+    "to": 756,
+    "mode": "level",
+    "level": 24
+   }
   ],
   "emotions": [
    "Angry",
@@ -20361,6 +23406,7 @@
   "mythical": false,
   "evolvesFrom": 755,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -20392,6 +23438,13 @@
   "evolvesTo": [
    758
   ],
+  "evolutions": [
+   {
+    "to": 758,
+    "mode": "level",
+    "level": 33
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -20420,6 +23473,7 @@
   "mythical": false,
   "evolvesFrom": 757,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Crying",
@@ -20450,6 +23504,13 @@
   "evolvesTo": [
    760
   ],
+  "evolutions": [
+   {
+    "to": 760,
+    "mode": "level",
+    "level": 27
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -20477,6 +23538,7 @@
   "mythical": false,
   "evolvesFrom": 759,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Special1"
@@ -20491,6 +23553,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    762
+  ],
+  "evolutions": [
+   {
+    "to": 762,
+    "mode": "level",
+    "level": 18
+   }
   ],
   "emotions": [
    "Normal",
@@ -20516,6 +23585,12 @@
   "evolvesFrom": 761,
   "evolvesTo": [
    763
+  ],
+  "evolutions": [
+   {
+    "to": 763,
+    "mode": "fallback"
+   }
   ],
   "emotions": [
    "Normal",
@@ -20560,6 +23635,7 @@
   "mythical": false,
   "evolvesFrom": 762,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Crying",
@@ -20605,6 +23681,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -20652,6 +23729,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Pain",
    "Normal",
@@ -20679,6 +23757,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -20692,6 +23771,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    768
+  ],
+  "evolutions": [
+   {
+    "to": 768,
+    "mode": "level",
+    "level": 30
+   }
   ],
   "emotions": [
    "Happy",
@@ -20720,6 +23806,7 @@
   "mythical": false,
   "evolvesFrom": 767,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -20749,6 +23836,13 @@
   "evolvesTo": [
    770
   ],
+  "evolutions": [
+   {
+    "to": 770,
+    "mode": "level",
+    "level": 42
+   }
+  ],
   "emotions": [
    "Angry",
    "Crying",
@@ -20777,6 +23871,7 @@
   "mythical": false,
   "evolvesFrom": 769,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -20804,6 +23899,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -20835,6 +23931,12 @@
   "evolvesTo": [
    773
   ],
+  "evolutions": [
+   {
+    "to": 773,
+    "mode": "friendship"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -20864,6 +23966,7 @@
   "mythical": false,
   "evolvesFrom": 772,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -20891,6 +23994,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -20934,6 +24038,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -20946,6 +24051,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -20974,6 +24080,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Crying",
@@ -21004,6 +24111,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Crying",
@@ -21051,6 +24159,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -21080,6 +24189,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -21107,6 +24217,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Pain",
    "Normal",
@@ -21152,6 +24263,13 @@
   "evolvesTo": [
    783
   ],
+  "evolutions": [
+   {
+    "to": 783,
+    "mode": "level",
+    "level": 35
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -21181,6 +24299,13 @@
   "evolvesTo": [
    784
   ],
+  "evolutions": [
+   {
+    "to": 784,
+    "mode": "level",
+    "level": 45
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -21208,6 +24333,7 @@
   "mythical": false,
   "evolvesFrom": 783,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -21235,6 +24361,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Crying",
@@ -21263,6 +24390,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -21290,6 +24418,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -21302,6 +24431,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -21315,6 +24445,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    790
+  ],
+  "evolutions": [
+   {
+    "to": 790,
+    "mode": "level",
+    "level": 43
+   }
   ],
   "emotions": [
    "Normal",
@@ -21346,6 +24483,18 @@
    791,
    792
   ],
+  "evolutions": [
+   {
+    "to": 791,
+    "mode": "level",
+    "level": 53
+   },
+   {
+    "to": 792,
+    "mode": "level",
+    "level": 53
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -21373,6 +24522,7 @@
   "mythical": false,
   "evolvesFrom": 790,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -21400,6 +24550,7 @@
   "mythical": false,
   "evolvesFrom": 790,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sad",
@@ -21428,6 +24579,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sad",
@@ -21455,6 +24607,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Joyous",
@@ -21472,6 +24625,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -21502,6 +24656,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry",
@@ -21529,6 +24684,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -21556,6 +24712,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Determined",
@@ -21583,6 +24740,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Pain",
@@ -21598,6 +24756,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -21641,6 +24800,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Crying",
@@ -21670,6 +24830,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -21700,6 +24861,12 @@
   "evolvesTo": [
    804
   ],
+  "evolutions": [
+   {
+    "to": 804,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -21727,6 +24894,7 @@
   "mythical": false,
   "evolvesFrom": 803,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Shouting"
@@ -21740,6 +24908,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sad",
@@ -21771,6 +24940,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -21814,6 +24984,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -21844,6 +25015,12 @@
   "evolvesTo": [
    809
   ],
+  "evolutions": [
+   {
+    "to": 809,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Angry",
    "Crying",
@@ -21873,6 +25050,7 @@
   "mythical": true,
   "evolvesFrom": 808,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -21906,6 +25084,13 @@
   "evolvesTo": [
    811
   ],
+  "evolutions": [
+   {
+    "to": 811,
+    "mode": "level",
+    "level": 16
+   }
+  ],
   "emotions": [
    "Normal",
    "Happy",
@@ -21935,6 +25120,13 @@
   "evolvesTo": [
    812
   ],
+  "evolutions": [
+   {
+    "to": 812,
+    "mode": "level",
+    "level": 35
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -21950,6 +25142,7 @@
   "mythical": false,
   "evolvesFrom": 811,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -21964,6 +25157,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    814
+  ],
+  "evolutions": [
+   {
+    "to": 814,
+    "mode": "level",
+    "level": 16
+   }
   ],
   "emotions": [
    "Angry",
@@ -22010,6 +25210,13 @@
   "evolvesTo": [
    815
   ],
+  "evolutions": [
+   {
+    "to": 815,
+    "mode": "level",
+    "level": 35
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -22038,6 +25245,7 @@
   "mythical": false,
   "evolvesFrom": 814,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -22066,6 +25274,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    817
+  ],
+  "evolutions": [
+   {
+    "to": 817,
+    "mode": "level",
+    "level": 16
+   }
   ],
   "emotions": [
    "Normal",
@@ -22097,6 +25312,13 @@
   "evolvesFrom": 816,
   "evolvesTo": [
    818
+  ],
+  "evolutions": [
+   {
+    "to": 818,
+    "mode": "level",
+    "level": 35
+   }
   ],
   "emotions": [
    "Sigh",
@@ -22143,6 +25365,7 @@
   "mythical": false,
   "evolvesFrom": 817,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -22173,6 +25396,13 @@
   "evolvesTo": [
    820
   ],
+  "evolutions": [
+   {
+    "to": 820,
+    "mode": "level",
+    "level": 24
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -22185,6 +25415,7 @@
   "mythical": false,
   "evolvesFrom": 819,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -22198,6 +25429,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    822
+  ],
+  "evolutions": [
+   {
+    "to": 822,
+    "mode": "level",
+    "level": 18
+   }
   ],
   "emotions": [
    "Normal",
@@ -22214,6 +25452,13 @@
   "evolvesFrom": 821,
   "evolvesTo": [
    823
+  ],
+  "evolutions": [
+   {
+    "to": 823,
+    "mode": "level",
+    "level": 38
+   }
   ],
   "emotions": [
    "Normal",
@@ -22242,6 +25487,7 @@
   "mythical": false,
   "evolvesFrom": 822,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -22272,6 +25518,13 @@
   "evolvesTo": [
    825
   ],
+  "evolutions": [
+   {
+    "to": 825,
+    "mode": "level",
+    "level": 10
+   }
+  ],
   "emotions": [
    "Normal",
    "Normal^"
@@ -22286,6 +25539,13 @@
   "evolvesFrom": 824,
   "evolvesTo": [
    826
+  ],
+  "evolutions": [
+   {
+    "to": 826,
+    "mode": "level",
+    "level": 30
+   }
   ],
   "emotions": [
    "Happy^",
@@ -22302,6 +25562,7 @@
   "mythical": false,
   "evolvesFrom": 825,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Special1"
@@ -22316,6 +25577,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    828
+  ],
+  "evolutions": [
+   {
+    "to": 828,
+    "mode": "level",
+    "level": 18
+   }
   ],
   "emotions": [
    "Normal",
@@ -22344,6 +25612,7 @@
   "mythical": false,
   "evolvesFrom": 827,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -22373,6 +25642,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    830
+  ],
+  "evolutions": [
+   {
+    "to": 830,
+    "mode": "level",
+    "level": 20
+   }
   ],
   "emotions": [
    "Normal",
@@ -22417,6 +25693,7 @@
   "mythical": false,
   "evolvesFrom": 829,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -22447,6 +25724,13 @@
   "evolvesTo": [
    832
   ],
+  "evolutions": [
+   {
+    "to": 832,
+    "mode": "level",
+    "level": 24
+   }
+  ],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -22474,6 +25758,7 @@
   "mythical": false,
   "evolvesFrom": 831,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sad",
    "Determined",
@@ -22501,6 +25786,13 @@
   "evolvesTo": [
    834
   ],
+  "evolutions": [
+   {
+    "to": 834,
+    "mode": "level",
+    "level": 22
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -22513,6 +25805,7 @@
   "mythical": false,
   "evolvesFrom": 833,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -22526,6 +25819,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    836
+  ],
+  "evolutions": [
+   {
+    "to": 836,
+    "mode": "level",
+    "level": 25
+   }
   ],
   "emotions": [
    "Angry",
@@ -22555,6 +25855,7 @@
   "mythical": false,
   "evolvesFrom": 835,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Teary-Eyed",
@@ -22574,6 +25875,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    838
+  ],
+  "evolutions": [
+   {
+    "to": 838,
+    "mode": "level",
+    "level": 18
+   }
   ],
   "emotions": [
    "Sigh",
@@ -22606,6 +25914,13 @@
   "evolvesTo": [
    839
   ],
+  "evolutions": [
+   {
+    "to": 839,
+    "mode": "level",
+    "level": 34
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -22618,6 +25933,7 @@
   "mythical": false,
   "evolvesFrom": 838,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -22633,6 +25949,23 @@
    841,
    842,
    1011
+  ],
+  "evolutions": [
+   {
+    "to": 841,
+    "mode": "item",
+    "item": "tart-apple"
+   },
+   {
+    "to": 842,
+    "mode": "item",
+    "item": "sweet-apple"
+   },
+   {
+    "to": 1011,
+    "mode": "item",
+    "item": "syrupy-apple"
+   }
   ],
   "emotions": [
    "Angry",
@@ -22661,6 +25994,7 @@
   "mythical": false,
   "evolvesFrom": 840,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry"
@@ -22674,6 +26008,7 @@
   "mythical": false,
   "evolvesFrom": 840,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Crying",
@@ -22703,6 +26038,13 @@
   "evolvesTo": [
    844
   ],
+  "evolutions": [
+   {
+    "to": 844,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal",
    "Sad",
@@ -22718,6 +26060,7 @@
   "mythical": false,
   "evolvesFrom": 843,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -22745,6 +26088,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Angry",
    "Crying",
@@ -22775,6 +26119,13 @@
   "evolvesTo": [
    847
   ],
+  "evolutions": [
+   {
+    "to": 847,
+    "mode": "level",
+    "level": 26
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -22787,6 +26138,7 @@
   "mythical": false,
   "evolvesFrom": 846,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -22801,6 +26153,13 @@
   "evolvesTo": [
    849
   ],
+  "evolutions": [
+   {
+    "to": 849,
+    "mode": "level",
+    "level": 30
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -22813,6 +26172,7 @@
   "mythical": false,
   "evolvesFrom": 848,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Joyous",
@@ -22843,6 +26203,13 @@
   "evolvesTo": [
    851
   ],
+  "evolutions": [
+   {
+    "to": 851,
+    "mode": "level",
+    "level": 28
+   }
+  ],
   "emotions": [
    "Joyous",
    "Normal"
@@ -22856,6 +26223,7 @@
   "mythical": false,
   "evolvesFrom": 850,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -22869,6 +26237,12 @@
   "evolvesFrom": null,
   "evolvesTo": [
    853
+  ],
+  "evolutions": [
+   {
+    "to": 853,
+    "mode": "fallback"
+   }
   ],
   "emotions": [
    "Normal",
@@ -22897,6 +26271,7 @@
   "mythical": false,
   "evolvesFrom": 852,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Happy^",
@@ -22913,6 +26288,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    855
+  ],
+  "evolutions": [
+   {
+    "to": 855,
+    "mode": "item",
+    "item": "cracked-pot"
+   }
   ],
   "emotions": [
    "Angry",
@@ -22941,6 +26323,7 @@
   "mythical": false,
   "evolvesFrom": 854,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -22954,6 +26337,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    857
+  ],
+  "evolutions": [
+   {
+    "to": 857,
+    "mode": "level",
+    "level": 32
+   }
   ],
   "emotions": [
    "Normal",
@@ -22984,6 +26374,13 @@
   "evolvesTo": [
    858
   ],
+  "evolutions": [
+   {
+    "to": 858,
+    "mode": "level",
+    "level": 42
+   }
+  ],
   "emotions": [
    "Normal",
    "Normal^"
@@ -22997,6 +26394,7 @@
   "mythical": false,
   "evolvesFrom": 857,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -23042,6 +26440,13 @@
   "evolvesTo": [
    860
   ],
+  "evolutions": [
+   {
+    "to": 860,
+    "mode": "level",
+    "level": 32
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -23055,6 +26460,13 @@
   "evolvesFrom": 859,
   "evolvesTo": [
    861
+  ],
+  "evolutions": [
+   {
+    "to": 861,
+    "mode": "level",
+    "level": 42
+   }
   ],
   "emotions": [
    "Normal",
@@ -23099,6 +26511,7 @@
   "mythical": false,
   "evolvesFrom": 860,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Happy",
    "Normal",
@@ -23113,6 +26526,7 @@
   "mythical": false,
   "evolvesFrom": 264,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -23125,6 +26539,7 @@
   "mythical": false,
   "evolvesFrom": 52,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -23137,6 +26552,7 @@
   "mythical": false,
   "evolvesFrom": 222,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -23150,6 +26566,7 @@
   "mythical": false,
   "evolvesFrom": 83,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -23193,6 +26610,7 @@
   "mythical": false,
   "evolvesFrom": 122,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -23205,6 +26623,7 @@
   "mythical": false,
   "evolvesFrom": 562,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Special0^",
    "Special0",
@@ -23237,6 +26656,12 @@
   "evolvesTo": [
    869
   ],
+  "evolutions": [
+   {
+    "to": 869,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -23264,6 +26689,7 @@
   "mythical": false,
   "evolvesFrom": 868,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -23308,6 +26734,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -23320,6 +26747,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -23333,6 +26761,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    873
+  ],
+  "evolutions": [
+   {
+    "to": 873,
+    "mode": "friendship",
+    "time": "night"
+   }
   ],
   "emotions": [
    "Angry",
@@ -23362,6 +26797,7 @@
   "mythical": false,
   "evolvesFrom": 872,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -23405,6 +26841,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -23418,6 +26855,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -23446,6 +26884,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -23473,6 +26912,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -23518,6 +26958,13 @@
   "evolvesTo": [
    879
   ],
+  "evolutions": [
+   {
+    "to": 879,
+    "mode": "level",
+    "level": 34
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -23545,6 +26992,7 @@
   "mythical": false,
   "evolvesFrom": 878,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -23557,6 +27005,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -23569,6 +27018,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Happy",
@@ -23597,6 +27047,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -23625,6 +27076,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -23638,6 +27090,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    1018
+  ],
+  "evolutions": [
+   {
+    "to": 1018,
+    "mode": "item",
+    "item": "metal-alloy"
+   }
   ],
   "emotions": [
    "Normal",
@@ -23668,6 +27127,13 @@
   "evolvesTo": [
    886
   ],
+  "evolutions": [
+   {
+    "to": 886,
+    "mode": "level",
+    "level": 50
+   }
+  ],
   "emotions": [
    "Normal",
    "Joyous",
@@ -23697,6 +27163,13 @@
   "evolvesTo": [
    887
   ],
+  "evolutions": [
+   {
+    "to": 887,
+    "mode": "level",
+    "level": 60
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -23709,6 +27182,7 @@
   "mythical": false,
   "evolvesFrom": 886,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -23737,6 +27211,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -23782,6 +27257,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -23795,6 +27271,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -23808,6 +27285,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    892
+  ],
+  "evolutions": [
+   {
+    "to": 892,
+    "mode": "item",
+    "item": "scroll-of-darkness"
+   }
   ],
   "emotions": [
    "Normal",
@@ -23852,6 +27336,7 @@
   "mythical": false,
   "evolvesFrom": 891,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Determined",
@@ -23879,6 +27364,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -23906,6 +27392,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -23935,6 +27422,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -23978,6 +27466,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -23991,6 +27480,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -24034,6 +27524,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Stunned",
@@ -24048,6 +27539,7 @@
   "mythical": false,
   "evolvesFrom": 234,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -24060,6 +27552,7 @@
   "mythical": false,
   "evolvesFrom": 123,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -24087,6 +27580,7 @@
   "mythical": false,
   "evolvesFrom": 217,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -24100,6 +27594,7 @@
   "mythical": false,
   "evolvesFrom": 550,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -24112,6 +27607,7 @@
   "mythical": false,
   "evolvesFrom": 215,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -24157,6 +27653,7 @@
   "mythical": false,
   "evolvesFrom": 211,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -24185,6 +27682,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -24232,6 +27730,13 @@
   "evolvesTo": [
    907
   ],
+  "evolutions": [
+   {
+    "to": 907,
+    "mode": "level",
+    "level": 16
+   }
+  ],
   "emotions": [
    "Normal",
    "Inspired",
@@ -24260,6 +27765,13 @@
   "evolvesFrom": 906,
   "evolvesTo": [
    908
+  ],
+  "evolutions": [
+   {
+    "to": 908,
+    "mode": "level",
+    "level": 36
+   }
   ],
   "emotions": [
    "Normal",
@@ -24306,6 +27818,7 @@
   "mythical": false,
   "evolvesFrom": 907,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -24334,6 +27847,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    910
+  ],
+  "evolutions": [
+   {
+    "to": 910,
+    "mode": "level",
+    "level": 16
+   }
   ],
   "emotions": [
    "Normal",
@@ -24365,6 +27885,13 @@
   "evolvesTo": [
    911
   ],
+  "evolutions": [
+   {
+    "to": 911,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal",
    "Pain",
@@ -24380,6 +27907,7 @@
   "mythical": false,
   "evolvesFrom": 910,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -24393,6 +27921,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    913
+  ],
+  "evolutions": [
+   {
+    "to": 913,
+    "mode": "level",
+    "level": 16
+   }
   ],
   "emotions": [
    "Normal",
@@ -24441,6 +27976,13 @@
   "evolvesTo": [
    914
   ],
+  "evolutions": [
+   {
+    "to": 914,
+    "mode": "level",
+    "level": 36
+   }
+  ],
   "emotions": [
    "Normal",
    "Pain",
@@ -24456,6 +27998,7 @@
   "mythical": false,
   "evolvesFrom": 913,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -24485,6 +28028,13 @@
   "evolvesTo": [
    916
   ],
+  "evolutions": [
+   {
+    "to": 916,
+    "mode": "level",
+    "level": 18
+   }
+  ],
   "emotions": [
    "Normal",
    "Happy",
@@ -24500,6 +28050,7 @@
   "mythical": false,
   "evolvesFrom": 915,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -24514,6 +28065,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    918
+  ],
+  "evolutions": [
+   {
+    "to": 918,
+    "mode": "level",
+    "level": 15
+   }
   ],
   "emotions": [
    "Normal",
@@ -24559,6 +28117,7 @@
   "mythical": false,
   "evolvesFrom": 917,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -24588,6 +28147,13 @@
   "evolvesTo": [
    920
   ],
+  "evolutions": [
+   {
+    "to": 920,
+    "mode": "level",
+    "level": 24
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -24615,6 +28181,7 @@
   "mythical": false,
   "evolvesFrom": 919,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Pain",
@@ -24630,6 +28197,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    922
+  ],
+  "evolutions": [
+   {
+    "to": 922,
+    "mode": "level",
+    "level": 18
+   }
   ],
   "emotions": [
    "Normal",
@@ -24664,6 +28238,12 @@
   "evolvesTo": [
    923
   ],
+  "evolutions": [
+   {
+    "to": 923,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Normal^"
@@ -24677,6 +28257,7 @@
   "mythical": false,
   "evolvesFrom": 922,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -24692,6 +28273,12 @@
   "evolvesTo": [
    925
   ],
+  "evolutions": [
+   {
+    "to": 925,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Normal^"
@@ -24705,6 +28292,7 @@
   "mythical": false,
   "evolvesFrom": 924,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -24719,6 +28307,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    927
+  ],
+  "evolutions": [
+   {
+    "to": 927,
+    "mode": "level",
+    "level": 26
+   }
   ],
   "emotions": [
    "Normal",
@@ -24748,6 +28343,7 @@
   "mythical": false,
   "evolvesFrom": 926,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -24776,6 +28372,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    929
+  ],
+  "evolutions": [
+   {
+    "to": 929,
+    "mode": "level",
+    "level": 25
+   }
   ],
   "emotions": [
    "Normal",
@@ -24822,6 +28425,13 @@
   "evolvesTo": [
    930
   ],
+  "evolutions": [
+   {
+    "to": 930,
+    "mode": "level",
+    "level": 35
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -24849,6 +28459,7 @@
   "mythical": false,
   "evolvesFrom": 929,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Determined",
@@ -24870,6 +28481,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -24883,6 +28495,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    933
+  ],
+  "evolutions": [
+   {
+    "to": 933,
+    "mode": "level",
+    "level": 24
+   }
   ],
   "emotions": [
    "Normal",
@@ -24899,6 +28518,13 @@
   "evolvesTo": [
    934
   ],
+  "evolutions": [
+   {
+    "to": 934,
+    "mode": "level",
+    "level": 38
+   }
+  ],
   "emotions": [
    "Normal",
    "Normal^"
@@ -24912,6 +28538,7 @@
   "mythical": false,
   "evolvesFrom": 933,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Happy^",
    "Normal",
@@ -24929,6 +28556,18 @@
   "evolvesTo": [
    936,
    937
+  ],
+  "evolutions": [
+   {
+    "to": 936,
+    "mode": "item",
+    "item": "auspicious-armor"
+   },
+   {
+    "to": 937,
+    "mode": "item",
+    "item": "malicious-armor"
+   }
   ],
   "emotions": [
    "Sigh",
@@ -24957,6 +28596,7 @@
   "mythical": false,
   "evolvesFrom": 935,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -24984,6 +28624,7 @@
   "mythical": false,
   "evolvesFrom": 935,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -25014,6 +28655,13 @@
   "evolvesTo": [
    939
   ],
+  "evolutions": [
+   {
+    "to": 939,
+    "mode": "item",
+    "item": "thunder-stone"
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -25026,6 +28674,7 @@
   "mythical": false,
   "evolvesFrom": 938,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Teary-Eyed",
@@ -25044,6 +28693,13 @@
   "evolvesTo": [
    941
   ],
+  "evolutions": [
+   {
+    "to": 941,
+    "mode": "level",
+    "level": 25
+   }
+  ],
   "emotions": [
    "Normal",
    "Pain",
@@ -25059,6 +28715,7 @@
   "mythical": false,
   "evolvesFrom": 940,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -25088,6 +28745,13 @@
   "evolvesTo": [
    943
   ],
+  "evolutions": [
+   {
+    "to": 943,
+    "mode": "level",
+    "level": 30
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -25100,6 +28764,7 @@
   "mythical": false,
   "evolvesFrom": 942,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Angry"
@@ -25115,6 +28780,13 @@
   "evolvesTo": [
    945
   ],
+  "evolutions": [
+   {
+    "to": 945,
+    "mode": "level",
+    "level": 28
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -25127,6 +28799,7 @@
   "mythical": false,
   "evolvesFrom": 944,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -25141,6 +28814,12 @@
   "evolvesTo": [
    947
   ],
+  "evolutions": [
+   {
+    "to": 947,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Normal^"
@@ -25154,6 +28833,7 @@
   "mythical": false,
   "evolvesFrom": 946,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -25169,6 +28849,13 @@
   "evolvesTo": [
    949
   ],
+  "evolutions": [
+   {
+    "to": 949,
+    "mode": "level",
+    "level": 30
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -25181,6 +28868,7 @@
   "mythical": false,
   "evolvesFrom": 948,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -25193,6 +28881,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -25207,6 +28896,13 @@
   "evolvesTo": [
    952
   ],
+  "evolutions": [
+   {
+    "to": 952,
+    "mode": "item",
+    "item": "fire-stone"
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -25219,6 +28915,7 @@
   "mythical": false,
   "evolvesFrom": 951,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -25234,6 +28931,12 @@
   "evolvesTo": [
    954
   ],
+  "evolutions": [
+   {
+    "to": 954,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -25246,6 +28949,7 @@
   "mythical": false,
   "evolvesFrom": 953,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Special3",
    "Special0",
@@ -25263,6 +28967,13 @@
   "evolvesTo": [
    956
   ],
+  "evolutions": [
+   {
+    "to": 956,
+    "mode": "level",
+    "level": 35
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -25275,6 +28986,7 @@
   "mythical": false,
   "evolvesFrom": 955,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -25304,6 +29016,13 @@
   "evolvesTo": [
    958
   ],
+  "evolutions": [
+   {
+    "to": 958,
+    "mode": "level",
+    "level": 24
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -25332,6 +29051,13 @@
   "evolvesFrom": 957,
   "evolvesTo": [
    959
+  ],
+  "evolutions": [
+   {
+    "to": 959,
+    "mode": "level",
+    "level": 38
+   }
   ],
   "emotions": [
    "Normal",
@@ -25376,6 +29102,7 @@
   "mythical": false,
   "evolvesFrom": 958,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -25421,6 +29148,13 @@
   "evolvesTo": [
    961
   ],
+  "evolutions": [
+   {
+    "to": 961,
+    "mode": "level",
+    "level": 26
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -25433,6 +29167,7 @@
   "mythical": false,
   "evolvesFrom": 960,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -25446,6 +29181,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -25476,6 +29212,13 @@
   "evolvesTo": [
    964
   ],
+  "evolutions": [
+   {
+    "to": 964,
+    "mode": "level",
+    "level": 38
+   }
+  ],
   "emotions": [
    "Normal",
    "Inspired",
@@ -25490,6 +29233,7 @@
   "mythical": false,
   "evolvesFrom": 963,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Inspired",
@@ -25506,6 +29250,13 @@
   "evolvesTo": [
    966
   ],
+  "evolutions": [
+   {
+    "to": 966,
+    "mode": "level",
+    "level": 40
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -25518,6 +29269,7 @@
   "mythical": false,
   "evolvesFrom": 965,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -25545,6 +29297,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -25572,6 +29325,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -25602,6 +29356,13 @@
   "evolvesTo": [
    970
   ],
+  "evolutions": [
+   {
+    "to": 970,
+    "mode": "level",
+    "level": 35
+   }
+  ],
   "emotions": [
    "Normal",
    "Determined",
@@ -25619,6 +29380,7 @@
   "mythical": false,
   "evolvesFrom": 969,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Shouting",
@@ -25650,6 +29412,14 @@
   "evolvesTo": [
    972
   ],
+  "evolutions": [
+   {
+    "to": 972,
+    "mode": "level",
+    "level": 30,
+    "time": "night"
+   }
+  ],
   "emotions": [
    "Normal",
    "Happy",
@@ -25664,6 +29434,7 @@
   "mythical": false,
   "evolvesFrom": 971,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Happy"
@@ -25677,6 +29448,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Joyous",
@@ -25694,6 +29466,13 @@
   "evolvesFrom": null,
   "evolvesTo": [
    975
+  ],
+  "evolutions": [
+   {
+    "to": 975,
+    "mode": "item",
+    "item": "ice-stone"
+   }
   ],
   "emotions": [
    "Normal",
@@ -25722,6 +29501,7 @@
   "mythical": false,
   "evolvesFrom": 974,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -25734,6 +29514,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -25746,6 +29527,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -25759,6 +29541,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Special1",
@@ -25788,6 +29571,7 @@
   "mythical": false,
   "evolvesFrom": 57,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Happy"
@@ -25801,6 +29585,7 @@
   "mythical": false,
   "evolvesFrom": 194,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Joyous"
@@ -25814,6 +29599,7 @@
   "mythical": false,
   "evolvesFrom": 203,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Special0",
    "Normal",
@@ -25843,6 +29629,7 @@
   "mythical": false,
   "evolvesFrom": 206,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -25855,6 +29642,7 @@
   "mythical": false,
   "evolvesFrom": 625,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -25882,6 +29670,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -25894,6 +29683,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Special0"
@@ -25907,6 +29697,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -25920,6 +29711,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sigh",
    "Joyous",
@@ -25963,6 +29755,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -25990,6 +29783,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -26002,6 +29796,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Happy"
@@ -26015,6 +29810,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -26044,6 +29840,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Sad",
    "Determined",
@@ -26061,6 +29858,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -26073,6 +29871,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Happy"
@@ -26086,6 +29885,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Determined",
    "Special0",
@@ -26106,6 +29906,13 @@
   "evolvesTo": [
    997
   ],
+  "evolutions": [
+   {
+    "to": 997,
+    "mode": "level",
+    "level": 35
+   }
+  ],
   "emotions": [
    "Normal",
    "Normal^"
@@ -26121,6 +29928,13 @@
   "evolvesTo": [
    998
   ],
+  "evolutions": [
+   {
+    "to": 998,
+    "mode": "level",
+    "level": 54
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -26133,6 +29947,7 @@
   "mythical": false,
   "evolvesFrom": 997,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -26152,6 +29967,12 @@
   "evolvesTo": [
    1000
   ],
+  "evolutions": [
+   {
+    "to": 1000,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal"
   ]
@@ -26164,6 +29985,7 @@
   "mythical": false,
   "evolvesFrom": 999,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -26207,6 +30029,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -26220,6 +30043,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -26235,6 +30059,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -26248,6 +30073,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -26260,6 +30086,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -26287,6 +30114,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -26317,6 +30145,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -26344,6 +30173,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -26356,6 +30186,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Pain",
@@ -26383,6 +30214,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -26412,6 +30244,12 @@
   "evolvesTo": [
    1019
   ],
+  "evolutions": [
+   {
+    "to": 1019,
+    "mode": "fallback"
+   }
+  ],
   "emotions": [
    "Normal",
    "Sigh",
@@ -26428,6 +30266,13 @@
   "evolvesTo": [
    1013
   ],
+  "evolutions": [
+   {
+    "to": 1013,
+    "mode": "item",
+    "item": "unremarkable-teacup"
+   }
+  ],
   "emotions": [
    "Normal",
    "Normal^"
@@ -26441,6 +30286,7 @@
   "mythical": false,
   "evolvesFrom": 1012,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -26454,6 +30300,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -26467,6 +30314,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -26486,6 +30334,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -26513,6 +30362,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -26556,6 +30406,7 @@
   "mythical": false,
   "evolvesFrom": 884,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -26568,6 +30419,7 @@
   "mythical": false,
   "evolvesFrom": 1011,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^",
@@ -26617,6 +30469,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -26629,6 +30482,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Normal^"
@@ -26642,6 +30496,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal"
   ]
@@ -26654,6 +30509,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Sigh",
@@ -26683,6 +30539,7 @@
   "mythical": false,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Joyous",
@@ -26701,6 +30558,7 @@
   "mythical": true,
   "evolvesFrom": null,
   "evolvesTo": [],
+  "evolutions": [],
   "emotions": [
    "Normal",
    "Special1"

@@ -75,16 +75,20 @@ one writer:
 |---|---|---|
 | `pokeagents.collection` | engine | entries, now with progress |
 | `pokeagents.party` | Pokédex | `{ members: string[] }`, up to 6 entry ids |
-| `pokeagents.drops` | engine | list `{ id, item, at }` of dropped items |
+| `pokeagents.drops` | engine | list `{ id, item, at, usedBy?, resolvedAt? }` of dropped items |
 | `pokeagents.uses` | Pokédex | list `{ dropId, entryId, at }` of item-use requests |
 
-- **The bag** is the drops whose id does not appear in `uses`.
+- **The bag** is the drops without `usedBy`.
 - **Using an item** does not touch the collection directly. The Pokédex
-  records the request, and the engine applies the evolution on its next tick
+  appends a request, and the engine applies the evolution on its next tick
   (within 2 s).
-- **A request that is no longer valid is dropped.** This covers a Pokémon
-  that already evolved or a drop that was already consumed. The engine
-  records the rejection in its own internal set so it does not retry.
+- **The engine only processes requests newer than the drop's
+  `resolvedAt`.** After processing a request it writes `resolvedAt` on the
+  drop. It also writes `usedBy` when the request is valid.
+- **An invalid request leaves the item in the bag.** That covers a Pokémon
+  that left the party, already evolved, or is outside the required time.
+- **While a request is pending**, which means it is newer than `resolvedAt`,
+  the Pokédex shows the item as "Using…".
 
 ### Collection entry
 

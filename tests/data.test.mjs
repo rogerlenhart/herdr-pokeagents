@@ -36,3 +36,31 @@ test("locations.json has more than 1000 entries and includes Mesagoza in paldea"
   assert.ok(locations.length > 1000);
   assert.ok(locations.some(l => l.name === "Mesagoza" && l.region === "paldea"));
 });
+
+const ruleOf = (dex, to) => load("species.json")[dex - 1].evolutions.find(r => r.to === to);
+
+test("every species has one evolution rule per evolvesTo target, in order", () => {
+  for (const s of load("species.json")) assert.deepEqual(s.evolutions.map(r => r.to), s.evolvesTo, s.name);
+});
+
+test("eevee evolves to vaporeon by water stone, espeon by day friendship, umbreon by night friendship", () => {
+  assert.deepEqual(ruleOf(133, 134), { to: 134, mode: "item", item: "water-stone" });
+  assert.deepEqual(ruleOf(133, 196), { to: 196, mode: "friendship", time: "day" });
+  assert.deepEqual(ruleOf(133, 197), { to: 197, mode: "friendship", time: "night" });
+});
+
+test("golbat evolves to crobat by friendship", () => {
+  assert.deepEqual(ruleOf(42, 169), { to: 169, mode: "friendship" });
+});
+
+test("machoke evolves to machamp by fallback", () => {
+  assert.deepEqual(ruleOf(67, 68), { to: 68, mode: "fallback" });
+});
+
+test("rockruff evolves to lycanroc at level 25 with no time", () => {
+  assert.deepEqual(ruleOf(744, 745), { to: 745, mode: "level", level: 25 });
+});
+
+test("no rule uses linking-cord", () => {
+  for (const s of load("species.json")) assert.ok(!s.evolutions.some(r => r.item === "linking-cord"), s.name);
+});

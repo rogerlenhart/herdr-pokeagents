@@ -1,5 +1,6 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
+import { evolutionRule } from "../mods/pokeagents-side/lib/modes.js";
 
 const root = new URL("../", import.meta.url);
 const cacheDir = new URL(".cache/", root);
@@ -40,16 +41,16 @@ async function mapLimited(items, limit, fn) {
 const idFromUrl = url => Number(url.match(/\/(\d+)\/?$/)[1]);
 const english = names => names.find(n => n.language.name === "en")?.name;
 
-function nextStages(chain, dex) {
+function nextLinks(chain, dex) {
   const walk = link => {
-    if (idFromUrl(link.species.url) === dex) return link.evolves_to.map(e => idFromUrl(e.species.url));
+    if (idFromUrl(link.species.url) === dex) return link.evolves_to;
     for (const e of link.evolves_to) {
       const found = walk(e);
       if (found) return found;
     }
     return null;
   };
-  return (walk(chain.chain) ?? []).filter(id => id <= SPECIES_COUNT);
+  return (walk(chain.chain) ?? []).filter(l => idFromUrl(l.species.url) <= SPECIES_COUNT);
 }
 
 async function main() {
@@ -60,16 +61,20 @@ async function main() {
   const raw = await mapLimited(ids, 4, id => getJson(`${API}pokemon-species/${id}/`));
   const chainUrls = [...new Set(raw.map(s => s.evolution_chain.url))];
   const chains = new Map(await mapLimited(chainUrls, 4, async url => [url, await getJson(url)]));
-  const species = raw.map(s => ({
-    dex: s.id,
-    name: english(s.names) ?? s.name,
-    captureRate: s.capture_rate,
-    legendary: s.is_legendary,
-    mythical: s.is_mythical,
-    evolvesFrom: s.evolves_from_species ? idFromUrl(s.evolves_from_species.url) : null,
-    evolvesTo: nextStages(chains.get(s.evolution_chain.url), s.id),
-    emotions: Object.keys(tracker[String(s.id).padStart(4, "0")]?.portrait_files ?? {}),
-  }));
+  const species = raw.map(s => {
+    const links = nextLinks(chains.get(s.evolution_chain.url), s.id);
+    return {
+      dex: s.id,
+      name: english(s.names) ?? s.name,
+      captureRate: s.capture_rate,
+      legendary: s.is_legendary,
+      mythical: s.is_mythical,
+      evolvesFrom: s.evolves_from_species ? idFromUrl(s.evolves_from_species.url) : null,
+      evolvesTo: links.map(l => idFromUrl(l.species.url)),
+      evolutions: links.map(l => evolutionRule(idFromUrl(l.species.url), l.evolution_details)),
+      emotions: Object.keys(tracker[String(s.id).padStart(4, "0")]?.portrait_files ?? {}),
+    };
+  });
   const list = await getJson(`${API}location?limit=2000`);
   const details = await mapLimited(list.results, 4, l => getJson(l.url));
   const locations = details
