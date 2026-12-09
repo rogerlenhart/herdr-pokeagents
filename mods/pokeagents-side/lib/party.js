@@ -102,3 +102,9 @@ export function partyMood(observed, now) {
   }
   return { status: "idle", since: oldest(list.filter(o => o.status === "idle")) };
 }
+
+export function placeInParty(party, index, id) {
+  if (party.includes(id)) return party;
+  if (index < party.length) return party.map((x, i) => (i === index ? id : x));
+  return party.length < PARTY_MAX ? [...party, id] : party;
+}

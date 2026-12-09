@@ -3,7 +3,7 @@ import { h_flex, v_flex } from "gpui-base";
 import { appHome, checking, closeOverlay, props, readTextFile, setShared, shared, theme } from "herdr";
 import { assets, ensurePortrait } from "./assets.js";
 import { GENERATIONS, dexSummary, generationOf } from "./lib/dex.js";
-import { PARTY_MAX, entryIds, itemName, levelFor, nextHint, readParty, xpForLevel, xpOf } from "./lib/party.js";
+import { PARTY_MAX, entryIds, itemName, levelFor, nextHint, placeInParty, readParty, xpForLevel, xpOf } from "./lib/party.js";
 import { bagOf, itemRules, itemTargets, readList } from "./lib/bag.js";
 
 const pad = n => String(n).padStart(2, "0");
@@ -57,7 +57,9 @@ export default class Dex extends View {
   init(_props, cx) {
     this.byDex = new Map();
     this.ready = new Set();
-    this.tab = null;
+    const opened = props() ?? {};
+    this.tab = typeof opened.tab === "string" ? opened.tab : null;
+    this.picking = Number.isInteger(opened.pick) ? opened.pick : null;
     this.seenVersion = assets.version;
     this.handle = cx.focus_handle();
     this.handle.focus();
@@ -146,20 +148,50 @@ export default class Dex extends View {
     return button(t, `dex-add-${i}`, "Add to party", () => writeParty([...party, id]));
   }
 
+  pick(i) {
+    return (_e, cx) => {
+      this.picking = this.picking === i ? null : i;
+      cx.notify();
+    };
+  }
+
   slot(t, entry, id, party, i) {
-    if (!entry) return h_flex().id(`dex-slot-${i}`).w(288).h(64).p(8).rounded(9).border(1).border_dashed().border_color(t.border)
-      .items_center().justify_center().text_color(t.dim).child("Empty slot");
+    const active = this.picking === i;
+    if (!entry) return h_flex().id(`dex-slot-${i}`).w(288).h(64).p(8).rounded(9).border(1).border_dashed()
+      .border_color(active ? t.working : t.border).cursor_pointer().hover(s => s.bg(t.hover))
+      .items_center().justify_center().text_color(active ? t.foreground : t.dim).on_click(this.pick(i)).child("Choose a Pokémon");
     const pic = this.face(entry.dex);
     const hint = nextHint(entry, this.byDex);
     return h_flex().id(`dex-slot-${i}`).w(288).h(64).p(8).gap(10).rounded(9).bg(t.background).items_center()
+      .border(1).border_color(active ? t.working : t.background)
+      .child(h_flex().id(`dex-slot-pick-${i}`).flex_1().min_w(0).gap(10).items_center().cursor_pointer()
+        .tooltip("Swap with another Pokémon").on_click(this.pick(i))
       .child(div().size(48).flex_none().rounded(6).bg(t.hover).when(Boolean(pic), el => el.child(image(pic).size(48))))
       .child(v_flex().flex_1().min_w(0).gap(3)
         .child(h_flex().gap(6).items_center()
           .child(div().font_semibold().text_color(t.foreground).truncate().child(this.byDex.get(entry.dex)?.name ?? dex3(entry.dex)))
           .child(div().text_size(10.5).text_color(t.muted).child(`Lv ${levelFor(xpOf(entry, this.byDex))}`)))
         .child(xpBar(t, entry, this.byDex, 120))
-        .when(Boolean(hint), el => el.child(div().text_size(10.5).text_color(t.dim).truncate().child(hint))))
-      .child(button(t, `dex-remove-${i}`, "Remove", () => writeParty(party.filter(x => x !== id))));
+        .when(Boolean(hint), el => el.child(div().text_size(10.5).text_color(t.dim).truncate().child(hint)))))
+      .child(button(t, `dex-remove-${i}`, "Remove", () => {
+        this.picking = null;
+        writeParty(party.filter(x => x !== id));
+      }));
+  }
+
+  picker(t, entries, ids, party) {
+    const index = Math.min(this.picking, party.length);
+    const available = entries.map((e, i) => ({ e, i, id: ids[i] })).filter(x => !party.includes(x.id)).reverse();
+    const head = h_flex().items_center().justify_between()
+      .child(div().text_color(t.muted).child(index < party.length ? `Swap ${this.byDex.get(entries[ids.indexOf(party[index])]?.dex)?.name ?? "this Pokémon"} with` : "Choose a Pokémon for this slot"))
+      .child(button(t, "dex-pick-cancel", "Cancel", () => { this.picking = null; }));
+    if (available.length === 0) return v_flex().gap(8).child(head).child(div().text_color(t.dim).child("No other Pokémon caught yet."));
+    return v_flex().gap(8).child(head)
+      .child(h_flex().flex_wrap().gap(8).children(available.map(({ e, i, id }) =>
+        this.card(t, e, `pick-${i}`, button(t, `dex-pick-${i}`, "Choose", () => {
+          writeParty(placeInParty(party, index, id));
+          this.picking = null;
+        })))));
   }
 
   partyTab(t, entries, ids, party) {
@@ -168,9 +200,11 @@ export default class Dex extends View {
       return this.slot(t, id ? entries[ids.indexOf(id)] : null, id, party, i);
     });
     return v_flex().gap(10).flex_1().min_h(0)
-      .when(party.length === 0, el => el.child(div().text_color(t.muted).child("Add Pokémon from History to build your party.")))
+      .when(party.length === 0 && this.picking === null, el => el.child(div().text_color(t.muted).child("Click a slot to choose a Pokémon.")))
       .child(div().id("dex-party").flex_1().min_h(0).overflow_y_scrollbar()
-        .child(h_flex().flex_wrap().gap(8).children(slots)));
+        .child(v_flex().gap(14)
+          .child(h_flex().flex_wrap().gap(8).children(slots))
+          .when(this.picking !== null, el => el.child(this.picker(t, entries, ids, party)))));
   }
 
   bagRow(t, group, members, now) {

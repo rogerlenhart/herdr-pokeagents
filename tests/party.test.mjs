@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { load, MIN } from "./helpers.mjs";
 import {
-  PARTY_MAX, levelFor, xpForLevel, floorLevel, xpOf, entryIds, readParty, timeOfDay, dayKey, itemName, nextHint, partyMood,
+  PARTY_MAX, levelFor, xpForLevel, floorLevel, xpOf, entryIds, readParty, timeOfDay, dayKey, itemName, nextHint, partyMood, placeInParty,
 } from "../mods/pokeagents-side/lib/party.js";
 
 const byDex = new Map(load("species.json").map(s => [s.dex, s]));
@@ -101,4 +101,20 @@ test("no agents reads as idle for 30 minutes", () => {
 
 test("since may be missing", () => {
   assert.deepEqual(partyMood([{ status: "working", since: null }], 1000), { status: "working", since: null });
+});
+
+test("placing into an empty slot appends", () => {
+  assert.deepEqual(placeInParty(["a", "b"], 4, "c"), ["a", "b", "c"]);
+});
+
+test("placing into a filled slot replaces it", () => {
+  assert.deepEqual(placeInParty(["a", "b", "c"], 1, "d"), ["a", "d", "c"]);
+});
+
+test("placing someone already in the party moves nothing twice", () => {
+  assert.deepEqual(placeInParty(["a", "b"], 0, "b"), ["a", "b"]);
+});
+
+test("placing into a full party appends nothing", () => {
+  assert.deepEqual(placeInParty(["a", "b", "c", "d", "e", "f"], 6, "g"), ["a", "b", "c", "d", "e", "f"]);
 });
