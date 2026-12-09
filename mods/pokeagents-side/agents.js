@@ -73,7 +73,7 @@ function evolutionBar(t, progress, address) {
   const percent = Math.floor(progress.fraction * 100);
   return h_flex().id(`evolution-${address}`).gap(6).items_center().tooltip(`Evolves in ${minutes} min of work`)
     .child(div().h(3).flex_1().max_w(140).rounded_full().bg(t.hover)
-      .child(div().h_full().w(`${percent}%`).rounded_full().bg(t.working)))
+      .child(div().h_full().w(`${percent}%`).rounded_full().bg("#60a5fa")))
     .child(div().text_size(10).text_color(t.dim).child(`${percent}%`));
 }
 

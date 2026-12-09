@@ -45,7 +45,7 @@ function xpBar(t, entry, byDex, width) {
   const level = levelFor(xp);
   const fraction = level >= 100 ? 1 : (xp - xpForLevel(level)) / (xpForLevel(level + 1) - xpForLevel(level));
   return div().h(3).w(width).rounded_full().bg(t.hover)
-    .child(div().h_full().w(`${Math.floor(fraction * 100)}%`).rounded_full().bg(t.working));
+    .child(div().h_full().w(`${Math.floor(fraction * 100)}%`).rounded_full().bg("#60a5fa"));
 }
 
 function liveSessions() {

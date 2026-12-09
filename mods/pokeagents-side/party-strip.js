@@ -19,7 +19,7 @@ function tooltip(m) {
 function bar(t, fraction, level) {
   return h_flex().gap(4).items_center()
     .child(div().h(3).w(SIZE - 20).rounded_full().bg(t.hover)
-      .child(div().h_full().w(`${Math.floor(fraction * 100)}%`).rounded_full().bg(t.working)))
+      .child(div().h_full().w(`${Math.floor(fraction * 100)}%`).rounded_full().bg("#60a5fa")))
     .child(div().w(14).text_size(10).text_color(t.dim).child(level === null ? "" : String(level)));
 }
 
@@ -30,7 +30,7 @@ function member(t, m, index) {
     .when(Boolean(m.path), el => el.child(image(m.path).size(SIZE - RING * 2).rounded(8)))
     .when(!m.path, el => el.bg(t.hover));
   const badge = h_flex().absolute().top(-4).right(-4).size(16).items_center().justify_center().rounded_full()
-    .bg(t.working).border(1.5).border_color(t.background)
+    .bg("#60a5fa").border(1.5).border_color(t.background)
     .child(svg("mods/pokeagents-side/xp.svg").size(10).text_color(t.background));
   const framed = div().relative().size(SIZE).flex_none().child(face).when(m.gaining, el => el.child(badge));
   return v_flex().id(`party-${m.id}`).gap(3).items_center().cursor_pointer().tooltip(tooltip(m))
