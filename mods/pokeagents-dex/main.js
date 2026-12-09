@@ -7,6 +7,7 @@ import { PARTY_MAX, entryIds, itemName, levelFor, nextHint, placeInParty, readPa
 import { DEVICE } from "./lib/device.js";
 import { bagOf, itemRules, itemTargets, readList } from "./lib/bag.js";
 
+const CARD_W = 244;
 const pad = n => String(n).padStart(2, "0");
 const dex3 = dex => `#${String(dex).padStart(3, "0")}`;
 const portrait = dex => `data/pokeagents/portraits/${String(dex).padStart(4, "0")}/Normal.png`;
@@ -70,6 +71,7 @@ export default class Dex extends View {
     const opened = props() ?? {};
     this.tab = typeof opened.tab === "string" ? opened.tab : null;
     this.picking = Number.isInteger(opened.pick) ? opened.pick : null;
+    this.selected = null;
     this.seenVersion = assets.version;
     this.handle = cx.focus_handle();
     this.handle.focus();
@@ -136,8 +138,11 @@ export default class Dex extends View {
     const tip = !known ? dex3(dex)
       : info.caught ? `${species?.name} · caught ${info.caught}× · ${worked(info.workedMs)}`
       : `${species?.name} · seen`;
+    const chosen = this.selected?.kind === "species" && this.selected.dex === dex;
     return v_flex().id(`dex-${dex}`).w(66).h(82).p(4).gap(2).rounded(8).items_center()
       .bg(info?.caught ? t.background : t.popover).tooltip(tip)
+      .border(1).border_color(chosen ? KEY : "#00000000")
+      .when(known, el => el.cursor_pointer().on_click(this.select({ kind: "species", dex })))
       .child(h_flex().w_full().justify_between()
         .child(div().text_size(9.5).text_color(t.dim).child(dex3(dex)))
         .when(info?.caught > 1, el => el.child(div().text_size(9.5).text_color(t.muted).child(`×${info.caught}`))))
@@ -159,9 +164,20 @@ export default class Dex extends View {
         .child(h_flex().flex_wrap().gap(6).children(cells)));
   }
 
-  card(t, e, i, action = null) {
+  select(selection) {
+    return (_e, cx) => {
+      this.selected = selection;
+      cx.notify();
+    };
+  }
+
+  card(t, e, i, action = null, id = null) {
     const pic = this.face(e.dex);
-    return h_flex().id(`dex-card-${i}`).w(288).h(64).p(8).gap(10).rounded(9).bg(t.background).items_center()
+    const chosen = id !== null && this.selected?.kind === "entry" && this.selected.id === id;
+    return h_flex().id(`dex-card-${i}`).w(CARD_W).h(64).p(8).gap(10).rounded(9).bg(t.background).items_center()
+      .border(1).border_color(chosen ? KEY : t.background)
+      .child(h_flex().id(`dex-card-pick-${i}`).flex_1().min_w(0).gap(10).items_center()
+        .when(id !== null, el => el.cursor_pointer().on_click(this.select({ kind: "entry", id })))
       .child(div().size(48).flex_none().rounded(6).bg(t.hover).when(Boolean(pic), el => el.child(image(pic).size(48))))
       .child(v_flex().flex_1().min_w(0).gap(1)
         .child(h_flex().gap(6).items_center()
@@ -169,7 +185,7 @@ export default class Dex extends View {
           .child(div().text_size(10.5).text_color(t.muted).child(`Lv ${levelFor(xpOf(e, this.byDex))}`))
           .child(div().text_size(10.5).text_color(t.dim).child(`stage ${e.stage}`)))
         .child(div().text_size(11).text_color(t.muted).truncate().child(e.location?.name ?? ""))
-        .child(div().text_size(10.5).text_color(t.dim).truncate().child(`${worked(e.workedMs)} · ${when(e.caughtAt)} → ${e.endedAt == null ? "working" : when(e.endedAt)}`)))
+        .child(div().text_size(10.5).text_color(t.dim).truncate().child(`${worked(e.workedMs)} · ${when(e.caughtAt)} → ${e.endedAt == null ? "working" : when(e.endedAt)}`))))
       .when(Boolean(action), el => el.child(action));
   }
 
@@ -188,26 +204,29 @@ export default class Dex extends View {
 
   slot(t, entry, id, party, i) {
     const active = this.picking === i;
-    if (!entry) return h_flex().id(`dex-slot-${i}`).w(288).h(64).p(8).rounded(9).border(1).border_dashed()
+    if (!entry) return h_flex().id(`dex-slot-${i}`).w(CARD_W).h(64).p(8).rounded(9).border(1).border_dashed()
       .border_color(active ? t.working : t.border).cursor_pointer().hover(s => s.bg(t.hover))
       .items_center().justify_center().text_color(active ? t.foreground : t.dim).on_click(this.pick(i)).child("Choose a Pokémon");
     const pic = this.face(entry.dex);
     const hint = nextHint(entry, this.byDex);
-    return h_flex().id(`dex-slot-${i}`).w(288).h(64).p(8).gap(10).rounded(9).bg(t.background).items_center()
-      .border(1).border_color(active ? t.working : t.background)
+    const chosen = this.selected?.kind === "entry" && this.selected.id === id;
+    return h_flex().id(`dex-slot-${i}`).w(CARD_W).h(64).p(8).gap(10).rounded(9).bg(t.background).items_center()
+      .border(1).border_color(active ? t.working : chosen ? KEY : t.background)
       .child(h_flex().id(`dex-slot-pick-${i}`).flex_1().min_w(0).gap(10).items_center().cursor_pointer()
-        .tooltip("Swap with another Pokémon").on_click(this.pick(i))
+        .on_click(this.select({ kind: "entry", id }))
       .child(div().size(48).flex_none().rounded(6).bg(t.hover).when(Boolean(pic), el => el.child(image(pic).size(48))))
       .child(v_flex().flex_1().min_w(0).gap(3)
         .child(h_flex().gap(6).items_center()
           .child(div().font_semibold().text_color(t.foreground).truncate().child(this.byDex.get(entry.dex)?.name ?? dex3(entry.dex)))
           .child(div().text_size(10.5).text_color(t.muted).child(`Lv ${levelFor(xpOf(entry, this.byDex))}`)))
-        .child(xpBar(t, entry, this.byDex, 120))
+        .child(xpBar(t, entry, this.byDex, 90))
         .when(Boolean(hint), el => el.child(div().text_size(10.5).text_color(t.dim).truncate().child(hint)))))
-      .child(button(t, `dex-remove-${i}`, "Remove", () => {
-        this.picking = null;
-        writeParty(party.filter(x => x !== id));
-      }));
+      .child(v_flex().gap(4)
+        .child(button(t, `dex-swap-${i}`, "Swap", () => { this.picking = this.picking === i ? null : i; }))
+        .child(button(t, `dex-remove-${i}`, "Remove", () => {
+          this.picking = null;
+          writeParty(party.filter(x => x !== id));
+        })));
   }
 
   picker(t, entries, ids, party) {
@@ -222,7 +241,7 @@ export default class Dex extends View {
         this.card(t, e, `pick-${i}`, button(t, `dex-pick-${i}`, "Choose", () => {
           writeParty(placeInParty(party, index, id));
           this.picking = null;
-        })))));
+        }), id))));
   }
 
   partyTab(t, entries, ids, party) {
@@ -266,7 +285,7 @@ export default class Dex extends View {
 
   history(t, entries, ids, party) {
     if (entries.length === 0) return div().flex_1().text_color(t.muted).child("No sessions collected yet. Pokémon land here once their agent has 5 minutes of work.");
-    const cards = entries.map((e, i) => this.card(t, e, i, this.partyAction(t, ids[i], party, i))).reverse();
+    const cards = entries.map((e, i) => this.card(t, e, i, this.partyAction(t, ids[i], party, i), ids[i])).reverse();
     return div().id("dex-history").flex_1().min_h(0).overflow_y_scrollbar()
       .child(h_flex().flex_wrap().gap(8).children(cards));
   }
@@ -280,29 +299,132 @@ export default class Dex extends View {
     return this.grid(t, summary);
   }
 
+  defaultSelection(entries, ids, party) {
+    if (party.length) return { kind: "entry", id: party[0] };
+    if (entries.length) return { kind: "entry", id: ids.at(-1) };
+    return null;
+  }
+
+  chain(t, dex) {
+    const line = [];
+    for (let d = dex; d; d = this.byDex.get(d)?.evolvesFrom ?? null) line.unshift(d);
+    const next = this.byDex.get(dex)?.evolvesTo ?? [];
+    const mini = d => {
+      const pic = this.face(d);
+      return div().id(`dex-chain-${d}`).size(34).flex_none().rounded(6).bg(t.hover).cursor_pointer()
+        .border(1).border_color(d === dex ? KEY : "#00000000")
+        .tooltip(this.byDex.get(d)?.name ?? dex3(d)).on_click(this.select({ kind: "species", dex: d }))
+        .when(Boolean(pic), el => el.child(image(pic).size(32)));
+    };
+    const arrow = () => div().text_color(t.dim).text_size(11).child("›");
+    const items = [];
+    line.forEach((d, i) => {
+      if (i) items.push(arrow());
+      items.push(mini(d));
+    });
+    if (next.length) {
+      items.push(arrow());
+      next.forEach(d => items.push(mini(d)));
+    }
+    return h_flex().gap(4).items_center().flex_wrap().children(items);
+  }
+
+  detail(t, entries, ids, party, summary) {
+    const sel = this.selected;
+    const entry = sel?.kind === "entry" ? entries[ids.indexOf(sel.id)] : null;
+    const dex = entry?.dex ?? (sel?.kind === "species" ? sel.dex : null);
+    if (!dex) return v_flex().flex_1().items_center().justify_center().text_color(t.dim).child("Select a Pokémon");
+    const species = this.byDex.get(dex);
+    const info = summary.get(dex);
+    const pic = this.face(dex);
+    const line = (label, value) => h_flex().gap(8).text_size(11.5)
+      .child(div().w(70).flex_none().text_color(t.dim).child(label))
+      .child(div().flex_1().min_w(0).truncate().text_color(t.foreground).child(value));
+    const rows = [];
+    if (entry) {
+      const level = levelFor(xpOf(entry, this.byDex));
+      const hint = nextHint(entry, this.byDex);
+      rows.push(line("Level", `Lv ${level}`));
+      rows.push(h_flex().gap(8).child(div().w(70).flex_none()).child(xpBar(t, entry, this.byDex, 160)));
+      if (hint) rows.push(line("Next", hint));
+      rows.push(line("Caught at", entry.location?.name ?? "Unknown"));
+      rows.push(line("Session", `${when(entry.caughtAt)} → ${entry.endedAt == null ? "working" : when(entry.endedAt)}`));
+      rows.push(line("Worked", worked(entry.workedMs)));
+      if (entry.partyDays) rows.push(line("Friendship", `${entry.partyDays} ${entry.partyDays === 1 ? "day" : "days"} in the party`));
+    } else {
+      rows.push(line("Status", info?.caught ? `Caught ${info.caught}×` : info ? "Seen" : "Unknown"));
+      if (info?.caught) rows.push(line("Worked", worked(info.workedMs)));
+    }
+    const action = entry ? this.partyAction(t, sel.id, party, "detail") : null;
+    return v_flex().flex_1().min_h(0).gap(10)
+      .child(h_flex().justify_center().child(div().size(150).rounded(10).bg(t.hover)
+        .when(Boolean(pic), el => el.child(image(pic).size(150)))))
+      .child(h_flex().items_center().justify_between()
+        .child(v_flex()
+          .child(div().text_size(10.5).text_color(t.dim).child(dex3(dex)))
+          .child(div().text_size(17).font_semibold().text_color(t.foreground).child(species?.name ?? "???")))
+        .when(Boolean(action), el => el.child(action)))
+      .child(v_flex().gap(5).children(rows))
+      .child(div().id("dex-detail-chain").mt(4).child(this.chain(t, dex)));
+  }
+
+  title(summary) {
+    if (this.tab === "Party") return "Party";
+    if (this.tab === "Bag") return "Bag";
+    if (this.tab === "History") return "History";
+    const g = GENERATIONS.find(x => x.name === this.tab);
+    let caught = 0;
+    for (let d = g.from; d <= g.to; d++) if (summary.get(d)?.caught) caught++;
+    return `Generation ${g.name} · ${caught} / ${g.to - g.from + 1}`;
+  }
+
+  controls(caught, seen) {
+    const dpad = div().relative().size(40).flex_none()
+      .child(div().absolute().top(13).left(0).w(40).h(14).rounded(3).bg("#0d2b22"))
+      .child(div().absolute().top(0).left(13).w(14).h(40).rounded(3).bg("#0d2b22"));
+    return h_flex().h(48).items_center().justify_between().px(4)
+      .child(div().size(26).flex_none().rounded_full().bg("#0d2b22").border(2).border_color("#00000055"))
+      .child(v_flex().gap(6).items_center()
+        .child(h_flex().gap(8).child(div().w(28).h(4).rounded_full().bg("#ff6b6b")).child(div().w(28).h(4).rounded_full().bg(KEY)))
+        .child(div().px(10).py(4).rounded(4).bg("#5cc56b").border(2).border_color("#00000055")
+          .text_size(11).font_semibold().text_color("#0d2b22").child(`${caught} / 1025 · ${seen} seen`)))
+      .child(dpad);
+  }
+
   render() {
     const t = theme();
     const entries = collection();
     const sessions = liveSessions();
     const summary = dexSummary(this.byDex, entries, sessions);
-    this.tab ??= this.defaultTab(entries, sessions, readParty(shared("pokeagents.party"), entries));
+    const ids = entryIds(entries);
+    const party = readParty(shared("pokeagents.party"), entries);
+    this.tab ??= this.defaultTab(entries, sessions, party);
+    if (this.selected?.kind === "entry" && !ids.includes(this.selected.id)) this.selected = null;
+    this.selected ??= this.defaultSelection(entries, ids, party);
     const caught = [...summary.values()].filter(x => x.caught).length;
     const close = () => closeOverlay(props()?.overlay);
-    return v_flex().id("dex").track_focus(this.handle).size_full().min_h(0).p(16).gap(12).bg(SHELL).text_size(12)
-      .border(3).border_color(SHELL_DARK)
-      .on_key_down(e => { if (e.key === "escape") close(); })
-      .child(h_flex().h(44).items_center().justify_between()
-        .child(h_flex().gap(12).items_center()
-          .child(lens())
-          .child(h_flex().gap(6).items_start().h(40).pt(2)
-            .children(DEVICE.lights.map(color => dot(10, color))))
-          .child(v_flex().gap(1)
-            .child(div().text_size(16).font_semibold().text_color("#ffffff").child("Pokédex"))
-            .child(div().text_size(11).text_color(SHELL_TEXT).child(`${caught} / 1025 caught · ${summary.size} seen`))))
+    const left = v_flex().w(390).h_full().flex_none().min_h(0).gap(12)
+      .child(h_flex().h(44).gap(12).items_center()
+        .child(lens())
+        .child(h_flex().gap(6).items_start().h(40).pt(2).children(DEVICE.lights.map(color => dot(10, color))))
+        .child(div().text_size(16).font_semibold().text_color("#ffffff").child("Pokédex")))
+      .child(this.screen(t, this.detail(t, entries, ids, party, summary)))
+      .child(this.controls(caught, summary.size));
+    const hinge = div().w(16).h_full().flex_none().rounded(8).bg(SHELL_DARK).border(1).border_color("#00000055")
+      .child(div().ml(4).w(3).h_full().bg("#ff4d63"));
+    const right = v_flex().flex_1().h_full().min_w(0).min_h(0).gap(12)
+      .child(h_flex().h(44).gap(10).items_center()
+        .child(div().flex_1().min_w(0).h(34).px(12).rounded(5).bg("#1b1b1b").border(2).border_color("#00000088")
+          .flex().items_center().text_color("#7ee0ff").font_semibold().truncate().child(this.title(summary)))
         .child(div().id("dex-esc").px(8).py(3).rounded(5).text_size(11).text_color("#ffffff").bg(SHELL_DARK).cursor_pointer()
           .hover(s => s.bg("#7a0517")).on_click(close).child("Esc")))
-      .child(this.screen(t, this.body(t, entries, summary)))
+      .child(v_flex().flex_1().min_h(0).p(10).rounded(8).bg(t.popover).border(2).border_color("#00000088")
+        .child(this.body(t, entries, summary)))
       .child(this.tabs())
       .child(div().text_size(10).text_color(SHELL_TEXT).child("Portraits: PMDCollab SpriteCollab (CC BY-NC 4.0) · Data and cries: PokeAPI"));
+    return h_flex().id("dex").track_focus(this.handle).size_full().min_h(0).items_start().p(16).gap(12).bg(SHELL).text_size(12)
+      .border(3).border_color(SHELL_DARK)
+      .on_key_down(e => { if (e.key === "escape") close(); })
+      .child(left).child(hinge).child(right);
   }
 }

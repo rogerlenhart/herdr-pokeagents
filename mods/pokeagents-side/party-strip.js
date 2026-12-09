@@ -8,7 +8,7 @@ import { DEVICE } from "./lib/device.js";
 const SIZE = 48;
 const RING = 2;
 
-const openSlot = index => openOverlay({ mod: "pokeagents-dex", kind: "dialog", width: 700, height: 0.8, props: { tab: "Party", pick: index } });
+const openSlot = index => openOverlay({ mod: "pokeagents-dex", kind: "dialog", width: 1000, height: 0.8, props: { tab: "Party", pick: index } });
 
 function tooltip(m) {
   const xp = m.gaining ? " · gaining XP" : "";
