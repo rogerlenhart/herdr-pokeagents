@@ -1,7 +1,7 @@
 import { View, div, image } from "gpui-kit";
 import { h_flex, v_flex } from "gpui-base";
 import { appHome, checking, closeOverlay, props, readTextFile, setShared, shared, theme } from "herdr";
-import { assets, ensurePortrait, portraitPath } from "./assets.js";
+import { artworkPath, assets, ensurePortrait, portraitPath } from "./assets.js";
 import { GENERATIONS, dexSummary, generationOf } from "./lib/dex.js";
 import { PARTY_MAX, entryIds, itemName, levelFor, nextHint, placeInParty, readParty, xpForLevel, xpOf } from "./lib/party.js";
 import { DEVICE } from "./lib/device.js";
@@ -336,7 +336,7 @@ export default class Dex extends View {
     if (!dex) return v_flex().flex_1().items_center().justify_center().text_color(t.dim).child("Select a Pokémon");
     const species = this.byDex.get(dex);
     const info = summary.get(dex);
-    const pic = this.face(dex);
+    const pic = checking() ? null : artworkPath(dex) ?? this.face(dex);
     const line = (label, value) => h_flex().gap(8).text_size(11.5)
       .child(div().w(70).flex_none().text_color(t.dim).child(label))
       .child(div().flex_1().min_w(0).truncate().text_color(t.foreground).child(value));
@@ -357,8 +357,8 @@ export default class Dex extends View {
     }
     const action = entry ? this.partyAction(t, sel.id, party, "detail") : null;
     return v_flex().flex_1().min_h(0).gap(10)
-      .child(h_flex().justify_center().child(div().size(150).rounded(10).bg(t.hover)
-        .when(Boolean(pic), el => el.child(image(pic).size(150)))))
+      .child(h_flex().justify_center().child(div().size(230)
+        .when(Boolean(pic), el => el.child(image(pic).size(230)))))
       .child(h_flex().items_center().justify_between()
         .child(v_flex()
           .child(div().text_size(10.5).text_color(t.dim).child(dex3(dex)))

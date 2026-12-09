@@ -58,3 +58,12 @@ export function prefetch(dex, emotions) {
   ensure(`credits:${dex}`, `${DIR}/portraits/${dex4(dex)}/credits.txt`, FETCH, `${PORTRAITS}/${dex4(dex)}/credits.txt`);
   ensureCry(dex);
 }
+
+const ARTWORK = `${RAW}/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork`;
+const artworkRel = dex => `${DIR}/artwork/${dex}.png`;
+
+export function artworkPath(dex) {
+  if (ready.has(`artwork:${dex}`)) return artworkRel(dex);
+  ensure(`artwork:${dex}`, artworkRel(dex), FETCH, `${ARTWORK}/${dex}.png`);
+  return null;
+}
