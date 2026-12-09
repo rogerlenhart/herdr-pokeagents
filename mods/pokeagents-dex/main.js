@@ -1,7 +1,7 @@
 import { View, div, image } from "gpui-kit";
 import { h_flex, v_flex } from "gpui-base";
 import { appHome, checking, closeOverlay, props, readTextFile, setShared, shared, theme } from "herdr";
-import { assets, ensurePortrait } from "./assets.js";
+import { assets, ensurePortrait, portraitPath } from "./assets.js";
 import { GENERATIONS, dexSummary, generationOf } from "./lib/dex.js";
 import { PARTY_MAX, entryIds, itemName, levelFor, nextHint, placeInParty, readParty, xpForLevel, xpOf } from "./lib/party.js";
 import { bagOf, itemRules, itemTargets, readList } from "./lib/bag.js";
@@ -70,16 +70,26 @@ export default class Dex extends View {
       this.byDex = new Map(JSON.parse(text).map(s => [s.dex, s]));
       cx.notify();
     });
-    cx.timer.every(1000, cx => {
-      if (assets.version === this.seenVersion) return;
+    cx.timer.every(250, cx => {
+      if (assets.version === this.seenVersion && !this.facesChanged) return;
       this.seenVersion = assets.version;
+      this.facesChanged = false;
       cx.notify();
     });
   }
 
   face(dex) {
     if (this.ready.has(dex)) return portrait(dex);
-    if (!checking()) ensurePortrait(dex, "Normal").then(path => { if (path) this.ready.add(dex); });
+    if (checking()) return null;
+    if (portraitPath(dex, "Normal")) {
+      this.ready.add(dex);
+      return portrait(dex);
+    }
+    ensurePortrait(dex, "Normal").then(path => {
+      if (!path) return;
+      this.ready.add(dex);
+      this.facesChanged = true;
+    });
     return null;
   }
 
