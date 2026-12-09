@@ -4,6 +4,7 @@ import { appHome, checking, closeOverlay, props, readTextFile, setShared, shared
 import { assets, ensurePortrait, portraitPath } from "./assets.js";
 import { GENERATIONS, dexSummary, generationOf } from "./lib/dex.js";
 import { PARTY_MAX, entryIds, itemName, levelFor, nextHint, placeInParty, readParty, xpForLevel, xpOf } from "./lib/party.js";
+import { DEVICE } from "./lib/device.js";
 import { bagOf, itemRules, itemTargets, readList } from "./lib/bag.js";
 
 const pad = n => String(n).padStart(2, "0");
@@ -48,18 +49,13 @@ function xpBar(t, entry, byDex, width) {
     .child(div().h_full().w(`${Math.floor(fraction * 100)}%`).rounded_full().bg("#60a5fa"));
 }
 
-const SHELL = "#dc0a2d";
-const SHELL_DARK = "#a3061f";
-const SHELL_TEXT = "#ffe3e8";
-const BEZEL = "#dedede";
-const KEY = "#40a8f0";
-const KEY_DARK = "#1c6fb5";
+const { shell: SHELL, shellDark: SHELL_DARK, shellText: SHELL_TEXT, bezel: BEZEL, key: KEY, keyDark: KEY_DARK } = DEVICE;
 
 const dot = (size, color) => div().size(size).flex_none().rounded_full().bg(color).border(1).border_color("#00000066");
 
 function lens() {
-  return div().relative().size(40).flex_none().rounded_full().bg("#2d8fe0").border(3).border_color("#ffffff")
-    .child(div().absolute().top(6).left(7).size(10).rounded_full().bg("#9fd4ff"));
+  return div().relative().size(40).flex_none().rounded_full().bg(DEVICE.lens).border(3).border_color("#ffffff")
+    .child(div().absolute().top(6).left(7).size(10).rounded_full().bg(DEVICE.lensGlow));
 }
 
 function liveSessions() {
@@ -299,7 +295,7 @@ export default class Dex extends View {
         .child(h_flex().gap(12).items_center()
           .child(lens())
           .child(h_flex().gap(6).items_start().h(40).pt(2)
-            .child(dot(10, "#ff3b3b")).child(dot(10, "#ffd43b")).child(dot(10, "#3bd16f")))
+            .children(DEVICE.lights.map(color => dot(10, color))))
           .child(v_flex().gap(1)
             .child(div().text_size(16).font_semibold().text_color("#ffffff").child("Pokédex"))
             .child(div().text_size(11).text_color(SHELL_TEXT).child(`${caught} / 1025 caught · ${summary.size} seen`))))

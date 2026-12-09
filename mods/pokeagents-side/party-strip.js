@@ -3,8 +3,9 @@ import { h_flex, v_flex } from "gpui-base";
 import { openOverlay } from "herdr";
 import { engine } from "./engine.js";
 import { PARTY_MAX } from "./lib/party.js";
+import { DEVICE } from "./lib/device.js";
 
-const SIZE = 52;
+const SIZE = 48;
 const RING = 2;
 
 const openSlot = index => openOverlay({ mod: "pokeagents-dex", kind: "dialog", width: 700, height: 0.8, props: { tab: "Party", pick: index } });
@@ -45,10 +46,26 @@ function empty(t, index) {
     .on_click(() => openSlot(index)).child(face).child(bar(t, 0, null).opacity(0));
 }
 
-export function partySection(t, heading) {
+const light = (size, color) => div().size(size).flex_none().rounded_full().bg(color).border(1).border_color("#00000066");
+
+function lens() {
+  return div().relative().size(18).flex_none().rounded_full().bg(DEVICE.lens).border(2).border_color("#ffffff")
+    .child(div().absolute().top(2).left(3).size(5).rounded_full().bg(DEVICE.lensGlow));
+}
+
+export function partySection(t) {
   const view = engine.partyView();
   const slots = Array.from({ length: PARTY_MAX }, (_, i) => (view[i] ? member(t, view[i], i) : empty(t, i)));
-  return v_flex().id("party-section").flex_none()
-    .child(heading.child(div().text_size(10.5).text_color(t.dim).child(`${view.length}/${PARTY_MAX}`)))
-    .child(h_flex().id("party-strip").gap(8).mx(16).mb(4).flex_wrap().children(slots));
+  const header = h_flex().h(26).items_center().justify_between()
+    .child(h_flex().gap(8).items_center()
+      .child(lens())
+      .child(h_flex().gap(4).items_center().children(DEVICE.lights.map(color => light(6, color))))
+      .child(div().text_size(11.5).font_semibold().text_color("#ffffff").child("Party")))
+    .child(div().text_size(10.5).text_color(DEVICE.shellText).child(`${view.length}/${PARTY_MAX}`));
+  const screen = h_flex().id("party-strip").gap(6).p(6).flex_wrap().rounded(5).bg(t.popover).border(2).border_color("#00000088")
+    .children(slots);
+  return v_flex().id("party-section").flex_none().mx(8).mt(8).mb(4).p(8).pt(4).gap(4).rounded(10)
+    .bg(DEVICE.shell).border(2).border_color(DEVICE.shellDark)
+    .child(header)
+    .child(div().p(5).rounded(7).bg(DEVICE.bezel).border(1).border_color("#00000055").child(screen));
 }
