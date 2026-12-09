@@ -6,7 +6,7 @@ const PORTRAITS = `${RAW}/PMDCollab/SpriteCollab/master/portrait`;
 const CRIES = `${RAW}/PokeAPI/cries/main/cries/pokemon/latest`;
 const DIR = "data/pokeagents";
 const FETCH = 'test -s "$1" && exit 0; mkdir -p "$(dirname "$1")" && curl -sfL --max-time 20 -o "$1.part" "$2" && mv "$1.part" "$1"; s=$?; rm -f "$1.part"; exit $s';
-const CRY = 'test -s "$1" && exit 0; mkdir -p "$(dirname "$1")" && curl -sfL --max-time 20 -o "$1.ogg" "$2" && ffmpeg -loglevel error -y -i "$1.ogg" -q:a 5 "$1.part.mp3" && mv "$1.part.mp3" "$1"; s=$?; rm -f "$1.ogg" "$1.part.mp3"; exit $s';
+const CRY = 'test -s "$1" && exit 0; mkdir -p "$(dirname "$1")" && curl -sfL --max-time 20 -o "$1.ogg" "$2" && ffmpeg -loglevel error -y -i "$1.ogg" -filter:a volume=0.5 -q:a 5 "$1.part.mp3" && mv "$1.part.mp3" "$1"; s=$?; rm -f "$1.ogg" "$1.part.mp3"; exit $s';
 
 const dex4 = dex => String(dex).padStart(4, "0");
 const ready = new Set();
@@ -44,7 +44,7 @@ export function ensurePortrait(dex, emotion) {
 }
 
 export function ensureCry(dex) {
-  return ensure(`cry:${dex}`, `${DIR}/cries/${dex}.mp3`, CRY, `${CRIES}/${dex}.ogg`);
+  return ensure(`cry:${dex}`, `${DIR}/cries/quiet/${dex}.mp3`, CRY, `${CRIES}/${dex}.ogg`);
 }
 
 export function portraitPath(dex, emotion) {
