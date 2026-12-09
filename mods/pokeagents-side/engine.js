@@ -193,11 +193,7 @@ class Engine {
       const phase = evolutionPhase(evolution?.at ?? null, now);
       const shown = phase === "out" ? evolution.from : entry.dex;
       const { emotion, dim } = expressionFor(mood.status, mood.since, now, this.data.byDex.get(shown)?.emotions ?? ["Normal"]);
-      const path = portraitPath(shown, emotion) ?? portraitPath(shown, "Normal");
-      if (!path) {
-        this.prefetch(shown);
-        continue;
-      }
+      const path = portraitPath(shown, emotion) ?? portraitPath(shown, "Normal") ?? (evolution ? portraitPath(evolution.from, "Normal") : null);
       const xp = xpOf(entry, this.data.byDex);
       const level = levelFor(xp);
       const fraction = level >= 100 ? 1 : (xp - xpForLevel(level)) / (xpForLevel(level + 1) - xpForLevel(level));

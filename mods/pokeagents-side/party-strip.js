@@ -1,9 +1,13 @@
 import { div, image } from "gpui-kit";
 import { h_flex, v_flex } from "gpui-base";
+import { openOverlay } from "herdr";
 import { engine } from "./engine.js";
+import { PARTY_MAX } from "./lib/party.js";
 
-const SIZE = 28;
-const RING = 1.5;
+const SIZE = 52;
+const RING = 2;
+
+const openSlot = index => openOverlay({ mod: "pokeagents-dex", kind: "dialog", width: 640, height: 0.8, props: { tab: "Party", pick: index } });
 
 function tooltip(m) {
   if (m.level >= 100) return `${m.name} · Lv 100`;
@@ -11,20 +15,35 @@ function tooltip(m) {
   return m.hint ? `${base} · ${m.hint}` : base;
 }
 
-function member(t, m) {
-  const face = h_flex().size(SIZE).flex_none().items_center().justify_center().rounded_full()
-    .border(RING).border_color(m.phase ? "#ffffff" : t.input)
-    .opacity(m.phase === "out" ? 0 : m.dim ? 0.45 : 1).transition("opacity", { duration: 1100, easing: "ease-in-out" })
-    .child(image(m.path).size(SIZE - RING * 2).rounded_full());
-  const bar = h_flex().gap(4).items_center()
-    .child(div().h(3).w(26).rounded_full().bg(t.hover)
-      .child(div().h_full().w(`${Math.floor(m.fraction * 100)}%`).rounded_full().bg(t.working)))
-    .child(div().text_size(10).text_color(t.dim).child(String(m.level)));
-  return v_flex().id(`party-${m.id}`).gap(3).items_center().tooltip(tooltip(m)).child(face).child(bar);
+function bar(t, fraction, level) {
+  return h_flex().gap(4).items_center()
+    .child(div().h(3).w(SIZE - 20).rounded_full().bg(t.hover)
+      .child(div().h_full().w(`${Math.floor(fraction * 100)}%`).rounded_full().bg(t.working)))
+    .child(div().w(14).text_size(10).text_color(t.dim).child(level === null ? "" : String(level)));
 }
 
-export function partyStrip(t) {
+function member(t, m, index) {
+  const face = h_flex().size(SIZE).flex_none().items_center().justify_center().rounded(10).overflow_hidden()
+    .border(RING).border_color(m.phase ? "#ffffff" : t.input)
+    .opacity(m.phase === "out" ? 0 : m.dim ? 0.45 : 1).transition("opacity", { duration: 1100, easing: "ease-in-out" })
+    .when(Boolean(m.path), el => el.child(image(m.path).size(SIZE - RING * 2).rounded(8)))
+    .when(!m.path, el => el.bg(t.hover));
+  return v_flex().id(`party-${m.id}`).gap(3).items_center().cursor_pointer().tooltip(tooltip(m))
+    .on_click(() => openSlot(index)).child(face).child(bar(t, m.fraction, m.level));
+}
+
+function empty(t, index) {
+  const face = h_flex().size(SIZE).flex_none().items_center().justify_center().rounded(10)
+    .border(RING).border_dashed().border_color(t.border).text_size(19).text_color(t.dim)
+    .hover(s => s.text_color(t.foreground).border_color(t.dim)).child("+");
+  return v_flex().id(`party-empty-${index}`).gap(3).items_center().cursor_pointer().tooltip("Choose a Pokémon")
+    .on_click(() => openSlot(index)).child(face).child(bar(t, 0, null).opacity(0));
+}
+
+export function partySection(t, heading) {
   const view = engine.partyView();
-  if (!view.length) return null;
-  return h_flex().id("party-strip").flex_none().gap(10).mx(16).mt(2).mb(6).flex_wrap().children(view.map(m => member(t, m)));
+  const slots = Array.from({ length: PARTY_MAX }, (_, i) => (view[i] ? member(t, view[i], i) : empty(t, i)));
+  return v_flex().id("party-section").flex_none()
+    .child(heading.child(div().text_size(10.5).text_color(t.dim).child(`${view.length}/${PARTY_MAX}`)))
+    .child(h_flex().id("party-strip").gap(8).mx(16).mb(4).flex_wrap().children(slots));
 }
