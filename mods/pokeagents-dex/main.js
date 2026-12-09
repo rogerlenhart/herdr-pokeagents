@@ -1,8 +1,10 @@
 import { View, div, image } from "gpui-kit";
 import { h_flex, v_flex } from "gpui-base";
-import { appHome, checking, closeOverlay, props, readTextFile, shared, theme } from "herdr";
+import { appHome, checking, closeOverlay, props, readTextFile, setShared, shared, theme } from "herdr";
 import { assets, ensurePortrait } from "./assets.js";
 import { GENERATIONS, dexSummary, generationOf } from "./lib/dex.js";
+import { PARTY_MAX, entryIds, itemName, levelFor, nextHint, readParty, xpForLevel, xpOf } from "./lib/party.js";
+import { bagOf, itemRules, itemTargets, readList } from "./lib/bag.js";
 
 const pad = n => String(n).padStart(2, "0");
 const dex3 = dex => `#${String(dex).padStart(3, "0")}`;
@@ -21,6 +23,29 @@ function when(ms) {
 function collection() {
   const raw = shared("pokeagents.collection");
   return Array.isArray(raw) ? raw : [];
+}
+
+const writeParty = members => setShared("pokeagents.party", { members });
+
+function useItem(dropId, entryId) {
+  setShared("pokeagents.uses", [...readList(shared("pokeagents.uses")), { dropId, entryId, at: Date.now() }]);
+}
+
+function button(t, id, label, onClick, tip = null) {
+  return div().id(id).px(8).py(2).rounded(5).text_size(10.5).flex_none()
+    .when(Boolean(onClick), el => el.bg(t.hover).text_color(t.foreground).cursor_pointer()
+      .hover(s => s.bg(t.selected)).on_click((_e, cx) => { onClick(); cx.notify(); }))
+    .when(!onClick, el => el.text_color(t.dim).cursor_default())
+    .when(Boolean(tip), el => el.tooltip(tip))
+    .child(label);
+}
+
+function xpBar(t, entry, byDex, width) {
+  const xp = xpOf(entry, byDex);
+  const level = levelFor(xp);
+  const fraction = level >= 100 ? 1 : (xp - xpForLevel(level)) / (xpForLevel(level + 1) - xpForLevel(level));
+  return div().h(3).w(width).rounded_full().bg(t.hover)
+    .child(div().h_full().w(`${Math.floor(fraction * 100)}%`).rounded_full().bg(t.working));
 }
 
 function liveSessions() {
@@ -56,13 +81,14 @@ export default class Dex extends View {
     return null;
   }
 
-  defaultTab(entries, sessions) {
+  defaultTab(entries, sessions, party) {
+    if (party.length > 0) return "Party";
     const latest = entries.at(-1)?.dex ?? sessions.find(s => s.dex)?.dex;
     return latest ? generationOf(latest).name : "I";
   }
 
   tabs(t) {
-    return h_flex().gap(4).flex_wrap().children([...GENERATIONS.map(g => g.name), "History"].map(name =>
+    return h_flex().gap(4).flex_wrap().children(["Party", "Bag", ...GENERATIONS.map(g => g.name), "History"].map(name =>
       div().id(`dex-tab-${name}`).px(8).py(3).rounded(6).text_size(11.5).cursor_pointer()
         .when(name === this.tab, el => el.bg(t.selected).text_color(t.foreground))
         .when(name !== this.tab, el => el.text_color(t.dim).hover(s => s.bg(t.hover).text_color(t.foreground)))
@@ -100,22 +126,93 @@ export default class Dex extends View {
         .child(h_flex().flex_wrap().gap(6).children(cells)));
   }
 
-  card(t, e, i) {
+  card(t, e, i, action = null) {
     const pic = this.face(e.dex);
     return h_flex().id(`dex-card-${i}`).w(288).h(64).p(8).gap(10).rounded(9).bg(t.background).items_center()
       .child(div().size(48).flex_none().rounded(6).bg(t.hover).when(Boolean(pic), el => el.child(image(pic).size(48))))
       .child(v_flex().flex_1().min_w(0).gap(1)
         .child(h_flex().gap(6).items_center()
           .child(div().font_semibold().text_color(t.foreground).truncate().child(this.byDex.get(e.dex)?.name ?? dex3(e.dex)))
+          .child(div().text_size(10.5).text_color(t.muted).child(`Lv ${levelFor(xpOf(e, this.byDex))}`))
           .child(div().text_size(10.5).text_color(t.dim).child(`stage ${e.stage}`)))
         .child(div().text_size(11).text_color(t.muted).truncate().child(e.location?.name ?? ""))
-        .child(div().text_size(10.5).text_color(t.dim).truncate().child(`${worked(e.workedMs)} · ${when(e.caughtAt)} → ${when(e.endedAt)}`)));
+        .child(div().text_size(10.5).text_color(t.dim).truncate().child(`${worked(e.workedMs)} · ${when(e.caughtAt)} → ${when(e.endedAt)}`)))
+      .when(Boolean(action), el => el.child(action));
   }
 
-  history(t, entries) {
+  partyAction(t, id, party, i) {
+    if (party.includes(id)) return button(t, `dex-add-${i}`, "In party", null);
+    if (party.length >= PARTY_MAX) return button(t, `dex-add-${i}`, "Add to party", null, `Party is full (${PARTY_MAX})`);
+    return button(t, `dex-add-${i}`, "Add to party", () => writeParty([...party, id]));
+  }
+
+  slot(t, entry, id, party, i) {
+    if (!entry) return h_flex().id(`dex-slot-${i}`).w(288).h(64).p(8).rounded(9).border(1).border_dashed().border_color(t.border)
+      .items_center().justify_center().text_color(t.dim).child("Empty slot");
+    const pic = this.face(entry.dex);
+    const hint = nextHint(entry, this.byDex);
+    return h_flex().id(`dex-slot-${i}`).w(288).h(64).p(8).gap(10).rounded(9).bg(t.background).items_center()
+      .child(div().size(48).flex_none().rounded(6).bg(t.hover).when(Boolean(pic), el => el.child(image(pic).size(48))))
+      .child(v_flex().flex_1().min_w(0).gap(3)
+        .child(h_flex().gap(6).items_center()
+          .child(div().font_semibold().text_color(t.foreground).truncate().child(this.byDex.get(entry.dex)?.name ?? dex3(entry.dex)))
+          .child(div().text_size(10.5).text_color(t.muted).child(`Lv ${levelFor(xpOf(entry, this.byDex))}`)))
+        .child(xpBar(t, entry, this.byDex, 120))
+        .when(Boolean(hint), el => el.child(div().text_size(10.5).text_color(t.dim).truncate().child(hint))))
+      .child(button(t, `dex-remove-${i}`, "Remove", () => writeParty(party.filter(x => x !== id))));
+  }
+
+  partyTab(t, entries, ids, party) {
+    const slots = Array.from({ length: PARTY_MAX }, (_, i) => {
+      const id = party[i];
+      return this.slot(t, id ? entries[ids.indexOf(id)] : null, id, party, i);
+    });
+    return v_flex().gap(10).flex_1().min_h(0)
+      .when(party.length === 0, el => el.child(div().text_color(t.muted).child("Add Pokémon from History to build your party.")))
+      .child(div().id("dex-party").flex_1().min_h(0).overflow_y_scrollbar()
+        .child(h_flex().flex_wrap().gap(8).children(slots)));
+  }
+
+  bagRow(t, group, members, now) {
+    const name = itemName(group.item);
+    const free = group.dropIds.filter(id => !group.pending.includes(id));
+    const head = div().w(150).flex_none().text_color(t.foreground).child(`${name} ×${group.dropIds.length}`);
+    const row = h_flex().id(`dex-bag-${group.item}`).gap(8).items_center().flex_wrap().p(8).rounded(9).bg(t.background).child(head);
+    if (free.length === 0) return row.child(div().text_color(t.dim).child("Using…"));
+    const usable = members.filter(m => itemRules(m.entry, group.item, this.byDex).length > 0);
+    if (usable.length === 0) return row.child(div().text_color(t.dim).child("No one in your party can use this"));
+    return row.children(usable.map(m => {
+      const label = `Use on ${this.byDex.get(m.entry.dex)?.name ?? dex3(m.entry.dex)}`;
+      const id = `dex-use-${group.item}-${m.index}`;
+      if (itemTargets(m.entry, group.item, this.byDex, now).length > 0) return button(t, id, label, () => useItem(free[0], m.id));
+      const time = itemRules(m.entry, group.item, this.byDex).find(r => r.time)?.time;
+      return button(t, id, label, null, time === "night" ? "Only at night" : "Only during the day");
+    }));
+  }
+
+  bagTab(t, entries, ids, party) {
+    const bag = bagOf(readList(shared("pokeagents.drops")), readList(shared("pokeagents.uses")));
+    if (bag.length === 0) return div().flex_1().text_color(t.muted).child("Items drop from finished sessions (1 in 4).");
+    const members = party.map((id, index) => ({ id, index, entry: entries[ids.indexOf(id)] }));
+    const now = Date.now();
+    return div().id("dex-bag").flex_1().min_h(0).overflow_y_scrollbar()
+      .child(v_flex().gap(6).children(bag.map(group => this.bagRow(t, group, members, now))));
+  }
+
+  history(t, entries, ids, party) {
     if (entries.length === 0) return div().flex_1().text_color(t.muted).child("No sessions collected yet. Sessions with at least 5 minutes of work land here when they end.");
+    const cards = entries.map((e, i) => this.card(t, e, i, this.partyAction(t, ids[i], party, i))).reverse();
     return div().id("dex-history").flex_1().min_h(0).overflow_y_scrollbar()
-      .child(h_flex().flex_wrap().gap(8).children(entries.slice().reverse().map((e, i) => this.card(t, e, i))));
+      .child(h_flex().flex_wrap().gap(8).children(cards));
+  }
+
+  body(t, entries, summary) {
+    const ids = entryIds(entries);
+    const party = readParty(shared("pokeagents.party"), entries);
+    if (this.tab === "Party") return this.partyTab(t, entries, ids, party);
+    if (this.tab === "Bag") return this.bagTab(t, entries, ids, party);
+    if (this.tab === "History") return this.history(t, entries, ids, party);
+    return this.grid(t, summary);
   }
 
   render() {
@@ -123,7 +220,7 @@ export default class Dex extends View {
     const entries = collection();
     const sessions = liveSessions();
     const summary = dexSummary(this.byDex, entries, sessions);
-    this.tab ??= this.defaultTab(entries, sessions);
+    this.tab ??= this.defaultTab(entries, sessions, readParty(shared("pokeagents.party"), entries));
     const caught = [...summary.values()].filter(x => x.caught).length;
     const close = () => closeOverlay(props()?.overlay);
     return v_flex().id("dex").track_focus(this.handle).size_full().min_h(0).p(18).gap(12).bg(t.popover).text_size(12)
@@ -135,7 +232,7 @@ export default class Dex extends View {
         .child(div().id("dex-esc").px(6).py(2).rounded(5).text_size(11).text_color(t.dim).cursor_pointer()
           .hover(s => s.bg(t.hover).text_color(t.foreground)).on_click(close).child("Esc")))
       .child(this.tabs(t))
-      .child(this.tab === "History" ? this.history(t, entries) : this.grid(t, summary))
+      .child(this.body(t, entries, summary))
       .child(div().text_size(10.5).text_color(t.dim).child("Portraits: PMDCollab SpriteCollab (CC BY-NC 4.0) · Data and cries: PokeAPI"));
   }
 }

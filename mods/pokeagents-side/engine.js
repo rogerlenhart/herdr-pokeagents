@@ -6,9 +6,16 @@ import { expressionFor } from "./lib/expression.js";
 import { evolutionPhase, evolutionProgress } from "./lib/evolution.js";
 import { locationFor } from "./lib/location.js";
 import { assets, ensureCry, portraitPath, prefetch } from "./assets.js";
+import { entryIds, levelFor, nextHint, partyMood, readParty, xpForLevel, xpOf } from "./lib/party.js";
+import { creditParty, workGained } from "./lib/progress.js";
+import { applyUses, itemPool, maybeDrop, readList } from "./lib/bag.js";
+import { stepSignature } from "./lib/signature.js";
 
 const SESSIONS = "pokeagents.sessions";
 const COLLECTION = "pokeagents.collection";
+const DROPS = "pokeagents.drops";
+const PARTY = "pokeagents.party";
+const USES = "pokeagents.uses";
 const FALLBACK_CRY = "data/pokeagents/fallback-blocked.mp3";
 const FACES = ["Normal", "Worried", "Shouting", "Joyous", "Happy"];
 
@@ -21,6 +28,7 @@ class Engine {
     this.lastCry = null;
     this.seenVersion = -1;
     this.evolutions = new Map();
+    this.observed = [];
   }
 
   start(cx) {
@@ -34,7 +42,9 @@ class Engine {
       if (!species || !locations) return;
       const list = JSON.parse(species);
       this.data = { species: list, byDex: new Map(list.map(s => [s.dex, s])), locations: JSON.parse(locations) };
+      this.pool = itemPool(list);
       for (const s of Object.values(this.stored().sessions)) if (s.dex !== null) this.prefetch(s.dex);
+      for (const e of this.partyEntries()) this.prefetch(e.entry.dex);
       this.tick(cx);
     });
   }
@@ -48,7 +58,7 @@ class Engine {
     if (!this.data) return;
     const list = agents();
     const kids = terminals().filter(k => k.parent);
-    const signature = [...list.map(a => `${a.address}:${a.status}:${a.since}`), ...kids.map(k => `${k.address}<${k.parent}:${k.status}:${k.state}`)].join("|");
+    const signature = stepSignature(list, kids, readList(shared(USES)));
     const now = Date.now();
     if (signature !== this.signature || now - this.steppedAt >= 30000) {
       this.signature = signature;
@@ -63,10 +73,14 @@ class Engine {
   }
 
   step(list, now, cx) {
-    const { state, events } = reconcile(this.stored(), observedFrom(list, terminals()), now, { ...this.data, rnd: Math.random });
+    const prev = this.stored();
+    this.observed = observedFrom(list, terminals());
+    const { state, events } = reconcile(prev, this.observed, now, { ...this.data, rnd: Math.random });
     this.current = state;
     setShared(SESSIONS, state);
-    for (const event of events) this.handle(event, now, cx);
+    const book = { collection: readList(shared(COLLECTION)), drops: readList(shared(DROPS)), collectionChanged: false, dropsChanged: false };
+    for (const event of events) this.handle(event, now, cx, book);
+    this.progress(book, workGained(prev.sessions, state.sessions, now), now, cx);
     for (const s of Object.values(state.sessions)) {
       const next = s.dex === null ? [] : this.data.byDex.get(s.dex)?.evolvesTo ?? [];
       if ((evolutionProgress(s.workedMs, next.length > 0)?.fraction ?? 0) >= 0.8) next.forEach(dex => this.prefetch(dex));
@@ -78,11 +92,24 @@ class Engine {
     prefetch(dex, FACES.filter(e => emotions.includes(e)));
   }
 
-  handle(event, now, cx) {
+  progress(book, gained, now, cx) {
+    const { byDex } = this.data;
+    const party = readParty(shared(PARTY), book.collection);
+    const credited = creditParty(book.collection, party, gained, now, byDex, Math.random);
+    const used = applyUses(credited.collection, book.drops, readList(shared(USES)), party, now, byDex, Math.random);
+    if (book.collectionChanged || credited.changed || used.collectionChanged) setShared(COLLECTION, used.collection);
+    if (book.dropsChanged || used.changed) setShared(DROPS, used.drops);
+    for (const event of [...credited.events, ...used.events]) {
+      this.prefetch(event.dex);
+      this.evolve({ key: `party:${event.id}`, dex: event.dex, from: event.from }, now, cx);
+    }
+  }
+
+  handle(event, now, cx, book) {
     if (event.type === "captured" || event.type === "evolved") this.prefetch(event.dex);
     if (event.type === "evolved") this.evolve(event, now, cx);
     if (event.type === "blocked") this.cry(event.dex, now);
-    if (event.type === "collected") this.collect(event.session, now);
+    if (event.type === "collected") this.collect(event.session, now, book);
   }
 
   evolve(event, now, cx) {
@@ -108,8 +135,7 @@ class Engine {
     return depth;
   }
 
-  collect(session, now) {
-    const list = shared(COLLECTION);
+  collect(session, now, book) {
     const entry = {
       dex: session.dex,
       baseDex: session.baseDex,
@@ -119,7 +145,43 @@ class Engine {
       caughtAt: session.caughtAt,
       endedAt: session.goneSince ?? now,
     };
-    setShared(COLLECTION, [...(Array.isArray(list) ? list : []), entry]);
+    entry.xpMs = xpOf(entry, this.data.byDex);
+    book.collection = [...book.collection, entry];
+    book.collectionChanged = true;
+    const drop = maybeDrop(this.pool ?? [], Math.random, now, `${now}:${session.key}`);
+    if (drop) {
+      book.drops = [...book.drops, drop];
+      book.dropsChanged = true;
+    }
+  }
+
+  partyEntries() {
+    const collection = readList(shared(COLLECTION));
+    const ids = entryIds(collection);
+    return readParty(shared(PARTY), collection).map(id => ({ id, entry: collection[ids.indexOf(id)] }));
+  }
+
+  partyView() {
+    if (!this.data) return [];
+    const now = Date.now();
+    const mood = partyMood(this.observed, now);
+    const view = [];
+    for (const { id, entry } of this.partyEntries()) {
+      const evolution = this.evolutions.get(`party:${id}`);
+      const phase = evolutionPhase(evolution?.at ?? null, now);
+      const shown = phase === "out" ? evolution.from : entry.dex;
+      const { emotion, dim } = expressionFor(mood.status, mood.since, now, this.data.byDex.get(shown)?.emotions ?? ["Normal"]);
+      const path = portraitPath(shown, emotion) ?? portraitPath(shown, "Normal");
+      if (!path) {
+        this.prefetch(shown);
+        continue;
+      }
+      const xp = xpOf(entry, this.data.byDex);
+      const level = levelFor(xp);
+      const fraction = level >= 100 ? 1 : (xp - xpForLevel(level)) / (xpForLevel(level + 1) - xpForLevel(level));
+      view.push({ id, path, dim, phase, name: this.data.byDex.get(entry.dex)?.name ?? "", level, fraction, hint: nextHint(entry, this.data.byDex) });
+    }
+    return view;
   }
 
   sessionFor(address) {
