@@ -61,10 +61,11 @@ function appIcon(program, size, t) {
 function portrait(t, face, size, id) {
   if (!face) return null;
   const ring = size >= 32 ? 2 : 1.5;
-  return h_flex().id(id).size(size).flex_none().items_center().justify_center().rounded_full()
+  const radius = Math.round(size * 0.2);
+  return h_flex().id(id).size(size).flex_none().items_center().justify_center().rounded(radius).overflow_hidden()
     .border(ring).border_color(face.phase ? "#ffffff" : t.input)
     .opacity(face.phase === "out" ? 0 : face.dim ? 0.45 : 1).transition("opacity", { duration: 1100, easing: "ease-in-out" })
-    .child(image(face.path).size(size - ring * 2).rounded_full());
+    .child(image(face.path).size(size - ring * 2).rounded(Math.max(0, radius - ring)));
 }
 
 function evolutionBar(t, progress, address) {
