@@ -48,6 +48,20 @@ function xpBar(t, entry, byDex, width) {
     .child(div().h_full().w(`${Math.floor(fraction * 100)}%`).rounded_full().bg("#60a5fa"));
 }
 
+const SHELL = "#dc0a2d";
+const SHELL_DARK = "#a3061f";
+const SHELL_TEXT = "#ffe3e8";
+const BEZEL = "#dedede";
+const KEY = "#40a8f0";
+const KEY_DARK = "#1c6fb5";
+
+const dot = (size, color) => div().size(size).flex_none().rounded_full().bg(color).border(1).border_color("#00000066");
+
+function lens() {
+  return div().relative().size(40).flex_none().rounded_full().bg("#2d8fe0").border(3).border_color("#ffffff")
+    .child(div().absolute().top(6).left(7).size(10).rounded_full().bg("#9fd4ff"));
+}
+
 function liveSessions() {
   const raw = shared("pokeagents.sessions");
   return raw && typeof raw === "object" && raw.sessions ? Object.values(raw.sessions) : [];
@@ -99,13 +113,24 @@ export default class Dex extends View {
     return latest ? generationOf(latest).name : "I";
   }
 
-  tabs(t) {
-    return h_flex().gap(4).flex_wrap().children(["Party", "Bag", ...GENERATIONS.map(g => g.name), "History"].map(name =>
-      div().id(`dex-tab-${name}`).px(8).py(3).rounded(6).text_size(11.5).cursor_pointer()
-        .when(name === this.tab, el => el.bg(t.selected).text_color(t.foreground))
-        .when(name !== this.tab, el => el.text_color(t.dim).hover(s => s.bg(t.hover).text_color(t.foreground)))
-        .on_click((_e, cx) => { this.tab = name; cx.notify(); })
-        .child(name)));
+  tabs() {
+    return h_flex().gap(4).flex_wrap().p(4).rounded(6).bg(SHELL_DARK)
+      .children(["Party", "Bag", ...GENERATIONS.map(g => g.name), "History"].map(name =>
+        div().id(`dex-tab-${name}`).px(9).py(4).rounded(4).text_size(11.5).font_medium().cursor_pointer()
+          .border(1).border_color("#0b3d66")
+          .when(name === this.tab, el => el.bg(KEY_DARK).text_color("#ffffff"))
+          .when(name !== this.tab, el => el.bg(KEY).text_color("#0b2740").hover(s => s.bg("#6cbcf5")))
+          .on_click((_e, cx) => { this.tab = name; cx.notify(); })
+          .child(name)));
+  }
+
+  screen(t, content) {
+    const holes = h_flex().h(8).gap(8).justify_center().child(dot(6, SHELL)).child(dot(6, SHELL));
+    const vent = v_flex().gap(2).children([0, 1, 2].map(() => div().w(18).h(2).rounded_full().bg("#555555")));
+    return v_flex().flex_1().min_h(0).p(10).pt(6).pb(6).gap(6).rounded(10).bg(BEZEL).border(2).border_color("#00000055")
+      .child(holes)
+      .child(v_flex().flex_1().min_h(0).p(12).gap(8).rounded(6).bg(t.popover).border(2).border_color("#00000088").child(content))
+      .child(h_flex().h(14).items_center().justify_between().child(dot(12, SHELL)).child(vent));
   }
 
   cell(t, dex, info) {
@@ -267,16 +292,21 @@ export default class Dex extends View {
     this.tab ??= this.defaultTab(entries, sessions, readParty(shared("pokeagents.party"), entries));
     const caught = [...summary.values()].filter(x => x.caught).length;
     const close = () => closeOverlay(props()?.overlay);
-    return v_flex().id("dex").track_focus(this.handle).size_full().min_h(0).p(18).gap(12).bg(t.popover).text_size(12)
+    return v_flex().id("dex").track_focus(this.handle).size_full().min_h(0).p(16).gap(12).bg(SHELL).text_size(12)
+      .border(3).border_color(SHELL_DARK)
       .on_key_down(e => { if (e.key === "escape") close(); })
-      .child(h_flex().h(22).items_center().justify_between()
-        .child(h_flex().gap(10).items_center()
-          .child(div().text_size(15).font_semibold().text_color(t.foreground).child("Pokédex"))
-          .child(div().text_size(11.5).text_color(t.dim).child(`${caught} / 1025 caught · ${summary.size} seen`)))
-        .child(div().id("dex-esc").px(6).py(2).rounded(5).text_size(11).text_color(t.dim).cursor_pointer()
-          .hover(s => s.bg(t.hover).text_color(t.foreground)).on_click(close).child("Esc")))
-      .child(this.tabs(t))
-      .child(this.body(t, entries, summary))
-      .child(div().text_size(10.5).text_color(t.dim).child("Portraits: PMDCollab SpriteCollab (CC BY-NC 4.0) · Data and cries: PokeAPI"));
+      .child(h_flex().h(44).items_center().justify_between()
+        .child(h_flex().gap(12).items_center()
+          .child(lens())
+          .child(h_flex().gap(6).items_start().h(40).pt(2)
+            .child(dot(10, "#ff3b3b")).child(dot(10, "#ffd43b")).child(dot(10, "#3bd16f")))
+          .child(v_flex().gap(1)
+            .child(div().text_size(16).font_semibold().text_color("#ffffff").child("Pokédex"))
+            .child(div().text_size(11).text_color(SHELL_TEXT).child(`${caught} / 1025 caught · ${summary.size} seen`))))
+        .child(div().id("dex-esc").px(8).py(3).rounded(5).text_size(11).text_color("#ffffff").bg(SHELL_DARK).cursor_pointer()
+          .hover(s => s.bg("#7a0517")).on_click(close).child("Esc")))
+      .child(this.screen(t, this.body(t, entries, summary)))
+      .child(this.tabs())
+      .child(div().text_size(10).text_color(SHELL_TEXT).child("Portraits: PMDCollab SpriteCollab (CC BY-NC 4.0) · Data and cries: PokeAPI"));
   }
 }

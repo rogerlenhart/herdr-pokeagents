@@ -7,7 +7,7 @@ import { PARTY_MAX } from "./lib/party.js";
 const SIZE = 52;
 const RING = 2;
 
-const openSlot = index => openOverlay({ mod: "pokeagents-dex", kind: "dialog", width: 640, height: 0.8, props: { tab: "Party", pick: index } });
+const openSlot = index => openOverlay({ mod: "pokeagents-dex", kind: "dialog", width: 700, height: 0.8, props: { tab: "Party", pick: index } });
 
 function tooltip(m) {
   const xp = m.gaining ? " · gaining XP" : "";
