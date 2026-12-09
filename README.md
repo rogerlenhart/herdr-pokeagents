@@ -32,7 +32,7 @@ The uninstaller switches back to `main`, restores `sounds.blocked` and `keys.jso
 - Capture: on the first `working`, weighted by each species' capture rate, among first-stage species.
 - Evolution: stage 2 at 30 min of working, stage 3 at 90 min; branches are picked at random.
 - Helpers (subagents) show their parent's Pokémon and feed its expression and cry.
-- A session ends 10 min after its terminal disappears. Sessions with at least 5 min of work go to the Pokédex.
+- A Pokémon goes to the Pokédex as soon as its agent has 5 min of work, and keeps evolving with the session. A session ends 10 min after its terminal disappears; sessions under 5 min of work are discarded.
 - Each space gets a location name from the games, shown when the list is grouped by space.
 
 ### Party

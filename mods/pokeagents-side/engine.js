@@ -10,6 +10,7 @@ import { entryIds, levelFor, nextHint, partyMood, readParty, xpForLevel, xpOf } 
 import { creditParty, workGained } from "./lib/progress.js";
 import { applyUses, itemPool, maybeDrop, readList } from "./lib/bag.js";
 import { stepSignature } from "./lib/signature.js";
+import { followParty, syncCollection } from "./lib/live.js";
 
 const SESSIONS = "pokeagents.sessions";
 const COLLECTION = "pokeagents.collection";
@@ -75,12 +76,28 @@ class Engine {
   step(list, now, cx) {
     const prev = this.stored();
     this.observed = observedFrom(list, terminals());
-    const { state, events } = reconcile(prev, this.observed, now, { ...this.data, rnd: Math.random });
+    let { state, events } = reconcile(prev, this.observed, now, { ...this.data, rnd: Math.random });
+    for (const event of events) this.handle(event, now, cx);
+    const synced = syncCollection(readList(shared(COLLECTION)), events, state.sessions, (session, at) => this.entryFor(session, at), now);
+    const ids = entryIds(synced.collection);
+    for (const id of synced.evolvedIds) {
+      const evolution = this.evolutions.get(synced.collection[ids.indexOf(id)]?.sessionKey);
+      if (evolution) this.evolutions.set(`party:${id}`, evolution);
+    }
+    const book = { collection: synced.collection, drops: readList(shared(DROPS)), collectionChanged: synced.changed, dropsChanged: false };
+    for (const session of synced.collected) this.drop(session, now, book);
+    const partyEvents = this.progress(book, workGained(prev.sessions, state.sessions, now), now, cx);
+    const followed = followParty(state.sessions, book.collection, partyEvents);
+    if (followed.changed) {
+      state = { sessions: followed.sessions };
+      const after = entryIds(book.collection);
+      for (const event of partyEvents) {
+        const key = book.collection[after.indexOf(event.id)]?.sessionKey;
+        if (followed.keys.includes(key)) this.evolutions.set(key, this.evolutions.get(`party:${event.id}`));
+      }
+    }
     this.current = state;
     setShared(SESSIONS, state);
-    const book = { collection: readList(shared(COLLECTION)), drops: readList(shared(DROPS)), collectionChanged: false, dropsChanged: false };
-    for (const event of events) this.handle(event, now, cx, book);
-    this.progress(book, workGained(prev.sessions, state.sessions, now), now, cx);
     for (const s of Object.values(state.sessions)) {
       const next = s.dex === null ? [] : this.data.byDex.get(s.dex)?.evolvesTo ?? [];
       if ((evolutionProgress(s.workedMs, next.length > 0)?.fraction ?? 0) >= 0.8) next.forEach(dex => this.prefetch(dex));
@@ -99,17 +116,19 @@ class Engine {
     const used = applyUses(credited.collection, book.drops, readList(shared(USES)), party, now, byDex, Math.random);
     if (book.collectionChanged || credited.changed || used.collectionChanged) setShared(COLLECTION, used.collection);
     if (book.dropsChanged || used.changed) setShared(DROPS, used.drops);
-    for (const event of [...credited.events, ...used.events]) {
+    book.collection = used.collection;
+    const events = [...credited.events, ...used.events];
+    for (const event of events) {
       this.prefetch(event.dex);
       this.evolve({ key: `party:${event.id}`, dex: event.dex, from: event.from }, now, cx);
     }
+    return events;
   }
 
-  handle(event, now, cx, book) {
+  handle(event, now, cx) {
     if (event.type === "captured" || event.type === "evolved") this.prefetch(event.dex);
     if (event.type === "evolved") this.evolve(event, now, cx);
     if (event.type === "blocked") this.cry(event.dex, now);
-    if (event.type === "collected") this.collect(event.session, now, book);
   }
 
   evolve(event, now, cx) {
@@ -135,7 +154,7 @@ class Engine {
     return depth;
   }
 
-  collect(session, now, book) {
+  entryFor(session, now) {
     const entry = {
       dex: session.dex,
       baseDex: session.baseDex,
@@ -143,11 +162,14 @@ class Engine {
       location: locationFor(session.spaceId, this.data.locations),
       workedMs: session.workedMs,
       caughtAt: session.caughtAt,
-      endedAt: session.goneSince ?? now,
+      sessionKey: session.key,
+      endedAt: session.collectedAt != null ? null : session.goneSince ?? now,
     };
     entry.xpMs = xpOf(entry, this.data.byDex);
-    book.collection = [...book.collection, entry];
-    book.collectionChanged = true;
+    return entry;
+  }
+
+  drop(session, now, book) {
     const drop = maybeDrop(this.pool ?? [], Math.random, now, `${now}:${session.key}`);
     if (drop) {
       book.drops = [...book.drops, drop];

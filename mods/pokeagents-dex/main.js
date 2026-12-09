@@ -136,7 +136,7 @@ export default class Dex extends View {
           .child(div().text_size(10.5).text_color(t.muted).child(`Lv ${levelFor(xpOf(e, this.byDex))}`))
           .child(div().text_size(10.5).text_color(t.dim).child(`stage ${e.stage}`)))
         .child(div().text_size(11).text_color(t.muted).truncate().child(e.location?.name ?? ""))
-        .child(div().text_size(10.5).text_color(t.dim).truncate().child(`${worked(e.workedMs)} · ${when(e.caughtAt)} → ${when(e.endedAt)}`)))
+        .child(div().text_size(10.5).text_color(t.dim).truncate().child(`${worked(e.workedMs)} · ${when(e.caughtAt)} → ${e.endedAt == null ? "working" : when(e.endedAt)}`)))
       .when(Boolean(action), el => el.child(action));
   }
 
@@ -200,7 +200,7 @@ export default class Dex extends View {
   }
 
   history(t, entries, ids, party) {
-    if (entries.length === 0) return div().flex_1().text_color(t.muted).child("No sessions collected yet. Sessions with at least 5 minutes of work land here when they end.");
+    if (entries.length === 0) return div().flex_1().text_color(t.muted).child("No sessions collected yet. Pokémon land here once their agent has 5 minutes of work.");
     const cards = entries.map((e, i) => this.card(t, e, i, this.partyAction(t, ids[i], party, i))).reverse();
     return div().id("dex-history").flex_1().min_h(0).overflow_y_scrollbar()
       .child(h_flex().flex_wrap().gap(8).children(cards));

@@ -49,9 +49,9 @@ test("working 40 min across observations gives about 40 min worked and one evolu
   assert.equal(s.workedMs, 40 * MIN);
   assert.equal(s.baseDex, 4);
   assert.equal(s.dex, 5);
-  assert.deepEqual(events.map(e => e.type), ["captured", "evolved"]);
-  assert.equal(events[1].from, 4);
-  assert.equal(events[1].dex, 5);
+  assert.deepEqual(events.map(e => e.type), ["captured", "collected", "evolved"]);
+  assert.equal(events[2].from, 4);
+  assert.equal(events[2].dex, 5);
 });
 
 test("reload counts only the time since the last observation", () => {
@@ -80,12 +80,19 @@ test("absent 9 min then back keeps the session", () => {
   assert.deepEqual(events.map(e => e.type), ["captured"]);
 });
 
-test("absent 10 min with 6 min worked is collected", () => {
+test("reaching 5 min of work collects once while the agent keeps working", () => {
+  const { state, events } = run(workFor("t1", 0, 8));
+  assert.deepEqual(events.map(e => e.type), ["captured", "collected"]);
+  const collected = events[1].session;
+  assert.equal(collected.workedMs, 5 * MIN);
+  assert.equal(only(state)[0].collectedAt, 5 * MIN);
+});
+
+test("absent 10 min after being collected ends the session", () => {
   const { state, events } = run([...workFor("t1", 0, 6), [[], 7 * MIN], [[], 17 * MIN]]);
   assert.equal(only(state).length, 0);
-  const last = events.at(-1);
-  assert.equal(last.type, "collected");
-  assert.equal(last.session.workedMs, 6 * MIN);
+  assert.deepEqual(events.map(e => e.type), ["captured", "collected", "ended"]);
+  assert.equal(events.at(-1).session.workedMs, 6 * MIN);
 });
 
 test("absent 10 min with 4 min worked is discarded", () => {
@@ -103,7 +110,7 @@ test("address reused after its session was collected starts a new session with a
     ...workFor("t3", 0, 6), [[], 7 * MIN], [[], 17 * MIN],
     [[obs("t3", "working", 20 * MIN)], 20 * MIN],
   ]);
-  assert.deepEqual(events.map(e => e.type), ["captured", "collected", "captured"]);
+  assert.deepEqual(events.map(e => e.type), ["captured", "collected", "ended", "captured"]);
   const s = only(state);
   assert.equal(s.length, 1);
   assert.equal(s[0].key, `t3@${20 * MIN}`);
@@ -133,4 +140,17 @@ test("hours unseen between two working stretches are not counted", () => {
   const now = 300 * MIN;
   const { state } = reconcile(persisted, [obs("t1", "working", now - 2 * MIN)], now, ctx());
   assert.equal(only(state)[0].workedMs, 3 * MIN);
+});
+
+test("a collected session seen again after its grace ran out ends instead of collecting twice", () => {
+  const now = 300 * MIN;
+  const persisted = { sessions: { "t3@0": { key: "t3@0", address: "t3", spaceId: "s1", firstSeen: 0, dex: 4, baseDex: 4, caughtAt: 0, workedMs: 20 * MIN, collectedAt: 5 * MIN, status: "idle", statusSince: 20 * MIN, observedAt: 20 * MIN, goneSince: 21 * MIN } } };
+  const { events } = reconcile(persisted, [obs("t3", "working", now)], now, ctx());
+  assert.deepEqual(events.map(e => e.type), ["ended", "captured"]);
+});
+
+test("a live session from before early collection is collected on its next observation", () => {
+  const persisted = { sessions: { "t3@0": { key: "t3@0", address: "t3", spaceId: "s1", firstSeen: 0, dex: 4, baseDex: 4, caughtAt: 0, workedMs: 20 * MIN, status: "idle", statusSince: 20 * MIN, observedAt: 20 * MIN, goneSince: null } } };
+  const { events } = reconcile(persisted, [obs("t3", "idle", 20 * MIN)], 21 * MIN, ctx());
+  assert.deepEqual(events.map(e => e.type), ["collected"]);
 });

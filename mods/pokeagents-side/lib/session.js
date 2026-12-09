@@ -37,6 +37,10 @@ function observe(prev, o, now, ctx, events) {
       next.dex = evolved;
     }
   }
+  if (next.dex !== null && next.collectedAt == null && next.workedMs >= COLLECT_MS) {
+    next.collectedAt = now;
+    events.push({ type: "collected", key: next.key, dex: next.dex, session: { ...next } });
+  }
   if (prev && o.status === "blocked" && s.status !== "blocked") events.push({ type: "blocked", key: next.key, dex: next.dex });
   next.status = o.status;
   next.statusSince = o.since;
@@ -45,6 +49,7 @@ function observe(prev, o, now, ctx, events) {
 }
 
 function settle(s) {
+  if (s.collectedAt != null) return { type: "ended", key: s.key, dex: s.dex, session: s };
   const collected = s.dex !== null && s.workedMs >= COLLECT_MS;
   return { type: collected ? "collected" : "discarded", key: s.key, dex: s.dex ?? undefined, session: s };
 }
