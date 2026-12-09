@@ -6,7 +6,7 @@ import { expressionFor } from "./lib/expression.js";
 import { evolutionPhase, evolutionProgress } from "./lib/evolution.js";
 import { locationFor } from "./lib/location.js";
 import { assets, ensureCry, portraitPath, prefetch } from "./assets.js";
-import { entryIds, levelFor, nextHint, partyMood, readParty, xpForLevel, xpOf } from "./lib/party.js";
+import { entryIds, gainingXp, levelFor, nextHint, partyMood, readParty, xpForLevel, xpOf } from "./lib/party.js";
 import { creditParty, workGained } from "./lib/progress.js";
 import { applyUses, itemPool, maybeDrop, readList } from "./lib/bag.js";
 import { stepSignature } from "./lib/signature.js";
@@ -187,17 +187,18 @@ class Engine {
     if (!this.data) return [];
     const now = Date.now();
     const mood = partyMood(this.observed, now);
+    const gaining = gainingXp(this.observed);
     const view = [];
     for (const { id, entry } of this.partyEntries()) {
       const evolution = this.evolutions.get(`party:${id}`);
       const phase = evolutionPhase(evolution?.at ?? null, now);
       const shown = phase === "out" ? evolution.from : entry.dex;
-      const { emotion, dim } = expressionFor(mood.status, mood.since, now, this.data.byDex.get(shown)?.emotions ?? ["Normal"]);
+      const { emotion } = expressionFor(mood.status, mood.since, now, this.data.byDex.get(shown)?.emotions ?? ["Normal"]);
       const path = portraitPath(shown, emotion) ?? portraitPath(shown, "Normal") ?? (evolution ? portraitPath(evolution.from, "Normal") : null);
       const xp = xpOf(entry, this.data.byDex);
       const level = levelFor(xp);
       const fraction = level >= 100 ? 1 : (xp - xpForLevel(level)) / (xpForLevel(level + 1) - xpForLevel(level));
-      view.push({ id, path, dim, phase, name: this.data.byDex.get(entry.dex)?.name ?? "", level, fraction, hint: nextHint(entry, this.data.byDex) });
+      view.push({ id, path, gaining, phase, name: this.data.byDex.get(entry.dex)?.name ?? "", level, fraction, hint: nextHint(entry, this.data.byDex) });
     }
     return view;
   }

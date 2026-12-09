@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { load, MIN } from "./helpers.mjs";
 import {
-  PARTY_MAX, levelFor, xpForLevel, floorLevel, xpOf, entryIds, readParty, timeOfDay, dayKey, itemName, nextHint, partyMood, placeInParty,
+  PARTY_MAX, levelFor, xpForLevel, floorLevel, xpOf, entryIds, readParty, timeOfDay, dayKey, itemName, nextHint, partyMood, placeInParty, gainingXp,
 } from "../mods/pokeagents-side/lib/party.js";
 
 const byDex = new Map(load("species.json").map(s => [s.dex, s]));
@@ -117,4 +117,10 @@ test("placing someone already in the party moves nothing twice", () => {
 
 test("placing into a full party appends nothing", () => {
   assert.deepEqual(placeInParty(["a", "b", "c", "d", "e", "f"], 6, "g"), ["a", "b", "c", "d", "e", "f"]);
+});
+
+test("the party gains xp while any agent is working", () => {
+  assert.equal(gainingXp([{ status: "idle" }, { status: "working" }]), true);
+  assert.equal(gainingXp([{ status: "blocked" }, { status: "done" }]), false);
+  assert.equal(gainingXp(null), false);
 });

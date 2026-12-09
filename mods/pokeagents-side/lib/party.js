@@ -108,3 +108,5 @@ export function placeInParty(party, index, id) {
   if (index < party.length) return party.map((x, i) => (i === index ? id : x));
   return party.length < PARTY_MAX ? [...party, id] : party;
 }
+
+export const gainingXp = observed => Array.isArray(observed) && observed.some(o => o?.status === "working");
